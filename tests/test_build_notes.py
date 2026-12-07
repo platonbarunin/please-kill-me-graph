@@ -100,3 +100,12 @@ class TestLint(unittest.TestCase):
         t = {"bio": "Он вспоминал: мы сидели в подвале клуба и ждали когда начнется концерт. Конец.",
              "dates": [], "career": []}
         self.assertTrue(any("книг" in e for e in self.lint(t, book, has_wiki=False)))
+
+
+class TestIndex(unittest.TestCase):
+    def test_index_mentions_counts_and_book(self):
+        from build_notes import render_index
+        md = render_index({"people": 3, "bands": 2, "labels": 0, "magazines": 1, "clubs": 1})
+        self.assertIn("Люди — 3", md)
+        self.assertIn("не содержит текста книги", md)
+        self.assertIn('class="legend"', md)

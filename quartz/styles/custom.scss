@@ -1,0 +1,142 @@
+@use "./base.scss";
+@use "./variables.scss" as *;
+
+// Цвета узлов графа по типу (читает graph.inline.ts)
+:root {
+  --node-people: #6b6b66;
+  --node-bands: #b0005a;
+  --node-labels: #1f5bd6;
+  --node-magazines: #b36b00;
+  --node-clubs: #1e7f46;
+}
+:root[saved-theme="dark"] {
+  --node-people: #a3a39d;
+  --node-bands: #ff5fa8;
+  --node-labels: #7fa6ff;
+  --node-magazines: #f0a52a;
+  --node-clubs: #4cc47e;
+}
+
+body {
+  line-height: 1.65;
+}
+
+article {
+  max-width: 68ch;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--headerFont);
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+// Главный приём: заголовок карточки — вырезанная и вклеенная полоса, как в зинах
+.article-title {
+  display: inline-block;
+  background: var(--dark);
+  color: var(--light);
+  padding: 0.1em 0.45em 0.15em;
+  transform: rotate(-1.2deg);
+  margin: 0.6rem 0 1.4rem -0.2em;
+  line-height: 1.15;
+  font-size: clamp(2rem, 4.5vw, 3.1rem);
+  font-weight: 700;
+  box-shadow: 0.25em 0.25em 0 var(--secondary);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .article-title {
+    transition: transform 0.2s ease;
+  }
+  .article-title:hover {
+    transform: rotate(0deg);
+  }
+}
+
+// Фото и подпись: справа, как вклейка; на телефоне — во всю ширину
+article img {
+  border: 3px solid var(--dark);
+  filter: grayscale(0.15) contrast(1.05);
+}
+
+@media all and not ($mobile) {
+  article p:has(> img) {
+    float: right;
+    width: 260px;
+    margin: 0 0 0.5rem 1.5rem;
+  }
+  article p:has(> img) + p > em:only-child {
+    display: block;
+    float: right;
+    clear: right;
+    width: 260px;
+    margin: -0.6rem 0 1rem 1.5rem;
+    font-size: 0.8rem;
+  }
+}
+
+article h2 {
+  overflow: hidden; // линия заголовка обходит фото, а не проходит под ним
+  font-size: 1.35rem;
+  border-bottom: 2px solid var(--dark);
+  padding-bottom: 0.15rem;
+  margin-top: 2rem;
+}
+
+// Пометка «сгенерировано» — тихая, не главнее текста
+.callout[data-callout="note"] {
+  font-size: 0.85rem;
+  border-left-width: 4px;
+}
+
+a.internal {
+  background-color: transparent;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+:focus-visible {
+  outline: 3px solid var(--secondary);
+  outline-offset: 2px;
+}
+
+// Граф всей сцены на главной — во всю ширину колонки
+.center .graph > .graph-outer {
+  height: min(70vh, 620px);
+  border: 2px solid var(--dark);
+}
+.center .graph .graph-container {
+  height: 100%; // graph.inline.ts берёт размер холста отсюда
+}
+.center .graph > h3 {
+  display: none;
+}
+
+// Легенда цветов на главной
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.2rem;
+  padding: 0;
+  list-style: none;
+}
+.legend li::before {
+  content: "";
+  display: inline-block;
+  width: 0.75em;
+  height: 0.75em;
+  border-radius: 50%;
+  margin-right: 0.4em;
+  background: var(--dot);
+}
+
+@media all and ($mobile) {
+  .page-title {
+    font-size: 1.25rem;
+    line-height: 1.2;
+  }
+}

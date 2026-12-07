@@ -127,6 +127,35 @@ def lint_all(nodes):
     return bad
 
 
+SECTION_INTRO = {
+    "people": "Все, кто говорит в книге или о ком в ней говорят.",
+    "bands": "Группы, о которых рассказывают герои книги.",
+    "labels": "Звукозаписывающие компании сцены.",
+    "magazines": "Журналы и газеты, писавшие о сцене.",
+    "clubs": "Клубы и места, где всё происходило.",
+}
+
+
+def render_index(counts):
+    legend = "".join(f'<li style="--dot: var(--node-{t})">{TYPES[t]} — {counts.get(t, 0)}</li>' for t in TYPES)
+    return "\n".join([
+        "---", "title: \"Прошу, убей меня: кто есть кто\"", "---", "",
+        "Спутник к книге Легса Макнила и Джиллиан Маккейн «Прошу, убей меня!» — устной истории американского панка. "
+        "Встретили имя во время чтения — найдите его через поиск: имена записаны так, как в русском издании.",
+        "",
+        "Граф выше — вся сцена: потяните, приблизьте, нажмите на точку. Линия между людьми значит, что один рассказывает о другом в книге "
+        "(показаны связи от двух упоминаний), линия к группе или клубу — участие или работу там.",
+        "",
+        f'<ul class="legend">{legend}</ul>',
+        "",
+        "## Откуда данные",
+        "- Кто о ком рассказывает — подсчёт упоминаний по тексту книги. Сайт не содержит текста книги: только имена и числа. Книгу стоит купить и прочитать.",
+        "- Даты, ссылки и фото — из Wikidata и Wikimedia Commons, только под свободными лицензиями; автор указан под каждым фото.",
+        "- Биографии написаны по Википедии языковой моделью (Claude) и могут содержать ошибки. Такие карточки помечены — правки приветствуются.",
+        "",
+    ])
+
+
 def load_nodes(data=Path("data")):
     nodes = []
     for t in TYPES:
@@ -154,6 +183,12 @@ def build_all(nodes, mentions, content=Path("content")):
         f = content / n["type"] / (safe_filename(n["name"]) + ".md")
         f.parent.mkdir(parents=True, exist_ok=True)
         f.write_text(render_note(n, out_m[n["name"]], in_m[n["name"]], members[n["name"]]), encoding="utf-8")
+
+    counts = collections.Counter(n["type"] for n in nodes)
+    (content / "index.md").write_text(render_index(counts), encoding="utf-8")
+    for t, title in TYPES.items():
+        (content / t).mkdir(parents=True, exist_ok=True)
+        (content / t / "index.md").write_text(f"---\ntitle: {title}\n---\n\n{SECTION_INTRO[t]}\n", encoding="utf-8")
 
     credits = ["# Авторы фотографий", "", "Все фото — с Wikimedia Commons под свободными лицензиями.", ""]
     credits += [f"- {n['name']}: {n['photo']['author']}, {n['photo']['license']}, {n['photo']['source']}"

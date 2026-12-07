@@ -16,3 +16,10 @@ build/
 __pycache__/
 # Синтетический тестовый файл, написан с нуля — не текст книги
 !tests/fixtures/*.fb2
+
+# Quartz
+node_modules/
+public/
+.quartz-cache/
+prof/
+tsconfig.tsbuildinfo
