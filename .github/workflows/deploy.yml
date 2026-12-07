@@ -31,8 +31,12 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Scene map data
+        run: python3 scripts/map_data.py site
       - name: Install dependencies
         run: npm ci
+      - name: Scene map bundle
+        run: npm run map:build
       - name: Build site
         run: npx quartz build
       - name: Upload artifact

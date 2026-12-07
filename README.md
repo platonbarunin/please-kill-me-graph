@@ -39,8 +39,20 @@ quartz/       движок сайта Quartz 4
 ```sh
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python -I scripts/build_notes.py   # data/ → content/
-npm ci && npx quartz build --serve            # http://localhost:8080
+.venv/bin/python -I scripts/map_data.py site # данные и превью «Карты сцены»
+npm ci && npm run map:build                  # бандл карты
+npx quartz build --serve                     # http://localhost:8080
 ```
+
+Раскладка карты хранится в `data/map_layout.json`, чтобы карта не менялась от
+сборки к сборке. Пересчитать её после добавления людей или связей:
+
+```sh
+.venv/bin/python -I scripts/map_data.py export && npm run map:layout
+```
+
+Пересчёт стартует с прежних координат. `npm run map:layout -- --fresh` строит
+карту с нуля.
 
 Перед публикацией: `.venv/bin/python -I scripts/check_publish.py`. Скрипт падает, если в git
 попала книга, рабочие файлы, фото без автора или личная почта в коммитах.
