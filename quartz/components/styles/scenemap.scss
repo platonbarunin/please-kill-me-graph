@@ -38,7 +38,8 @@
     margin-right: 0.6rem;
   }
   // в base.scss у чекбоксов отрицательный отступ для списков задач — здесь он сдвигает галочку на текст
-  input[type="checkbox"] {
+  input[type="checkbox"],
+  input[type="radio"] {
     margin: 0;
     transform: none;
   }

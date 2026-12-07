@@ -2,6 +2,7 @@
 // Собирается в quartz/static/scenemap.js командой npm run map:build; запускается загрузчиком scenemap.inline.ts.
 import Graph from "graphology"
 import Sigma from "sigma"
+import { view, type Lens, type Edge } from "./lens"
 
 type MapNode = { id: string; type: string; aliases: string[]; url: string; size: number; x: number; y: number }
 type MapEdge = { s: string; t: string; kind: "member" | "mention"; w: number }
@@ -16,7 +17,7 @@ async function init(el: HTMLElement) {
   const datalist = el.querySelector("datalist") as HTMLDataListElement
   const range = el.querySelector('input[type="range"]') as HTMLInputElement
   const output = el.querySelector("output") as HTMLOutputElement
-  const boxes = [...el.querySelectorAll<HTMLInputElement>('.scene-map-types input[type="checkbox"]')]
+  const lenses = [...el.querySelectorAll<HTMLInputElement>('.scene-map-lens input[type="radio"]')]
 
   const css = (v: string) => getComputedStyle(document.documentElement).getPropertyValue(v).trim()
   const g = new Graph({ type: "undirected" })
@@ -31,9 +32,29 @@ async function init(el: HTMLElement) {
     g.addEdge(e.s, e.t, { kind: e.kind, w: e.w })
   }
   const sizes = g.mapNodes((_, a) => a.size).sort((a, b) => b - a)
+  const labelThreshold = sizes[Math.min(LABELED, sizes.length) - 1] ?? 0
 
-  const hidden = new Set<string>()
+  const types = new Map(g.mapNodes((n, a) => [n, a.kind] as [string, string]))
+  const edgeList: Edge[] = g.mapEdges((key, a, s, t) => ({ key, s, t, kind: a.kind, w: a.w }))
   let minW = Number(range.value)
+  let lens: Lens = "all"
+  let vis = view(types, edgeList, lens, minW)
+  const recompute = () => {
+    vis = view(types, edgeList, lens, minW)
+    // кадр по видимым узлам, чтобы выбранная часть сцены заняла всё поле
+    const xs: number[] = [], ys: number[] = []
+    vis.nodes.forEach((n) => (xs.push(g.getNodeAttribute(n, "x")), ys.push(g.getNodeAttribute(n, "y"))))
+    renderer.setCustomBBox(lens === "all" || !xs.length ? null
+      : { x: [Math.min(...xs), Math.max(...xs) + (Math.max(...xs) - Math.min(...xs)) * 0.2], y: [Math.min(...ys), Math.max(...ys)] }) // справа — место под подписи
+    renderer.setSetting("labelRenderedSizeThreshold", lens === "all" ? labelThreshold : 0) // узлов мало — подписать все
+    renderer.refresh()
+  }
+  // связь видна: по фильтру, а на всей сцене у выделенного узла — все его связи, даже слабее порога
+  const edgeShown = (e: string) => {
+    if (vis.edges.has(e)) return true
+    const act = active()
+    return lens === "all" && !!act && g.hasExtremity(e, act)
+  }
   let hovered: string | null = null
   let focused: string | null = null
   let colors: Record<string, string> = {}
@@ -42,25 +63,48 @@ async function init(el: HTMLElement) {
     colors.dim = css("--lightgray")
     colors.edge = css("--gray")
     colors.member = css("--darkgray")
+    colors.label = css("--dark")
+    colors.labelText = css("--light")
   }
   readColors()
 
   const active = () => hovered ?? focused
   const isNear = (n: string) => {
     const a = active()
-    return !a || n === a || g.areNeighbors(n, a)
+    return !a || n === a || (g.areNeighbors(n, a) && edgeShown(g.edge(n, a)!))
   }
 
   const renderer = new Sigma(g, container, {
     labelFont: css("--bodyFont") || "serif",
     labelColor: { color: css("--dark") },
     labelSize: 13,
-    labelRenderedSizeThreshold: sizes[Math.min(LABELED, sizes.length) - 1] ?? 0,
+    labelRenderedSizeThreshold: labelThreshold,
     zIndex: true,
+    // подпись при наведении: тёмная плашка со светлым текстом, как заголовки сайта (у Sigma — белая, сливается с фоном)
+    defaultDrawNodeHover: (ctx, d, st) => {
+      if (!d.label) return
+      const size = st.labelSize + 1
+      ctx.font = `600 ${size}px ${st.labelFont}`
+      const w = ctx.measureText(d.label).width
+      const pad = 5
+      const x = d.x + d.size + 4
+      ctx.fillStyle = colors.label
+      ctx.fillRect(x - pad, d.y - size / 2 - pad, w + 2 * pad, size + 2 * pad)
+      ctx.beginPath()
+      ctx.arc(d.x, d.y, d.size + 2, 0, Math.PI * 2)
+      ctx.fill()
+      ctx.fillStyle = d.color
+      ctx.beginPath()
+      ctx.arc(d.x, d.y, d.size, 0, Math.PI * 2)
+      ctx.fill()
+      ctx.fillStyle = colors.labelText
+      ctx.textBaseline = "middle"
+      ctx.fillText(d.label, x, d.y + 1)
+    },
     labelDensity: 1.5, // по умолчанию сетка подписей слишком редкая — крупные имена теряются
     labelGridCellSize: 70,
     nodeReducer: (n, a) => {
-      if (hidden.has(a.kind)) return { ...a, hidden: true }
+      if (!vis.nodes.has(n)) return { ...a, hidden: true }
       const near = isNear(n)
       return {
         ...a,
@@ -72,17 +116,15 @@ async function init(el: HTMLElement) {
       }
     },
     edgeReducer: (e, a) => {
-      const [s, t] = g.extremities(e)
-      if (hidden.has(g.getNodeAttribute(s, "kind")) || hidden.has(g.getNodeAttribute(t, "kind"))) return { ...a, hidden: true }
       const act = active()
-      if (act && s !== act && t !== act) return { ...a, hidden: true }
-      // у выделенного узла видны все связи, ползунок фильтрует только общую картину
-      if (!act && a.kind === "mention" && a.w < minW) return { ...a, hidden: true }
+      if ((act && !g.hasExtremity(e, act)) || !edgeShown(e)) return { ...a, hidden: true }
       return a.kind === "member"
         ? { ...a, size: 1.6, color: colors.member }
         : { ...a, size: 0.5 + Math.min(a.w, 10) / 8, color: colors.edge }
     },
   })
+
+  ;(window as any).sceneMap = renderer // для отладки в консоли браузера
 
   renderer.on("enterNode", ({ node }) => {
     hovered = node
@@ -115,8 +157,11 @@ async function init(el: HTMLElement) {
   const onSearch = () => {
     const id = byName.get(search.value.trim().toLowerCase())
     if (id) {
-      hidden.delete(g.getNodeAttribute(id, "kind"))
-      boxes.forEach((b) => (b.checked = !hidden.has(b.value)))
+      if (!vis.nodes.has(id)) {
+        lens = "all"
+        lenses.forEach((l) => (l.checked = l.value === "all"))
+        vis = view(types, edgeList, lens, minW)
+      }
       focus(id)
     }
   }
@@ -129,12 +174,13 @@ async function init(el: HTMLElement) {
   const onRange = () => {
     minW = Number(range.value)
     output.value = range.value
-    renderer.refresh({ skipIndexation: true })
+    recompute()
   }
-  const onBox = () => {
-    hidden.clear()
-    boxes.filter((b) => !b.checked).forEach((b) => hidden.add(b.value))
-    renderer.refresh({ skipIndexation: true })
+  const onLens = () => {
+    lens = (lenses.find((l) => l.checked)?.value ?? "all") as Lens
+    focused = null
+    recompute()
+    renderer.getCamera().animatedReset({ duration: 300 })
   }
   const onTheme = () => {
     readColors()
@@ -144,7 +190,7 @@ async function init(el: HTMLElement) {
   search.addEventListener("change", onSearch)
   document.addEventListener("keydown", onKey)
   range.addEventListener("input", onRange)
-  boxes.forEach((b) => b.addEventListener("change", onBox))
+  lenses.forEach((l) => l.addEventListener("change", onLens))
   document.addEventListener("themechange", onTheme)
 
   const w = window as any

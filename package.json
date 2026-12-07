@@ -19,7 +19,8 @@
     "test": "tsx --test",
     "profile": "0x -D prof ./quartz/bootstrap-cli.mjs build --concurrency=1",
     "map:layout": "node scripts/map/layout.mjs",
-    "map:build": "node scripts/map/build.mjs"
+    "map:build": "node scripts/map/build.mjs",
+    "map:test": "node --test scripts/map/lens.test.mjs"
   },
   "engines": {
     "npm": ">=10.9.2",

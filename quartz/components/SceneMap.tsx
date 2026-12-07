@@ -5,12 +5,12 @@ import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } fro
 import script from "./scripts/scenemap.inline"
 import style from "./styles/scenemap.scss"
 
-const TYPES: [string, string][] = [
-  ["people", "Люди"],
-  ["bands", "Группы"],
-  ["labels", "Лейблы"],
-  ["magazines", "Журналы"],
-  ["clubs", "Клубы и места"],
+const LENSES: [string, string][] = [
+  ["all", "всю сцену"],
+  ["bands", "группы"],
+  ["clubs", "клубы и места"],
+  ["labels", "лейблы"],
+  ["magazines", "журналы"],
 ]
 
 const SceneMap: QuartzComponent = ({ fileData }: QuartzComponentProps) => {
@@ -29,12 +29,12 @@ const SceneMap: QuartzComponent = ({ fileData }: QuartzComponentProps) => {
           <input type="search" list="scene-map-names" placeholder="Имя, группа, клуб" autocomplete="off" />
           <datalist id="scene-map-names"></datalist>
         </label>
-        <fieldset class="scene-map-types">
-          <legend>Показывать</legend>
-          {TYPES.map(([t, title]) => (
+        <fieldset class="scene-map-lens">
+          <legend>Смотреть через</legend>
+          {LENSES.map(([t, title], i) => (
             <label>
-              <input type="checkbox" value={t} checked />
-              <span class="dot" style={`--dot: var(--node-${t})`}></span>
+              <input type="radio" name="scene-map-lens" value={t} checked={i === 0} />
+              {t !== "all" && <span class="dot" style={`--dot: var(--node-${t})`}></span>}
               {title}
             </label>
           ))}
