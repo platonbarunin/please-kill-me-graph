@@ -5,7 +5,7 @@ aliases:
 - Ричи Бэу
 - Ричард Рейнхардт
 qid: Q712834
-born: '1957'
+born: '1956'
 died: null
 enwiki: https://en.wikipedia.org/wiki/Richie_Ramone
 ruwiki: null
@@ -16,10 +16,19 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Richie_Ramone_-_Chile_2018.jpg
 memberships:
 - org: Ramones
-  role: null
-  years: null
+  role: барабанщик
+  years: 1983–1987
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский барабанщик Ramones с 1983 по 1987 год. Написал для группы песню «Somebody Put Something in My Drink».
+  dates:
+  - 1956 — родился
+  - 1983 — приходит в Ramones
+  - 1987 — уходит из группы
+  career:
+  - Too Tough to Die (1984)
+  - Песня «Somebody Put Something in My Drink»
+  - Animal Boy (1986)
+  - Сольный Entitled (2013)
 reviewed: false
+overrides:
+  born: '1956'

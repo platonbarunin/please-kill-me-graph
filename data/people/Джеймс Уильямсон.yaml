@@ -14,10 +14,18 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Iggy_%26_the_Stooges_@_Brussels_Summer_Festival_2012_(8371448222).jpg
 memberships:
 - org: The Stooges
-  role: null
-  years: null
+  role: гитарист
+  years: 1970–1974, 2009–2016
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский гитарист The Stooges эпохи Raw Power и соавтор этого альбома. Позже стал инженером в Кремниевой долине и вернулся в группу в 2009-м.
+  dates:
+  - 1949 — родился
+  - 1970 — приходит в The Stooges
+  - 1973 — Raw Power
+  - 2009 — возвращение в The Stooges
+  career:
+  - Raw Power (1973)
+  - Kill City с Игги Попом (1977)
+  - Продюсер альбома Игги New Values
+  - Ready to Die (2013)
 reviewed: false

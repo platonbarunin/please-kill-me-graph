@@ -17,7 +17,15 @@ memberships:
   role: артист лейбла
   years: null
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский руководитель звукозаписи, президент Columbia Records, а затем основатель Arista. Подписал Патти Смит.
+  dates:
+  - 1932 — родился
+  - 1967 — президент Columbia Records
+  - 1974 — основывает Arista
+  - 2026 — умер
+  career:
+  - Подписал Дженис Джоплин и Брюса Спрингстина в Columbia
+  - Подписал Патти Смит на Arista
+  - Arista Records и J Records
+  - Зал славы рок-н-ролла (2000)
 reviewed: false

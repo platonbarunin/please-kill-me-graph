@@ -2,15 +2,13 @@ name: Джейн Фридмен
 type: people
 original: Jane Friedman
 aliases: []
-qid: Q19637076
-born: null
-died: null
-enwiki: https://en.wikipedia.org/wiki/Jane_Friedman
-ruwiki: null
-photo: null
-memberships: []
+qid: ''
+memberships:
+- org: Patti Smith Group
+  role: менеджер
+  years: null
 text:
-  bio: ''
+  bio: Менеджер и публицист, в 1970-х вела дела Патти Смит и Джона Кейла.
   dates: []
   career: []
 reviewed: false

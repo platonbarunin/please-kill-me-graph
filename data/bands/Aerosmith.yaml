@@ -13,8 +13,16 @@ photo:
   license: Public domain
   source: https://commons.wikimedia.org/wiki/File:Aerosmith_B.jpg
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американская хард-рок-группа из Бостона со Стивеном Тайлером во главе. В 1970-х были главными наследниками Rolling Stones в Америке.
+  dates:
+  - 1970 — основание
+  - 1975 — Toys in the Attic
+  - 1976 — Rocks
+  - 2001 — Зал славы рок-н-ролла
+  career:
+  - Toys in the Attic (1975)
+  - Rocks (1976)
+  - «Dream On»
+  - «Walk This Way»
 reviewed: false
 memberships: []

@@ -14,10 +14,16 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Jay-Dee-Daugherty_patti-smith_DSC06396.jpg
 memberships:
 - org: Patti Smith Group
-  role: null
-  years: null
+  role: барабанщик
+  years: 1975–
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский барабанщик, многолетний участник группы Патти Смит. Пришёл в группу во время записи Horses.
+  dates:
+  - 1952 — родился
+  - 1975 — присоединяется к Patti Smith Group
+  - 1978 — Easter
+  career:
+  - Horses (1975)
+  - Easter (1978)
+  - Работа с Томом Верленом и The Church
 reviewed: false

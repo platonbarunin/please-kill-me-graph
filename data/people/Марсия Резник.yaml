@@ -10,7 +10,13 @@ ruwiki: null
 photo: null
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский фотограф и художник, снимавшая панк- и арт-сцену Нью-Йорка конца 1970-х. Известна портретами музыкантов и книгой Re-visions.
+  dates:
+  - 1950 — родилась
+  - 1978 — книга Re-visions
+  - 2025 — умерла
+  career:
+  - Re-visions (1978)
+  - Портреты Белуши, Берроуза, Джонни Роттена
+  - Книга Punks, Poets & Provocateurs (2015)
 reviewed: false

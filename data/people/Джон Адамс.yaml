@@ -4,9 +4,12 @@ original: John Adams
 aliases:
 - Приятель
 qid: ''
-memberships: []
+memberships:
+- org: The Stooges
+  role: дорожный менеджер
+  years: null
 text:
-  bio: ''
+  bio: Дорожный менеджер и спутник The Stooges по прозвищу «Приятель».
   dates: []
   career: []
 reviewed: false

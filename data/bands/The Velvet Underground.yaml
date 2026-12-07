@@ -15,8 +15,17 @@ photo:
   license: Public domain
   source: https://commons.wikimedia.org/wiki/File:Velvet_Underground_1968_by_Billy_Name.png
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американская группа Лу Рида и Джона Кейла, работавшая под крылом Уорхола. Их песни о наркотиках и городе почти не продавались, но повлияли на весь альтернативный рок.
+  dates:
+  - 1965 — основание
+  - 1966 — шоу Exploding Plastic Inevitable
+  - 1967 — The Velvet Underground & Nico
+  - 1970 — уход Лу Рида
+  - 1996 — Зал славы рок-н-ролла
+  career:
+  - The Velvet Underground & Nico (1967)
+  - White Light/White Heat (1968)
+  - The Velvet Underground (1969)
+  - Loaded (1970)
 reviewed: false
 memberships: []

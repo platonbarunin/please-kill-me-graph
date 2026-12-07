@@ -13,9 +13,19 @@ photo:
   author: Steve Terrell (robotclaw)
   license: CC BY-SA 2.0
   source: https://commons.wikimedia.org/wiki/File:Scott_Kempner,_2006_(two_thirds_crop).jpg
-memberships: []
+memberships:
+- org: The Dictators
+  role: гитарист
+  years: 1974–
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский ритм-гитарист The Dictators по прозвищу «Топ Тен». Потом основал The Del-Lords.
+  dates:
+  - 1954 — родился
+  - 1975 — Go Girl Crazy!
+  - 1982 — The Del-Lords
+  - 2023 — умер
+  career:
+  - The Dictators Go Girl Crazy! (1975)
+  - Manifest Destiny (1977)
+  - The Del-Lords
 reviewed: false

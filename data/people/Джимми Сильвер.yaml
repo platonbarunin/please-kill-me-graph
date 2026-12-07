@@ -3,9 +3,12 @@ type: people
 original: Jimmy Silver
 aliases: []
 qid: ''
-memberships: []
+memberships:
+- org: The Stooges
+  role: менеджер
+  years: null
 text:
-  bio: ''
+  bio: Менеджер The Stooges в ранние годы группы. Позже занялся бизнесом здорового питания.
   dates: []
   career: []
 reviewed: false

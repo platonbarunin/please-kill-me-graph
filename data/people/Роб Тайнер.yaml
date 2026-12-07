@@ -17,8 +17,19 @@ memberships:
 - org: Elektra Records
   role: артист лейбла
   years: null
+- org: MC5
+  role: вокалист
+  years: 1964–1972
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский певец MC5, взявший фамилию в честь джазового пианиста Маккоя Тайнера. Это он выкрикивал «Kick out the jams».
+  dates:
+  - 1944 — родился
+  - 1964 — MC5
+  - 1969 — Kick Out the Jams
+  - 1991 — умер
+  career:
+  - Kick Out the Jams (1969)
+  - Back in the USA (1970)
+  - High Time (1971)
+  - Сольный Blood Brothers (1990)
 reviewed: false

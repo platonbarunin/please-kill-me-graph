@@ -14,8 +14,16 @@ photo:
   license: CC BY-SA 3.0
   source: https://commons.wikimedia.org/wiki/File:The_Rolling_Stones_Summerfest_in_Milwaukee_-_2015.jpg
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Британская рок-группа, одна из самых влиятельных в истории рока. Для героев книги — эталон рок-н-ролльной грязи и образа жизни.
+  dates:
+  - 1962 — основание
+  - 1965 — «(I Can't Get No) Satisfaction»
+  - 1969 — смерть Брайана Джонса
+  - 1972 — Exile on Main St.
+  career:
+  - Aftermath (1966)
+  - Beggars Banquet (1968)
+  - Sticky Fingers (1971)
+  - Exile on Main St. (1972)
 reviewed: false
 memberships: []

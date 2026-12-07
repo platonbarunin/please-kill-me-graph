@@ -14,16 +14,23 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Blondie_drummer_Clem_Burke_on_July_11,_2008.jpg
 memberships:
 - org: Blondie
-  role: null
-  years: null
+  role: барабанщик
+  years: 1975–2025
 - org: Ramones
-  role: null
-  years: null
+  role: барабанщик
+  years: '1987'
 - org: RCA Records
   role: артист лейбла
   years: null
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский барабанщик Blondie с 1975 года и до смерти. Ненадолго играл в Ramones под именем Элвис Рамон.
+  dates:
+  - 1954 — родился
+  - 1975 — присоединяется к Blondie
+  - 1987 — два концерта с Ramones
+  - 2025 — умер
+  career:
+  - Все альбомы Blondie
+  - Parallel Lines (1978)
+  - Играл с Игги Попом, Бобом Диланом, Eurythmics
 reviewed: false

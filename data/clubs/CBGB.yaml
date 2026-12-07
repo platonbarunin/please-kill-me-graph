@@ -13,8 +13,15 @@ photo:
   license: CC BY-SA 3.0
   source: https://commons.wikimedia.org/wiki/File:CBGB_club_facade.jpg
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Нью-йоркский клуб на Бауэри, открытый Хилли Кристалом в 1973 году. Задумывался для кантри и блюза, а стал родиной американского панка.
+  dates:
+  - 1973 — открытие
+  - 1974 — первые концерты Television и Ramones
+  - 1975 — фестиваль неподписанных групп
+  - 2006 — закрытие
+  career:
+  - Сцена Ramones, Television, Blondie, Talking Heads, Patti Smith
+  - Фестиваль 1975 года
+  - Знаменитый навес с буквами CBGB OMFUG
 reviewed: false
 memberships: []

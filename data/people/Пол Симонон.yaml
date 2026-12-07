@@ -14,10 +14,18 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Paul_Simonon_mg_6701c.jpg
 memberships:
 - org: The Clash
-  role: null
-  years: null
+  role: басист
+  years: 1976–1986
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Британский басист The Clash и художник. Его снимок с разбиваемым басом стал обложкой London Calling.
+  dates:
+  - 1955 — родился
+  - 1976 — The Clash
+  - 1979 — London Calling
+  - 2007 — The Good, the Bad & the Queen
+  career:
+  - London Calling (1979)
+  - Песня «The Guns of Brixton»
+  - The Good, the Bad & the Queen
+  - 'Gorillaz: Plastic Beach (2010)'
 reviewed: false

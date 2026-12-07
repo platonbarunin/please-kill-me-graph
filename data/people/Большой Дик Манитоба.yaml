@@ -15,9 +15,19 @@ photo:
   author: David Shankbone
   license: CC BY 3.0
   source: https://commons.wikimedia.org/wiki/File:Handsome_Dick_Manitoba_at_the_2009_Tribeca_Film_Festival.jpg
-memberships: []
+memberships:
+- org: The Dictators
+  role: вокалист
+  years: 1974–2008
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский певец, фронтмен The Dictators, одной из первых нью-йоркских панк-групп. Позже владел баром и вёл радиошоу.
+  dates:
+  - 1954 — родился
+  - 1975 — альбом The Dictators Go Girl Crazy!
+  - 1978 — Bloodbrothers
+  career:
+  - The Dictators Go Girl Crazy! (1975)
+  - Manifest Destiny (1977)
+  - Группа Manitoba's Wild Kingdom
+  - Бар Manitoba's в Нью-Йорке
 reviewed: false

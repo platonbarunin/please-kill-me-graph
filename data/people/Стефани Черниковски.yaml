@@ -10,7 +10,14 @@ ruwiki: null
 photo: null
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский фотограф и писательница, снимавшая панк- и нью-вейв-сцену Нью-Йорка. Её снимки вошли в книгу Dream Baby Dream.
+  dates:
+  - 1941 — родилась
+  - 1970-е — снимает CBGB
+  - 1996 — книга Dream Baby Dream
+  - 2026 — умерла
+  career:
+  - 'Dream Baby Dream: Images from the Blank Generation (1996)'
+  - Портреты музыкантов CBGB
+  - Снимки в музыкальной прессе
 reviewed: false

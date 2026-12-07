@@ -12,9 +12,20 @@ photo:
   author: Sylvain lasco
   license: CC BY-SA 4.0
   source: https://commons.wikimedia.org/wiki/File:Michael_Davis._2008.jpg
-memberships: []
+memberships:
+- org: MC5
+  role: басист
+  years: 1965–1972
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский басист MC5. После распада группы играл в Destroy All Monsters.
+  dates:
+  - 1943 — родился
+  - 1965 — MC5
+  - 1972 — уходит из группы
+  - 2012 — умер
+  career:
+  - Kick Out the Jams (1969)
+  - Back in the USA (1970)
+  - Destroy All Monsters
+  - Фонд Music Is Revolution для музыкальных школ
 reviewed: false

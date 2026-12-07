@@ -12,10 +12,17 @@ ruwiki: null
 photo: null
 memberships:
 - org: Patti Smith Group
-  role: null
-  years: null
+  role: пианист
+  years: 1974–1977
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский пианист Patti Smith Group, прозванный Ленни Каем «DNV». Его клавишные открывают Horses.
+  dates:
+  - 1953 — родился
+  - 1974 — первые записи с Патти Смит
+  - 1975 — Horses
+  - 1990 — умер
+  career:
+  - Horses (1975)
+  - Radio Ethiopia (1976)
+  - Работа с Игги Попом и Ниной Хаген
 reviewed: false

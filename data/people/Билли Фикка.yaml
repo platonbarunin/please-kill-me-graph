@@ -14,10 +14,16 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Billy_Ficca.jpg
 memberships:
 - org: Television
-  role: null
-  years: null
+  role: барабанщик
+  years: 1973–1978
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский барабанщик, один из основателей Television. Позже играл в The Waitresses.
+  dates:
+  - 1950 — родился
+  - 1973 — основание Television
+  - 1977 — альбом Marquee Moon
+  career:
+  - Marquee Moon (1977)
+  - Adventure (1978)
+  - Барабанщик The Waitresses
 reviewed: false

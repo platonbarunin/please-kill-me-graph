@@ -13,8 +13,17 @@ photo:
   license: CC BY 2.5
   source: https://commons.wikimedia.org/wiki/File:Ramones_30081980_10_800.jpg
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американская группа из Квинса, одна из первых панк-групп в мире. Короткие быстрые песни на трёх аккордах задали формулу жанра.
+  dates:
+  - 1974 — основание и первые концерты в CBGB
+  - 1976 — дебютный альбом Ramones
+  - 1977 — Rocket to Russia
+  - 1996 — последний концерт
+  - 2002 — Зал славы рок-н-ролла
+  career:
+  - Ramones (1976)
+  - Rocket to Russia (1977)
+  - End of the Century (1980) с Филом Спектором
+  - Более 2000 концертов
 reviewed: false
 memberships: []

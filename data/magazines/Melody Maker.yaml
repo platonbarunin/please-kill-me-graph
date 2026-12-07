@@ -9,8 +9,14 @@ enwiki: https://en.wikipedia.org/wiki/Melody_Maker
 ruwiki: https://ru.wikipedia.org/wiki/Melody_Maker
 photo: null
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Британский музыкальный еженедельник, один из старейших в мире. В 1970-х активно писал о панке.
+  dates:
+  - 1926 — основание
+  - 1976 — репортажи о Sex Pistols
+  - 2000 — слияние с NME
+  career:
+  - Репортажи о британском панке
+  - Статьи Кэролайн Кун о панке (1976)
+  - Колонки о новой волне
 reviewed: false
 memberships: []

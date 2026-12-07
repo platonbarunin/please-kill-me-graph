@@ -10,7 +10,14 @@ ruwiki: https://ru.wikipedia.org/wiki/%D0%9A%D1%83%D1%80%D1%86%D0%BC%D0%B0%D0%BD
 photo: null
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский карикатурист, создатель журнала Mad. Повлиял на целое поколение андеграундных художников, включая Джона Хольмстрома.
+  dates:
+  - 1924 — родился
+  - 1952 — основывает Mad
+  - 1962 — Little Annie Fanny в Playboy
+  - 1993 — умер
+  career:
+  - Журнал Mad (1952–1956)
+  - Little Annie Fanny
+  - Преподавание в School of Visual Arts
 reviewed: false

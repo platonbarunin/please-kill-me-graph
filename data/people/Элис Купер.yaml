@@ -18,7 +18,15 @@ memberships:
   role: артист лейбла
   years: null
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский певец, «крёстный отец шок-рока», чьи шоу с гильотинами и змеями повлияли на глэм и панк. Начинал как группа с тем же названием.
+  dates:
+  - 1948 — родился
+  - 1971 — Love It to Death
+  - 1972 — «School's Out»
+  - 2011 — Зал славы рок-н-ролла
+  career:
+  - Love It to Death (1971)
+  - School's Out (1972)
+  - Billion Dollar Babies (1973)
+  - Welcome to My Nightmare (1975)
 reviewed: false

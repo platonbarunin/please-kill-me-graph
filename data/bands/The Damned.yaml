@@ -14,8 +14,14 @@ photo:
   license: CC BY 2.0
   source: https://commons.wikimedia.org/wiki/File:The_Damned.jpg
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Британская панк-группа, первой выпустившая панк-сингл в Англии. Первыми из британских панков гастролировали в США.
+  dates:
+  - 1976 — основание и сингл «New Rose»
+  - 1977 — Damned Damned Damned
+  - 1977 — концерты в CBGB
+  career:
+  - «New Rose» (1976)
+  - Damned Damned Damned (1977)
+  - Machine Gun Etiquette (1979)
 reviewed: false
 memberships: []

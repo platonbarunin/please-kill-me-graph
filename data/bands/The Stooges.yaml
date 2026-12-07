@@ -15,8 +15,17 @@ photo:
   license: Public domain
   source: https://commons.wikimedia.org/wiki/File:The_Stooges_(1969_Publicity_Photo).jpg
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американская группа из Энн-Арбора с Игги Попом во главе, главный образец прото-панка. При жизни продавалась плохо, но стала эталоном для всей следующей сцены.
+  dates:
+  - 1967 — основание
+  - 1969 — дебют на Elektra, продюсер Джон Кейл
+  - 1970 — Fun House
+  - 1973 — Raw Power
+  - 2003 — воссоединение
+  career:
+  - The Stooges (1969)
+  - Fun House (1970)
+  - Raw Power (1973)
+  - «I Wanna Be Your Dog» и «Search and Destroy»
 reviewed: false
 memberships: []

@@ -3,9 +3,12 @@ type: people
 original: Bill Harvey
 aliases: []
 qid: ''
-memberships: []
+memberships:
+- org: Elektra Records
+  role: вице-президент
+  years: null
 text:
-  bio: ''
+  bio: Вице-президент Elektra Records в годы, когда лейбл подписал The Doors, MC5 и The Stooges. Умер в 1978 году.
   dates: []
   career: []
 reviewed: false

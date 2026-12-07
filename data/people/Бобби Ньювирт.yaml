@@ -10,7 +10,14 @@ ruwiki: null
 photo: null
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский фолк-музыкант и художник, ближайший спутник Боба Дилана в 1960-е. Соавтор песни Дженис Джоплин «Mercedes Benz».
+  dates:
+  - 1939 — родился
+  - 1965 — роуд-менеджер Дилана
+  - 1975 — участник турне Rolling Thunder Revue
+  - 2022 — умер
+  career:
+  - Спутник Дилана в фильме Dont Look Back
+  - Соавтор «Mercedes Benz»
+  - Сольные альбомы и живопись
 reviewed: false

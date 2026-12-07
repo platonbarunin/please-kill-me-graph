@@ -10,8 +10,13 @@ enwiki: https://en.wikipedia.org/wiki/Club_82
 ruwiki: null
 photo: null
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Нью-йоркский ночной клуб в Ист-Виллидж, известный шоу дрэг-артистов. В 1970-х стал площадкой для глэм- и панк-групп.
+  dates:
+  - 1953 — открытие
+  - 1974 — концерты New York Dolls в женских платьях
+  career:
+  - Шоу дрэг-артистов 1950–1960-х
+  - Подвал на Восточной 4-й улице, 82
+  - Концерты New York Dolls в 1974 году
 reviewed: false
 memberships: []

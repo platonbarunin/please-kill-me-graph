@@ -13,8 +13,17 @@ photo:
   license: Public domain
   source: https://commons.wikimedia.org/wiki/File:Talking_Heads_Remain_In_Light_(1980_Sire_publicity_photo)_(5-4_cropped).jpg
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американская группа Дэвида Бирна, вышедшая из сцены CBGB. Соединили панк, фанк, арт-рок и африканские ритмы.
+  dates:
+  - 1975 — основание и первые концерты в CBGB
+  - '1977 — Talking Heads: 77'
+  - 1980 — Remain in Light
+  - 1984 — Stop Making Sense
+  - 1991 — распад
+  career:
+  - 'Talking Heads: 77'
+  - Fear of Music (1979)
+  - Remain in Light (1980)
+  - Stop Making Sense (1984)
 reviewed: false
 memberships: []

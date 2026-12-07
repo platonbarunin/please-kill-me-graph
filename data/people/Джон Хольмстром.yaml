@@ -12,9 +12,20 @@ photo:
   author: Dan Century
   license: CC BY 2.0
   source: https://commons.wikimedia.org/wiki/File:John_Holmstrom.jpg
-memberships: []
+memberships:
+- org: Punk
+  role: основатель
+  years: редактор, 1975–1979
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский карикатурист и писатель, сооснователь и редактор журнала Punk. Нарисовал обложку альбома Ramones Road to Ruin.
+  dates:
+  - 1954 — родился
+  - 1975 — основывает журнал Punk
+  - 1978 — обложка Road to Ruin
+  - 1979 — Punk закрывается
+  career:
+  - Главный редактор журнала Punk
+  - Обложка Road to Ruin и вкладка Rocket to Russia (Ramones)
+  - Комикс Bosko and Joe
+  - Работа в High Times
 reviewed: false

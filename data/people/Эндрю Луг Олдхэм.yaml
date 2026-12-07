@@ -12,9 +12,19 @@ photo:
   author: Craigbsnyder Craig B Snyder
   license: CC BY 3.0
   source: https://commons.wikimedia.org/wiki/File:Alo_bio_2010_Small.jpg
-memberships: []
+memberships:
+- org: The Rolling Stones
+  role: менеджер
+  years: продюсер, 1963–1967
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Британский продюсер и менеджер The Rolling Stones в 1963–1967 годах. Создал группе имидж «плохих парней».
+  dates:
+  - 1944 — родился
+  - 1963 — менеджер Rolling Stones
+  - 1965 — лейбл Immediate Records
+  - 1967 — расставание с группой
+  career:
+  - Продюсер ранних альбомов Rolling Stones
+  - Immediate Records
+  - Мемуары Stoned (2000)
 reviewed: false

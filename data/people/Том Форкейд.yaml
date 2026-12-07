@@ -12,7 +12,14 @@ ruwiki: null
 photo: null
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский журналист андеграунда и активист легализации марихуаны, основатель журнала High Times. В 1978 году продюсировал фильм о туре Sex Pistols по США.
+  dates:
+  - 1945 — родился
+  - 1974 — основывает High Times
+  - 1978 — снимает тур Sex Pistols
+  - 1978 — умер
+  career:
+  - High Times
+  - Underground Press Syndicate
+  - Фильм D.O.A. (1980) о туре Sex Pistols
 reviewed: false

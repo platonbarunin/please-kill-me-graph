@@ -8,9 +8,20 @@ died: '2005-01-05'
 enwiki: https://en.wikipedia.org/wiki/Danny_Sugerman
 ruwiki: null
 photo: null
-memberships: []
+memberships:
+- org: The Doors
+  role: менеджер
+  years: 1971–
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский писатель, в юности помощник The Doors, позже их менеджер. Соавтор бестселлера о Джиме Моррисоне.
+  dates:
+  - 1954 — родился
+  - 1970-е — менеджер The Doors
+  - 1980 — No One Here Gets Out Alive
+  - 2005 — умер
+  career:
+  - No One Here Gets Out Alive (1980)
+  - Мемуары Wonderland Avenue (1989)
+  - Менеджмент наследия The Doors
+  - Работа с Игги Попом
 reviewed: false

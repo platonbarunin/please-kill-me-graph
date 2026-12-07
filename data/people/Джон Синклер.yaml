@@ -12,9 +12,20 @@ photo:
   author: Wayne Dabney
   license: CC BY 3.0
   source: https://commons.wikimedia.org/wiki/File:John_Sinclair08100.jpg
-memberships: []
+memberships:
+- org: MC5
+  role: менеджер
+  years: 1966–1969
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский поэт и политический активист из Мичигана, менеджер MC5. Его десятилетний срок за два косяка стал поводом для знаменитого концерта в его поддержку.
+  dates:
+  - 1941 — родился
+  - 1966 — становится менеджером MC5
+  - 1968 — сооснователь «Белых пантер»
+  - 1971 — освобождён после концерта Free John Sinclair
+  career:
+  - Менеджер MC5
+  - Сооснователь партии White Panther
+  - Джазовая поэзия с Blues Scholars
+  - Песня Джона Леннона «John Sinclair» о нём
 reviewed: false

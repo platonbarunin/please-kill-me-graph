@@ -14,9 +14,19 @@ photo:
   author: Robman94
   license: CC BY-SA 3.0
   source: https://commons.wikimedia.org/wiki/File:Legs_McNeil.JPG
-memberships: []
+memberships:
+- org: Punk
+  role: сооснователь
+  years: 1975–1979
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский журналист, сооснователь журнала Punk, в котором он числился «штатным панком». Соавтор этой книги вместе с Джиллиан Маккейн.
+  dates:
+  - 1956 — родился
+  - 1975 — сооснователь журнала Punk
+  - 1996 — книга Please Kill Me
+  career:
+  - Журнал Punk
+  - Please Kill Me (1996)
+  - Редактор Spin и Nerve
+  - The Other Hollywood (2005)
 reviewed: false

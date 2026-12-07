@@ -15,7 +15,14 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Genya_Ravan_(1974).jpg
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американская рок-певица и продюсер, одна из первых женщин-продюсеров в роке. В 1970-х продюсировала альбом Dead Boys.
+  dates:
+  - 1940 — родилась в Польше
+  - 1960-е — Goldie and the Gingerbreads
+  - 1977 — продюсирует Young, Loud and Snotty
+  career:
+  - Goldie and the Gingerbreads
+  - Ten Wheel Drive
+  - Продюсер Young, Loud and Snotty (Dead Boys, 1977)
+  - Мемуары Lollipop Lounge
 reviewed: false

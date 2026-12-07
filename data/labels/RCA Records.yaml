@@ -10,8 +10,14 @@ enwiki: https://en.wikipedia.org/wiki/RCA_Records
 ruwiki: https://ru.wikipedia.org/wiki/RCA_Records
 photo: null
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Один из крупнейших американских лейблов. В 1970-х выпускал Дэвида Боуи, Лу Рида и Игги Попа.
+  dates:
+  - 1929 — лейбл RCA Victor
+  - 1972 — Transformer Лу Рида
+  - 1977 — The Idiot и Lust for Life Игги Попа
+  career:
+  - Альбомы Боуи 1970-х
+  - Transformer (1972)
+  - The Idiot и Lust for Life (1977)
 reviewed: false
 memberships: []

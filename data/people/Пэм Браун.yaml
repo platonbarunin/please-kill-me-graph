@@ -3,9 +3,12 @@ type: people
 original: Pam Brown
 aliases: []
 qid: ''
-memberships: []
+memberships:
+- org: Punk
+  role: автор
+  years: null
 text:
-  bio: ''
+  bio: Писательница и художница, в 1970-х писала для журнала Punk.
   dates: []
   career: []
 reviewed: false

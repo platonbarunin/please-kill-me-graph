@@ -13,9 +13,23 @@ photo:
   author: Retrokimmer
   license: CC BY-SA 4.0
   source: https://commons.wikimedia.org/wiki/File:Dennis_Machinegun_Thompson.jpg
-memberships: []
+memberships:
+- org: MC5
+  role: барабанщик
+  years: 1965–1972
+- org: The New Order
+  role: барабанщик
+  years: 1975–1977
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский барабанщик MC5, прозванный за мощную игру «Machine Gun». Позже играл в New Order Рона Эштона.
+  dates:
+  - 1948 — родился
+  - 1965 — присоединяется к MC5
+  - 1969 — Kick Out the Jams
+  - 2024 — умер
+  career:
+  - Kick Out the Jams (1969)
+  - Back in the USA (1970)
+  - High Time (1971)
+  - The New Order
 reviewed: false

@@ -13,8 +13,13 @@ photo:
   license: Public domain
   source: https://commons.wikimedia.org/wiki/File:RS_500_Front_Cover.jpg
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский журнал о музыке и политике, основанный в Сан-Франциско. К середине 1970-х стал голосом рок-истеблишмента.
+  dates:
+  - 1967 — основание
+  - 1977 — переезд в Нью-Йорк
+  career:
+  - Репортажи Хантера Томпсона
+  - Рецензии Лестера Бэнгса
+  - Списки величайших альбомов
 reviewed: false
 memberships: []

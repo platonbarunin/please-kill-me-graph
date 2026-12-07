@@ -3,9 +3,12 @@ type: people
 original: Todd Smith
 aliases: []
 qid: ''
-memberships: []
+memberships:
+- org: Patti Smith Group
+  role: дорожный менеджер
+  years: null
 text:
-  bio: ''
+  bio: Младший брат Патти Смит и дорожный менеджер её группы. В 1978 году на него напал Сид Вишес, за что тот был арестован.
   dates: []
   career: []
 reviewed: false

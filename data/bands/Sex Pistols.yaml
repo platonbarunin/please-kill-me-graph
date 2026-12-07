@@ -14,8 +14,16 @@ photo:
   license: CC0
   source: https://commons.wikimedia.org/wiki/File:Sex_Pistols_in_Paradiso.jpg
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Британская панк-группа, собранная Малькольмом Маклареном в Лондоне. За два с половиной года они запустили британский панк и устроили скандал на всю страну.
+  dates:
+  - 1975 — основание
+  - 1976 — сингл «Anarchy in the U.K.»
+  - 1977 — «God Save the Queen» и Never Mind the Bollocks
+  - 1978 — распад после тура по США
+  career:
+  - Never Mind the Bollocks, Here's the Sex Pistols (1977)
+  - «Anarchy in the U.K.»
+  - «God Save the Queen»
+  - Скандальное ТВ-интервью Биллу Гранди (1976)
 reviewed: false
 memberships: []

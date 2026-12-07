@@ -14,7 +14,14 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Arturo_Vega1.jpg
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Мексикано-американский художник, многолетний арт-директор Ramones, которого называли «пятым Рамоном». Создал знаменитый логотип группы с орлом.
+  dates:
+  - 1947 — родился в Мексике
+  - 1974 — Ramones репетируют в его лофте
+  - 1996 — последний концерт Ramones
+  - 2013 — умер
+  career:
+  - Логотип Ramones
+  - Свет на концертах Ramones более 2000 раз
+  - Мерч и визуальный стиль группы
 reviewed: false

@@ -16,7 +16,14 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Billy_Name_(Greenman)_by_David_Shankbone.jpg
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский фотограф и художник по свету, архивист Фабрики Уорхола. Именно он покрыл студию серебряной фольгой.
+  dates:
+  - 1940 — родился
+  - 1964 — переезжает на Фабрику
+  - 1970 — уходит с Фабрики
+  - 2016 — умер
+  career:
+  - Серебряный интерьер Фабрики
+  - Тысячи фотографий жизни Фабрики
+  - Фото на обороте The Velvet Underground (1969)
 reviewed: false

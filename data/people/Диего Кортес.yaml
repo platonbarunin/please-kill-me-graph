@@ -10,7 +10,14 @@ ruwiki: null
 photo: null
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский режиссёр и куратор, сооснователь клуба Mudd Club. Его выставка New York/New Wave открыла Жан-Мишеля Баскию.
+  dates:
+  - 1946 — родился
+  - 1978 — сооснователь Mudd Club
+  - 1981 — выставка New York/New Wave
+  - 2021 — умер
+  career:
+  - Mudd Club
+  - Выставка New York/New Wave (1981)
+  - Куратор раннего Баскии
 reviewed: false

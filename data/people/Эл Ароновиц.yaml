@@ -8,9 +8,19 @@ died: '2005-08-01'
 enwiki: https://en.wikipedia.org/wiki/Al_Aronowitz
 ruwiki: null
 photo: null
-memberships: []
+memberships:
+- org: The Velvet Underground
+  role: первый менеджер
+  years: '1965'
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский рок-журналист, познакомивший Боба Дилана с The Beatles. В 1965 году недолго был менеджером The Velvet Underground и устроил их первый платный концерт.
+  dates:
+  - 1928 — родился
+  - 1964 — знакомит Дилана и Beatles
+  - 1965 — первый менеджер The Velvet Underground
+  - 2005 — умер
+  career:
+  - Колонка в New York Post
+  - Встреча Дилана и Beatles
+  - Устроил первый платный концерт Velvet Underground
 reviewed: false

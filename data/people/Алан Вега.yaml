@@ -15,13 +15,21 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Suicide(band)crop.jpg
 memberships:
 - org: Suicide
-  role: null
-  years: null
+  role: вокалист
+  years: 1970–2016
 - org: Elektra Records
   role: артист лейбла
   years: null
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский певец и художник, голос дуэта Suicide. Вместе с Мартином Ревом соединил минимальную электронику с панковской яростью.
+  dates:
+  - 1938 — родился в Бруклине
+  - 1970 — основывает Suicide с Мартином Ревом
+  - 1977 — выходит дебютный альбом Suicide
+  - 2016 — умер
+  career:
+  - Suicide (1977) — один из ключевых альбомов прото-панка и электроники
+  - 'Suicide: Alan Vega and Martin Rev (1980)'
+  - Сольный хит «Jukebox Babe» во Франции (1980)
+  - Выставки визуального искусства
 reviewed: false

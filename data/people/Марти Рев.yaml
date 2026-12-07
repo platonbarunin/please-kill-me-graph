@@ -15,10 +15,16 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Martin_Rev_Madrid_20050910_face.jpg
 memberships:
 - org: Suicide
-  role: null
-  years: null
+  role: клавишные
+  years: электроника, 1970–2016
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский музыкант, клавишник и электронщик дуэта Suicide. Его минималистичные ритмы и органные петли стали основой звука группы.
+  dates:
+  - 1947 — родился
+  - 1970 — основание Suicide
+  - 1977 — дебютный альбом
+  career:
+  - Suicide (1977)
+  - 'Suicide: Alan Vega and Martin Rev (1980)'
+  - Сольные альбомы Martin Rev, Strangeworld
 reviewed: false

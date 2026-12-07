@@ -15,7 +15,15 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:DylanYoungKilkenny140719v2_(50_of_52)_(52246124397)_(cropped).jpg
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский певец и автор песен, главный голос фолк-возрождения 1960-х. Лауреат Нобелевской премии по литературе.
+  dates:
+  - 1941 — родился
+  - 1965 — переход к электрическому звуку
+  - 1966 — Blonde on Blonde
+  - 2016 — Нобелевская премия
+  career:
+  - The Freewheelin' Bob Dylan (1963)
+  - Highway 61 Revisited (1965)
+  - Blonde on Blonde (1966)
+  - Blood on the Tracks (1975)
 reviewed: false

@@ -14,7 +14,15 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Gerard_Malanga_%26_Archie_(2005).jpg
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский поэт и фотограф, ближайший помощник Уорхола на Фабрике. Танцевал с кнутом на шоу Velvet Underground.
+  dates:
+  - 1943 — родился
+  - 1963 — начинает работать с Уорхолом
+  - 1969 — сооснователь журнала Interview
+  - 1970 — уходит с Фабрики
+  career:
+  - Помогал печатать шелкографии Уорхола
+  - Exploding Plastic Inevitable
+  - Сооснователь Interview
+  - Сборники стихов и фотографии
 reviewed: false

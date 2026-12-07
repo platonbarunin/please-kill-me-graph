@@ -13,8 +13,14 @@ photo:
   license: Public domain
   source: https://commons.wikimedia.org/wiki/File:Creem_Magazine_July_1974_cover.jpg
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский рок-журнал из Детройта, где редактором был Лестер Бэнгс. Один из первых использовал слово «панк» для музыки.
+  dates:
+  - 1969 — основание
+  - 1971 — Лестер Бэнгс становится редактором
+  - 1989 — закрытие
+  career:
+  - Статьи Лестера Бэнгса
+  - Ранняя поддержка MC5 и The Stooges
+  - Талисман Boy Howdy
 reviewed: false
 memberships: []

@@ -13,8 +13,15 @@ photo:
   license: Public domain
   source: https://commons.wikimedia.org/wiki/File:Dead_Boys_1977_press_photo.jpg
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американская панк-группа из Кливленда, переехавшая в Нью-Йорк и ставшая домашней группой CBGB. Славились самыми буйными концертами сцены.
+  dates:
+  - 1975 — основание в Кливленде
+  - 1976 — переезд в Нью-Йорк
+  - 1977 — Young, Loud and Snotty
+  - 1979 — распад
+  career:
+  - Young, Loud and Snotty (1977)
+  - We Have Come for Your Children (1978)
+  - «Sonic Reducer»
 reviewed: false
 memberships: []

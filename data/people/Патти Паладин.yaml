@@ -3,14 +3,21 @@ type: people
 original: Patti Palladin
 aliases: []
 qid: Q23465031
-born: '2000'
+born: null
 died: null
 enwiki: https://en.wikipedia.org/wiki/Patti_Palladin
 ruwiki: null
 photo: null
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американская певица из Нью-Йорка, работавшая в Лондоне. Записывалась с Джонни Фандерсом, пела в Snatch и The Flying Lizards.
+  dates:
+  - 1976 — дуэт Snatch с Джуди Найлон
+  - 1988 — альбом Copy Cats с Джонни Фандерсом
+  career:
+  - Snatch
+  - Copy Cats (1988) с Джонни Фандерсом
+  - The Flying Lizards
 reviewed: false
+overrides:
+  born: null

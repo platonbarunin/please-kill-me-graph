@@ -15,10 +15,18 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Sylvain_Sylvain_(cropped).jpg
 memberships:
 - org: New York Dolls
-  role: null
-  years: null
+  role: гитарист
+  years: 1971–1977, 2004–2011
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский гитарист New York Dolls, участвовал в группе с самого начала. Был в ней до распада и в составе воссоединения.
+  dates:
+  - 1951 — родился в Каире
+  - 1971 — New York Dolls
+  - 1975 — последние туры группы
+  - 2021 — умер
+  career:
+  - New York Dolls (1973)
+  - Too Much Too Soon (1974)
+  - Группа The Criminals
+  - Сольный Sylvain Sylvain (1979)
 reviewed: false

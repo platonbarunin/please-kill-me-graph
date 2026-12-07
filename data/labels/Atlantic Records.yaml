@@ -10,8 +10,14 @@ enwiki: https://en.wikipedia.org/wiki/Atlantic_Records
 ruwiki: https://ru.wikipedia.org/wiki/Atlantic_Records
 photo: null
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский лейбл, начинавший с джаза и ритм-энд-блюза. В 1970-х выпускал Mink DeVille и много рок-групп.
+  dates:
+  - 1947 — основание
+  - 1960-е — главный соул-лейбл Америки
+  - 1970-е — рок-каталог
+  career:
+  - Записи Рэя Чарльза и Ареты Франклин
+  - Каталог Led Zeppelin
+  - Альбомы Mink DeVille
 reviewed: false
 memberships: []

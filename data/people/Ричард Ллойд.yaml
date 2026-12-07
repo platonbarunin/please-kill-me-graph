@@ -14,10 +14,18 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Richard_Lloyd_(guitarist).jpg
 memberships:
 - org: Television
-  role: null
-  years: null
+  role: гитарист
+  years: 1973–1978, 1992–2007
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский гитарист, сооснователь Television. Его дуэли с Томом Верленом — основа альбома Marquee Moon.
+  dates:
+  - 1951 — родился
+  - 1973 — основание Television
+  - 1977 — Marquee Moon
+  - 2026 — умер
+  career:
+  - Marquee Moon (1977)
+  - Adventure (1978)
+  - Сольный Alchemy (1979)
+  - Гитара у Мэттью Свита
 reviewed: false

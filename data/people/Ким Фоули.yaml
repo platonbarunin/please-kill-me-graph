@@ -14,7 +14,14 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Kim_Fowley.jpg
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский продюсер, автор песен и музыкант, культовая фигура голливудского рока. Собрал и вёл группу The Runaways.
+  dates:
+  - 1939 — родился
+  - 1960-е — новинки-хиты как продюсер
+  - 1975 — The Runaways
+  - 2015 — умер
+  career:
+  - Продюсер «Alley Oop» (1960)
+  - Менеджер The Runaways
+  - Десятки сольных пластинок
 reviewed: false

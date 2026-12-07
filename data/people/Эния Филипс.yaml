@@ -14,7 +14,14 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Anya_Phillips,_circa_late_1970s_(cropped).jpg
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Тайваньско-американская модельер и менеджер, сооснователь клуба Mudd Club. Подруга и менеджер Джеймса Ченса, задавшая стиль ноу-вейва.
+  dates:
+  - 1955 — родилась
+  - 1978 — сооснователь Mudd Club
+  - 1979 — менеджер James Chance and the Contortions
+  - 1981 — умерла
+  career:
+  - Mudd Club
+  - Стиль сцены ноу-вейв
+  - Менеджмент The Contortions
 reviewed: false

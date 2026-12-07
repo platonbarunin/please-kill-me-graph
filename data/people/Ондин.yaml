@@ -10,7 +10,14 @@ ruwiki: null
 photo: null
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский актёр, одна из центральных фигур Фабрики Уорхола. Его импровизации — главное в фильмах Chelsea Girls и в романе Уорхола «a».
+  dates:
+  - 1937 — родился
+  - 1966 — Chelsea Girls
+  - 1968 — роман Уорхола «a»
+  - 1989 — умер
+  career:
+  - Chelsea Girls (1966)
+  - The Loves of Ondine (1967)
+  - 'Голос романа a: A Novel'
 reviewed: false

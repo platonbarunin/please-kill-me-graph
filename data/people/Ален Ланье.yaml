@@ -14,7 +14,13 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Blue_%C3%96yster_Cult_Lanier_cropped.jpg
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский клавишник и гитарист, участник Blue Öyster Cult с самого основания. Долгое время был партнёром Патти Смит.
+  dates:
+  - 1946 — родился
+  - 1967 — в составе будущих Blue Öyster Cult
+  - 2013 — умер
+  career:
+  - Клавишные и гитара в Blue Öyster Cult
+  - Участвовал в записи Horses Патти Смит
+  - Соавтор песен Blue Öyster Cult
 reviewed: false

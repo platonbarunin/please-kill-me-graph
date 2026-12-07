@@ -12,9 +12,19 @@ photo:
   author: Steve Terrell
   license: CC BY 2.0
   source: https://commons.wikimedia.org/wiki/File:Steve_Mackay_(15210162611_905649c60e_n)_(cropped).jpg
-memberships: []
+memberships:
+- org: The Stooges
+  role: саксофонист
+  years: 1970, 2003–2013
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский саксофонист, игравший в The Stooges на альбоме Fun House. Его дикий тенор звучит в песнях «1970» и «Fun House».
+  dates:
+  - 1949 — родился
+  - 1970 — Fun House
+  - 2003 — возвращается в The Stooges
+  - 2015 — умер
+  career:
+  - Fun House (1970)
+  - Концерты The Stooges 2003–2013
+  - Работа с Commander Cody
 reviewed: false

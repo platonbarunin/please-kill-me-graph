@@ -15,10 +15,19 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Wayne_Kramer_-_Fabrik_Hamburg_2018_04.jpg
 memberships:
 - org: MC5
-  role: null
-  years: null
+  role: гитарист
+  years: 1963–1972
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский гитарист, сооснователь MC5. После тюремного срока стал композитором и основал фонд помощи заключённым.
+  dates:
+  - 1948 — родился
+  - 1963 — основание MC5
+  - 1969 — Kick Out the Jams
+  - 2009 — фонд Jail Guitar Doors
+  - 2024 — умер
+  career:
+  - Kick Out the Jams (1969)
+  - Back in the USA (1970)
+  - Сольный The Hard Stuff (1995)
+  - Jail Guitar Doors USA
 reviewed: false

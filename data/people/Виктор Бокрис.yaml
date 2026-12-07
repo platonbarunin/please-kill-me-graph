@@ -14,7 +14,14 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Victor_bockris.jpg
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Британско-американский писатель, биограф людей этой сцены. Писал о Лу Риде, Уорхоле, Берроузе, Patti Smith и Blondie.
+  dates:
+  - 1949 — родился
+  - 1970-е — пишет о нью-йоркской сцене
+  - 1989 — биография Уорхола
+  career:
+  - 'Warhol: The Biography'
+  - 'Transformer: The Lou Reed Story'
+  - 'Uptight: The Velvet Underground Story'
+  - Beat Punks
 reviewed: false

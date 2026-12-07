@@ -14,7 +14,14 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:John_Belushi_at_the_32nd_Annual_Radio_and_Television_Correspondents_Association_Dinner_-_NARA_-_30805929.jpg
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский комик и актёр, звезда первого сезона Saturday Night Live. Вместе с Дэном Эйкройдом создал The Blues Brothers.
+  dates:
+  - 1949 — родился в Чикаго
+  - 1975 — Saturday Night Live
+  - 1980 — фильм «Братья Блюз»
+  - 1982 — умер
+  career:
+  - Saturday Night Live (1975–1979)
+  - «Зверинец» (1978)
+  - «Братья Блюз» (1980)
 reviewed: false

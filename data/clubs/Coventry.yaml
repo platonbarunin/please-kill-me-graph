@@ -5,8 +5,12 @@ aliases:
 - Ковентри
 qid: ''
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Клуб в Квинсе, Нью-Йорк, одна из площадок глэм-сцены начала 1970-х. Там выступали New York Dolls и молодые Kiss.
+  dates:
+  - 1970-е — концерты глэм- и панк-групп
+  career:
+  - Концерты New York Dolls
+  - Ранние выступления Kiss
+  - Сцена глэма в Квинсе
 reviewed: false
 memberships: []

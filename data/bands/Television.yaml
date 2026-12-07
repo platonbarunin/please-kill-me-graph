@@ -13,8 +13,16 @@ photo:
   license: CC BY-SA 3.0
   source: https://commons.wikimedia.org/wiki/File:Television.jpg
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американская группа Тома Верлена, первая из рок-групп, игравших в CBGB. Их длинные переплетения гитар повлияли на пост-панк и альтернативу.
+  dates:
+  - 1973 — основание
+  - 1974 — первые концерты в CBGB
+  - 1975 — уход Ричарда Хелла
+  - 1977 — Marquee Moon
+  - 1978 — распад
+  career:
+  - Marquee Moon (1977)
+  - Adventure (1978)
+  - Сингл «Little Johnny Jewel» (1975)
 reviewed: false
 memberships: []

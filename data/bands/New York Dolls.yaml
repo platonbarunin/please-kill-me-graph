@@ -14,8 +14,17 @@ photo:
   license: CC BY 2.0
   source: https://commons.wikimedia.org/wiki/File:New_York_Dolls_(2006).jpg
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американская глэм-панк-группа из Нью-Йорка, игравшая в женской одежде и с макияжем. Выпустили всего два альбома, но стали мостом между глэмом и панком.
+  dates:
+  - 1971 — основание
+  - 1972 — смерть Билли Мурсии
+  - 1973 — дебютный альбом, продюсер Тод Рандгрен
+  - 1975 — Малькольм Макларен становится менеджером
+  - 2004 — воссоединение
+  career:
+  - New York Dolls (1973)
+  - Too Much Too Soon (1974)
+  - «Personality Crisis»
+  - «Trash» и «Jet Boy»
 reviewed: false
 memberships: []

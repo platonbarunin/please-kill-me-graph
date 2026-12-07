@@ -14,10 +14,16 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Blondie_(Gary_Valentine_Lachman).jpg
 memberships:
 - org: Blondie
-  role: null
-  years: null
+  role: басист
+  years: 1975–1977
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский музыкант и писатель, басист раннего Blondie. Под настоящим именем Гэри Лахман пишет книги о мистике и эзотерике.
+  dates:
+  - 1955 — родился
+  - 1975 — присоединяется к Blondie
+  - 1977 — уходит из группы
+  career:
+  - Автор песни Blondie «(I'm Always Touched by Your) Presence, Dear»
+  - Мемуары New York Rocker
+  - Книги о мистицизме
 reviewed: false

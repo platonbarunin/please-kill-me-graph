@@ -3,9 +3,12 @@ type: people
 original: Jeff Magnum
 aliases: []
 qid: ''
-memberships: []
+memberships:
+- org: Dead Boys
+  role: басист
+  years: 1976–1979
 text:
-  bio: ''
+  bio: Басист Dead Boys, вместе с группой переехавший из Кливленда в Нью-Йорк. Играл на альбоме Young, Loud and Snotty.
   dates: []
   career: []
 reviewed: false

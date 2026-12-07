@@ -10,7 +10,13 @@ ruwiki: null
 photo: null
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский актёр, снявшийся у Уорхола в I, a Man. Был близким другом Джима Моррисона.
+  dates:
+  - 1940 — родился
+  - 1967 — I, a Man
+  - 1982 — умер
+  career:
+  - I, a Man (1967)
+  - Дружба с Моррисоном
+  - Театральные работы в Нью-Йорке
 reviewed: false

@@ -14,10 +14,18 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Steven_Tyler_by_Gage_Skidmore_3.jpg
 memberships:
 - org: Aerosmith
-  role: null
-  years: null
+  role: вокалист
+  years: 1970–
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский певец, вокалист Aerosmith. Отец актрисы Лив Тайлер, рождённой от Биби Бьюэл.
+  dates:
+  - 1948 — родился
+  - 1970 — основание Aerosmith
+  - 1975 — Toys in the Attic
+  - 2001 — Зал славы рок-н-ролла
+  career:
+  - Toys in the Attic (1975)
+  - «Dream On» и «Walk This Way»
+  - Permanent Vacation (1987)
+  - Судья American Idol
 reviewed: false

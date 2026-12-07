@@ -14,8 +14,14 @@ photo:
   license: Public domain
   source: https://commons.wikimedia.org/wiki/File:New_Musical_Express_May_16,_1981.jpg
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Британский музыкальный еженедельник, одна из главных площадок панк-журналистики 1970-х. Позже стал сайтом.
+  dates:
+  - 1952 — основание
+  - 1976 — приходят молодые авторы-панки
+  - 2018 — конец печатного выпуска
+  career:
+  - Статьи Мика Фаррена
+  - Тексты Джули Берчилл и Тони Парсонса
+  - NME Awards
 reviewed: false
 memberships: []

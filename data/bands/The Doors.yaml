@@ -14,8 +14,16 @@ photo:
   license: Public domain
   source: https://commons.wikimedia.org/wiki/File:Doors_electra_publicity_photo.JPG
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американская рок-группа из Лос-Анджелеса с Джимом Моррисоном во главе. Мрачная поэзия и театральность Моррисона повлияли на Игги Попа и многих панков.
+  dates:
+  - 1965 — основание
+  - 1967 — дебютный альбом и «Light My Fire»
+  - 1971 — L.A. Woman и смерть Моррисона
+  - 1993 — Зал славы рок-н-ролла
+  career:
+  - The Doors (1967)
+  - Strange Days (1967)
+  - Morrison Hotel (1970)
+  - L.A. Woman (1971)
 reviewed: false
 memberships: []

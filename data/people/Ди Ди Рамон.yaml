@@ -16,13 +16,21 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Dee_Dee_Ramone.jpg
 memberships:
 - org: Ramones
-  role: null
-  years: null
+  role: басист
+  years: 1974–1989
 - org: Sire Records
   role: артист лейбла
   years: null
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский басист и сооснователь Ramones, главный автор песен группы. Написал «53rd & 3rd» и вместе с Ричардом Хеллом — «Chinese Rocks».
+  dates:
+  - 1951 — родился
+  - 1974 — основание Ramones
+  - 1989 — уходит из группы
+  - 2002 — умер
+  career:
+  - Автор «53rd & 3rd», «Commando», «Poison Heart»
+  - Соавтор «Chinese Rocks»
+  - 'Мемуары Poison Heart: Surviving the Ramones'
+  - Зал славы рок-н-ролла (2002)
 reviewed: false

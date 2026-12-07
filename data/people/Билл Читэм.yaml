@@ -3,17 +3,25 @@ type: people
 original: Bill Cheatham
 aliases: []
 qid: Q4908470
-born: null
+born: '1948-07-06'
 died: '1997-02-03'
 enwiki: https://en.wikipedia.org/wiki/Bill_Cheatham
 ruwiki: null
 photo: null
 memberships:
 - org: The Stooges
-  role: null
-  years: null
+  role: роуди
+  years: гитарист, 1970–1971
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский гитарист, школьный друг Рона Эштона и роуди The Stooges. Недолго играл в группе на ритм-гитаре и басу.
+  dates:
+  - 1948 — родился
+  - 1970-е — играет в The Stooges
+  - 1997 — умер
+  career:
+  - Роуди The Stooges
+  - Участник концертов в клубе Ungano's
+  - 'Запись Have Some Fun: Live at Ungano''s'
 reviewed: false
+overrides:
+  born: '1948-07-06'

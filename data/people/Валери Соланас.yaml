@@ -14,7 +14,14 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Valerie_Solanas_1968_2.jpg
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американская радикальная феминистка, автор «Манифеста ОПУМ». В 1968 году стреляла в Энди Уорхола и тяжело ранила его.
+  dates:
+  - 1936 — родилась
+  - 1967 — Манифест SCUM
+  - 1968 — покушение на Уорхола
+  - 1988 — умерла
+  career:
+  - SCUM Manifesto (1967)
+  - Роль в фильме Уорхола I, a Man
+  - Пьеса Up Your Ass
 reviewed: false

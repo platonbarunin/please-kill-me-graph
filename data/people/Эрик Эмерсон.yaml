@@ -10,7 +10,15 @@ ruwiki: null
 photo: null
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский актёр, танцор и музыкант, суперзвезда Уорхола. Пел в глэм-группе Magic Tramps и погиб в 30 лет.
+  dates:
+  - 1944 — родился
+  - 1966 — Chelsea Girls
+  - 1968 — Lonesome Cowboys
+  - 1975 — погиб
+  career:
+  - Chelsea Girls (1966)
+  - Lonesome Cowboys (1968)
+  - Heat (1972)
+  - Magic Tramps
 reviewed: false

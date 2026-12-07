@@ -11,8 +11,16 @@ enwiki: https://en.wikipedia.org/wiki/Elektra_Records
 ruwiki: https://ru.wikipedia.org/wiki/Elektra_Records
 photo: null
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский лейбл, основанный Джейком Хольцманом. В конце 1960-х подписал The Doors, MC5 и The Stooges.
+  dates:
+  - 1950 — основание
+  - 1966 — подписаны The Doors
+  - 1968 — подписаны MC5 и The Stooges
+  - 1970 — продажа Warner
+  career:
+  - The Doors (1967)
+  - Kick Out the Jams MC5 (1969)
+  - The Stooges (1969) и Fun House (1970)
+  - 'Позже Television: Marquee Moon (1977)'
 reviewed: false
 memberships: []

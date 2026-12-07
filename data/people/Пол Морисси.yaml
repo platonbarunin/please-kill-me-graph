@@ -12,9 +12,23 @@ photo:
   author: XmchaikenX
   license: CC BY-SA 4.0
   source: https://commons.wikimedia.org/wiki/File:Paul_Morrissey_photobooth_self_portrait_1967.jpg
-memberships: []
+memberships:
+- org: The Velvet Underground
+  role: менеджер
+  years: 1965–1967
+- org: Фабрика Уорхола
+  role: режиссёр
+  years: 1965–1974
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский режиссёр, правая рука Уорхола в кино и менеджер Velvet Underground. Снял трилогию Flesh, Trash и Heat.
+  dates:
+  - 1938 — родился
+  - 1965 — начинает работать с Уорхолом
+  - 1966 — менеджер Velvet Underground
+  - 2024 — умер
+  career:
+  - Flesh (1968)
+  - Trash (1970)
+  - Heat (1972)
+  - «Плоть для Франкенштейна» (1973)
 reviewed: false

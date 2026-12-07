@@ -16,8 +16,17 @@ memberships:
 - org: Sire Records
   role: артист лейбла
   years: null
+- org: Richard Hell and the Voidoids
+  role: гитарист
+  years: 1976–1979
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский гитарист, один из основателей Richard Hell and the Voidoids. Позже играл с The Clash, Мэттью Свитом и Shriekback.
+  dates:
+  - 1955 — родился
+  - 1976 — вместе с Ричардом Хеллом собирает Voidoids
+  - 1977 — выходит альбом Blank Generation
+  career:
+  - Гитара на альбоме Blank Generation (1977)
+  - Сессионная работа с The Clash на Sandinista! (1980)
+  - Многолетняя карьера студийного и концертного гитариста
 reviewed: false

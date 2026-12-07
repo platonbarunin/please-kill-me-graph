@@ -14,10 +14,18 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Brian_Eno_2015.png
 memberships:
 - org: Roxy Music
-  role: null
-  years: null
+  role: синтезатор
+  years: 1971–1973
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Британский музыкант и продюсер, пионер эмбиента. Начинал синтезаторщиком Roxy Music, потом работал с Боуи, Talking Heads и U2.
+  dates:
+  - 1948 — родился
+  - 1971 — присоединяется к Roxy Music
+  - 1977 — берлинская трилогия с Боуи
+  - 1978 — Music for Airports
+  career:
+  - Roxy Music (1972) и For Your Pleasure (1973)
+  - Here Come the Warm Jets (1974)
+  - 'Продюсер Talking Heads: Remain in Light (1980)'
+  - Music for Airports (1978)
 reviewed: false

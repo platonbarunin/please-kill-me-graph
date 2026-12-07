@@ -14,10 +14,16 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Brian-Jones-1965_(cropped).jpg
 memberships:
 - org: The Rolling Stones
-  role: null
-  years: null
+  role: гитарист
+  years: основатель, 1962–1969
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Британский музыкант, основатель The Rolling Stones, давший группе имя. Был уволен из группы и через месяц утонул в собственном бассейне.
+  dates:
+  - 1942 — родился
+  - 1962 — основание The Rolling Stones
+  - 1969 — уходит из группы и умирает
+  career:
+  - Слайд-гитара в ранних Rolling Stones
+  - Ситар в «Paint It Black»
+  - Мультиинструменталист на Aftermath (1966)
 reviewed: false

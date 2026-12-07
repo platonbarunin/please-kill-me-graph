@@ -3,9 +3,12 @@ type: people
 original: Tommy Dean
 aliases: []
 qid: ''
-memberships: []
+memberships:
+- org: Max's Kansas City
+  role: владелец
+  years: 1975–1981
 text:
-  bio: ''
+  bio: Владелец Max's Kansas City после его повторного открытия в 1975 году. При нём клуб стал площадкой для панка.
   dates: []
   career: []
 reviewed: false

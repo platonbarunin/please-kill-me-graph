@@ -16,7 +16,14 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:James_Chance_2010_(cropped).jpg
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский саксофонист и певец, одна из главных фигур ноу-вейва. Смешивал фри-джаз, фанк и панк.
+  dates:
+  - 1953 — родился
+  - 1977 — James Chance and the Contortions
+  - 1978 — сборник No New York
+  - 2024 — умер
+  career:
+  - Сборник No New York (1978)
+  - Buy (1979)
+  - Off White (1979) под именем James White and the Blacks
 reviewed: false

@@ -15,7 +15,13 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Mickey_Leigh.jpg
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский музыкант и писатель, младший брат Джоуи Рамона. Рядом с Ramones с самого начала, позже написал книгу о брате.
+  dates:
+  - 1954 — родился
+  - 1974 — помогает Ramones на первых концертах
+  - 2009 — книга I Slept with Joey Ramone
+  career:
+  - Группа Stop и The Rattlers
+  - I Slept with Joey Ramone (2009)
+  - Продюсер посмертных записей Джоуи
 reviewed: false

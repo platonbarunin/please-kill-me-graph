@@ -15,13 +15,21 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Johnny_Ramone_in_Japan_(cropped).jpg
 memberships:
 - org: Ramones
-  role: null
-  years: null
+  role: гитарист
+  years: 1974–1996
 - org: Sire Records
   role: артист лейбла
   years: null
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский гитарист, сооснователь Ramones, чей быстрый сплошной аккордовый звук стал основой панк-гитары. Играл с группой все 22 года.
+  dates:
+  - 1948 — родился
+  - 1974 — основание Ramones
+  - 1976 — дебютный альбом Ramones
+  - 2004 — умер
+  career:
+  - Ramones (1976)
+  - Rocket to Russia (1977)
+  - Более 2000 концертов с группой
+  - Зал славы рок-н-ролла (2002)
 reviewed: false

@@ -14,7 +14,15 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Vivienne_Westwood_Life_Ball_2011_a_(cropped).jpg
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Британский модельер, вместе с Малькольмом Маклареном придумавшая визуальный стиль панка. Позже стала одним из самых известных дизайнеров мира.
+  dates:
+  - 1941 — родилась
+  - 1971 — магазин на Кингс-роуд с Маклареном
+  - 1976 — бутик SEX и одежда Sex Pistols
+  - 2022 — умерла
+  career:
+  - Бутики Let It Rock, SEX, Seditionaries
+  - Одежда Sex Pistols
+  - Коллекция Pirate (1981)
+  - Звание дамы Британской империи
 reviewed: false

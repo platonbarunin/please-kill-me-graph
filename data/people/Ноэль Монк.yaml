@@ -3,9 +3,12 @@ type: people
 original: Noel Monk
 aliases: []
 qid: ''
-memberships: []
+memberships:
+- org: Sex Pistols
+  role: дорожный менеджер
+  years: '1978'
 text:
-  bio: ''
+  bio: Дорожный менеджер Sex Pistols в их единственном американском туре 1978 года. Написал об этом туре книгу.
   dates: []
   career: []
 reviewed: false

@@ -15,7 +15,15 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Candy_Darling_in_Silent_Night,_Bloody_Night.png
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американская актриса-трансгендер, суперзвезда Уорхола. Её воспел Лу Рид в «Candy Says» и «Walk on the Wild Side».
+  dates:
+  - 1944 — родилась
+  - 1968 — фильм Flesh
+  - 1971 — Women in Revolt
+  - 1974 — умерла
+  career:
+  - Flesh (1968)
+  - Women in Revolt (1971)
+  - Пьеса Теннесси Уильямса Small Craft Warnings
+  - Героиня песен Лу Рида
 reviewed: false

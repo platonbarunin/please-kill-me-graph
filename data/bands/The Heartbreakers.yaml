@@ -10,8 +10,15 @@ enwiki: https://en.wikipedia.org/wiki/The_Heartbreakers
 ruwiki: https://ru.wikipedia.org/wiki/Johnny_Thunders_%26_The_Heartbreakers
 photo: null
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американская панк-группа Джонни Фандерса и Джерри Нолана после ухода из New York Dolls. В первом составе играл Ричард Хелл.
+  dates:
+  - 1975 — основание
+  - 1976 — тур Anarchy с Sex Pistols в Англии
+  - 1977 — L.A.M.F.
+  - 1978 — распад
+  career:
+  - L.A.M.F. (1977)
+  - «Chinese Rocks»
+  - «Born to Lose»
 reviewed: false
 memberships: []

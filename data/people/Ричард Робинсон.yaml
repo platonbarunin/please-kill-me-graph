@@ -8,9 +8,12 @@ died: '2018-01-01'
 enwiki: null
 ruwiki: null
 photo: null
-memberships: []
+memberships:
+- org: Rock Scene
+  role: редактор
+  years: 1973–
 text:
-  bio: ''
+  bio: Продюсер, писатель и редактор, вместе с женой Лизой Робинсон издававший Rock Scene. Спродюсировал первый сольный альбом Лу Рида.
   dates: []
   career: []
 reviewed: false

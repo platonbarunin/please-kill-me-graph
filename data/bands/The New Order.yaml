@@ -10,8 +10,13 @@ enwiki: https://en.wikipedia.org/wiki/The_New_Order_(band)
 ruwiki: null
 photo: null
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американская хард-рок-группа Рона Эштона из Лос-Анджелеса. Существовала недолго и не выпустила полноценного альбома.
+  dates:
+  - 1975 — основание
+  - 1976 — распад
+  career:
+  - Состав с Роном Эштоном и Дэннисом Томпсоном
+  - Вокалист Дэйв Гилберт из The Rockets
+  - Посмертные сборники записей
 reviewed: false
 memberships: []

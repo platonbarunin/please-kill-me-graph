@@ -13,7 +13,15 @@ memberships:
   role: артист лейбла
   years: null
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американская певица, актриса и публицистка, игравшая у Уорхола в Pork. Работала пиарщицей Дэвида Боуи, потом записала панк-альбомы в Англии.
+  dates:
+  - 1943 — родилась
+  - 1971 — Pork
+  - 1972 — публицистка Боуи в MainMan
+  - 1978 — альбом Bad Girl
+  career:
+  - Andy Warhol's Pork (1971)
+  - Пиар Боуи
+  - Bad Girl (1978) на RCA
+  - Мемуары Lick Me
 reviewed: false

@@ -9,9 +9,20 @@ died: '2014-02-13'
 enwiki: https://en.wikipedia.org/wiki/Marty_Thau
 ruwiki: null
 photo: null
-memberships: []
+memberships:
+- org: New York Dolls
+  role: менеджер
+  years: 1972–1975
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский продюсер и менеджер New York Dolls. Основал лейбл Red Star Records и спродюсировал дебют Suicide.
+  dates:
+  - 1938 — родился
+  - 1972 — менеджер New York Dolls
+  - 1977 — Red Star Records
+  - 2014 — умер
+  career:
+  - Менеджер New York Dolls
+  - Сопродюсер Suicide (1977)
+  - Red Star Records
+  - Сборник 2×5 (1980) о группах Max's Kansas City
 reviewed: false

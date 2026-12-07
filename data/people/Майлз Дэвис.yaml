@@ -14,7 +14,14 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Miles_Davis_by_Palumbo_cropped.jpg
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский трубач и композитор, одна из важнейших фигур джаза. Несколько раз менял джаз целиком, от кул-джаза до фьюжна.
+  dates:
+  - 1926 — родился
+  - 1959 — Kind of Blue
+  - 1970 — Bitches Brew
+  - 1991 — умер
+  career:
+  - Birth of the Cool (1957)
+  - Kind of Blue (1959)
+  - Bitches Brew (1970)
 reviewed: false

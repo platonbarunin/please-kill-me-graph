@@ -3,9 +3,12 @@ type: people
 original: Susan Pile
 aliases: []
 qid: ''
-memberships: []
+memberships:
+- org: Фабрика Уорхола
+  role: помощница
+  years: null
 text:
-  bio: ''
+  bio: Работала на Фабрике ассистенткой у Уорхола и Маланги и присматривала за маленьким сыном Нико. Позже занялась рекламой в кинобизнесе.
   dates: []
   career: []
 reviewed: false

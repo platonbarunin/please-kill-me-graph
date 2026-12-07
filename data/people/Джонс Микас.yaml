@@ -14,7 +14,15 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Jonas_Mekas.jpg
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Литовско-американский режиссёр и поэт, «крёстный отец» американского авангардного кино. Сооснователь Anthology Film Archives.
+  dates:
+  - 1922 — родился в Литве
+  - 1949 — переезжает в Нью-Йорк
+  - 1962 — Film-Makers' Cooperative
+  - 2019 — умер
+  career:
+  - Журнал Film Culture
+  - Колонка о кино в The Village Voice
+  - Фильм Walden (1969)
+  - Anthology Film Archives
 reviewed: false

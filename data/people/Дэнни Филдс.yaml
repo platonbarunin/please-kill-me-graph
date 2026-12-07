@@ -12,9 +12,23 @@ photo:
   author: ELYella
   license: CC BY-SA 4.0
   source: https://commons.wikimedia.org/wiki/File:Danny_Fields_2017_(cropped).jpg
-memberships: []
+memberships:
+- org: Elektra Records
+  role: сотрудник
+  years: 1967–1969
+- org: Ramones
+  role: менеджер
+  years: 1975–1980
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский менеджер, публицист и журналист, одна из ключевых закулисных фигур панка. Подписал MC5 и The Stooges на Elektra, позже стал менеджером Ramones.
+  dates:
+  - 1939 — родился
+  - 1968 — работает в Elektra
+  - 1975 — становится менеджером Ramones
+  - 2016 — фильм Danny Says
+  career:
+  - Подписание MC5 и The Stooges
+  - Менеджер Ramones (1975–1980)
+  - Редактор журнала 16
+  - Документальный фильм о нём Danny Says (2016)
 reviewed: false

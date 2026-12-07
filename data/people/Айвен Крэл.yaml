@@ -14,13 +14,21 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Ival_Kral_1978.jpg
 memberships:
 - org: Blondie
-  role: null
-  years: null
+  role: басист
+  years: '1974'
 - org: Patti Smith Group
-  role: null
-  years: null
+  role: гитарист
+  years: басист, 1975–1979
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Чешско-американский музыкант, эмигрировавший в Нью-Йорк подростком. Гитарист и басист Patti Smith Group, соавтор многих её песен, позже работал с Игги Попом.
+  dates:
+  - 1948 — родился в Праге
+  - 1966 — семья переезжает в США
+  - 1975 — играет на альбоме Horses
+  - 2020 — умер
+  career:
+  - Ранний состав Blondie (1974)
+  - 'Patti Smith Group: Horses, Radio Ethiopia, Easter, Wave'
+  - Соавтор «Dancing Barefoot» и других песен Патти Смит
+  - Гитарист в группе Игги Попа (1980-е)
 reviewed: false

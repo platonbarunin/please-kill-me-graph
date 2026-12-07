@@ -17,7 +17,15 @@ memberships:
   role: артист лейбла
   years: null
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский певец и автор песен, лидер Mink DeVille, одной из групп ранней сцены CBGB. Смешивал рок с соулом, блюзом и латиноамериканской музыкой.
+  dates:
+  - 1950 — родился
+  - 1974 — основание Mink DeVille
+  - 1977 — дебютный альбом Cabretta
+  - 2009 — умер
+  career:
+  - Cabretta (1977)
+  - Песня «Spanish Stroll»
+  - Сольный альбом Victory Mixture (1990)
+  - Номинация на «Оскар» за песню к «Принцессе-невесте»
 reviewed: false

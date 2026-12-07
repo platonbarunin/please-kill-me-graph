@@ -15,7 +15,14 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Susan_Hoffman.jpg
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американская актриса и писательница, суперзвезда Уорхола конца 1960-х. Была рядом во время покушения на Уорхола.
+  dates:
+  - 1938 — родилась
+  - 1967 — фильмы Уорхола
+  - 1969 — Blue Movie
+  - 1970 — роман Superstar
+  career:
+  - 'Фильмы Уорхола: The Nude Restaurant, Lonesome Cowboys, Blue Movie'
+  - Роман Superstar (1970)
+  - Роль в фильме Аньес Варда Lions Love (1969)
 reviewed: false

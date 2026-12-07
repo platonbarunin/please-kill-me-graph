@@ -5,7 +5,9 @@ aliases: []
 qid: ''
 memberships: []
 text:
-  bio: ''
+  bio: Американский фотограф, снимавший CBGB и его посетителей в конце 1970-х. Работал ночью с доступным светом, без вспышки.
   dates: []
-  career: []
+  career:
+  - Книга History Is Made at Night (2017)
+  - Портреты Патти Смит, Ramones, Television
 reviewed: false

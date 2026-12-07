@@ -8,9 +8,17 @@ died: null
 enwiki: https://en.wikipedia.org/wiki/Lisa_Robinson
 ruwiki: null
 photo: null
-memberships: []
+memberships:
+- org: Rock Scene
+  role: редактор
+  years: 1973–
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американская журналистка и писательница, много лет освещавшая рок-сцену. Сейчас пишущий редактор Vanity Fair.
+  dates:
+  - 1970-е — редактор Hit Parader и Rock Scene
+  - 2014 — мемуары There Goes Gravity
+  career:
+  - Редактор Rock Scene
+  - Колонки в New York Post
+  - There Goes Gravity (2014)
 reviewed: false

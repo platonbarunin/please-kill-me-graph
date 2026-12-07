@@ -14,7 +14,15 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:La_Monte_Young_(Stampa_Sera,_1970).png
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский композитор, один из основателей минимализма. Джон Кейл играл в его ансамбле Theatre of Eternal Music до Velvet Underground.
+  dates:
+  - 1935 — родился
+  - 1958 — Trio for Strings
+  - 1960-е — Theatre of Eternal Music
+  - 2026 — умер
+  career:
+  - Trio for Strings (1958)
+  - The Well-Tuned Piano
+  - Ансамбль с Джоном Кейлом и Тони Конрадом
+  - Dream House с Мэриан Зазилой
 reviewed: false

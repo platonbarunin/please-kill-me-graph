@@ -11,10 +11,16 @@ ruwiki: null
 photo: null
 memberships:
 - org: New York Dolls
-  role: null
-  years: null
+  role: барабанщик
+  years: 1971–1972
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Колумбийско-американский барабанщик, первый ударник New York Dolls. Умер в 21 год в Лондоне во время первого британского тура группы.
+  dates:
+  - 1951 — родился в Боготе
+  - 1971 — основание New York Dolls
+  - 1972 — умер в Лондоне
+  career:
+  - Первый барабанщик New York Dolls
+  - Играл на ранних концертах группы в Mercer Arts Center
+  - Его смерть в 1972 году стала первой трагедией сцены
 reviewed: false

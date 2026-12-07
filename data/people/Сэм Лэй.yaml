@@ -14,7 +14,14 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Sam_Lay_2012.jpg
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский блюзовый барабанщик, игравший с Хаулин Вулфом, Полом Баттерфилдом и Бобом Диланом. Учил юного Игги Попа играть на барабанах.
+  dates:
+  - 1935 — родился
+  - 1965 — Ньюпортский фестиваль с Диланом
+  - 2015 — Зал славы рок-н-ролла
+  - 2022 — умер
+  career:
+  - The Paul Butterfield Blues Band
+  - Альбом Мадди Уотерса Fathers and Sons (1969)
+  - Работа с Хаулин Вулфом и Мадди Уотерсом
 reviewed: false

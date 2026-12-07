@@ -14,10 +14,18 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Chris_Stein_2014.jpg
 memberships:
 - org: Blondie
-  role: null
-  years: null
+  role: гитарист
+  years: 1974–
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский гитарист, сооснователь Blondie вместе с Дебби Харри. Также известный фотограф нью-йоркской сцены.
+  dates:
+  - 1950 — родился
+  - 1974 — основание Blondie
+  - 1978 — Parallel Lines
+  - 1982 — музыка к фильму Wild Style
+  career:
+  - Соавтор «Heart of Glass» и «Rapture»
+  - Parallel Lines (1978)
+  - Саундтрек Wild Style (1982)
+  - 'Фотокнига Negative: Me, Blondie, and the Advent of Punk'
 reviewed: false

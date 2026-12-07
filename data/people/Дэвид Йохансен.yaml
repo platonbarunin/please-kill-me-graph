@@ -16,10 +16,18 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:David_Johansen_at_SO36.jpg
 memberships:
 - org: New York Dolls
-  role: null
-  years: null
+  role: вокалист
+  years: 1971–1977, 2004–2011
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский певец, вокалист New York Dolls. Позже имел успех под именем Бастер Пойндекстер.
+  dates:
+  - 1950 — родился
+  - 1971 — New York Dolls
+  - 1973 — дебютный альбом
+  - 2025 — умер
+  career:
+  - New York Dolls (1973)
+  - Too Much Too Soon (1974)
+  - Бастер Пойндекстер и «Hot Hot Hot»
+  - Роль в «Новой рождественской сказке» (1988)
 reviewed: false

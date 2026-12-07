@@ -10,13 +10,21 @@ ruwiki: null
 photo: null
 memberships:
 - org: Dead Boys
-  role: null
-  years: null
+  role: вокалист
+  years: 1976–1979
 - org: Lords of the New Church
-  role: null
-  years: null
+  role: вокалист
+  years: 1981–1989
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский певец из Огайо, фронтмен Dead Boys, а потом The Lords of the New Church. Известен опасными выходками на сцене.
+  dates:
+  - 1949 — родился
+  - 1976 — Dead Boys
+  - 1977 — Young, Loud and Snotty
+  - 1990 — умер в Париже
+  career:
+  - Young, Loud and Snotty (1977)
+  - «Sonic Reducer»
+  - The Lords of the New Church
+  - Роль в фильме Polyester Джона Уотерса
 reviewed: false

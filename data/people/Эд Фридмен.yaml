@@ -10,7 +10,13 @@ ruwiki: null
 photo: null
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский поэт и драматург, связанный с Поэтическим проектом при церкви Святого Марка. Приехал в Нью-Йорк в 1971 году.
+  dates:
+  - 1950 — родился
+  - 1971 — переезжает в Нью-Йорк
+  - 1980-е — руководит Poetry Project
+  career:
+  - Poetry Project at St. Mark's
+  - Журнал Unnatural Acts
+  - Сборники стихов
 reviewed: false

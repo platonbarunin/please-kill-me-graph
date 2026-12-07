@@ -12,9 +12,19 @@ photo:
   author: Frstmedia
   license: Public domain
   source: https://commons.wikimedia.org/wiki/File:JacHolzman_copy_2.jpg
-memberships: []
+memberships:
+- org: Elektra Records
+  role: основатель
+  years: 1950–1973
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский продюсер, основатель Elektra Records. Подписал The Doors, Love, MC5 и The Stooges.
+  dates:
+  - 1931 — родился
+  - 1950 — основывает Elektra
+  - 1966 — подписывает The Doors
+  - 2011 — Зал славы рок-н-ролла
+  career:
+  - Основатель Elektra и Nonesuch
+  - Записи The Doors
+  - Подписание MC5 и The Stooges
 reviewed: false

@@ -10,7 +10,13 @@ ruwiki: null
 photo: null
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Германо-американский фотограф и активистка, снимавшая детройтскую рок- и джаз-сцену. Сооснователь партии «Белых пантер».
+  dates:
+  - 1940 — родилась в Германии
+  - 1959 — переезжает в США
+  - 1968 — White Panther Party
+  career:
+  - Фотографии MC5 и The Stooges
+  - Сооснователь White Panther Party
+  - Фотоархив джаза и блюза Детройта
 reviewed: false

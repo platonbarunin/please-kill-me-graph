@@ -29,6 +29,16 @@ if __name__ == "__main__":
     unittest.main()
 
 
+class TestOverrides(unittest.TestCase):
+    def test_overrides_win_over_wikidata(self):
+        old = {"born": "1956", "overrides": {"born": "1956", "photo": None}}
+        new = {"born": "1957", "photo": {"file": "x.jpg"}}
+        m = merge_facts(old, new)
+        self.assertEqual(m["born"], "1956")
+        self.assertIsNone(m["photo"])
+        self.assertEqual(m["overrides"], {"born": "1956", "photo": None})
+
+
 class TestMergeRoles(unittest.TestCase):
     def test_new_default_role_fills_empty_old(self):
         old = {"memberships": [{"org": "Sire Records", "role": None, "years": None}]}

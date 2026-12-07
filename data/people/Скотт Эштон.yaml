@@ -15,13 +15,21 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Scott_Asheton.jpg
 memberships:
 - org: The Stooges
-  role: null
-  years: null
+  role: барабанщик
+  years: 1967–1974, 2003–2014
 - org: Elektra Records
   role: артист лейбла
   years: null
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский барабанщик The Stooges, младший брат Рона Эштона. Его простая мощная игра — опора звука группы.
+  dates:
+  - 1949 — родился
+  - 1967 — основание The Stooges
+  - 1970 — Fun House
+  - 2014 — умер
+  career:
+  - The Stooges (1969)
+  - Fun House (1970)
+  - Raw Power (1973)
+  - Sonic's Rendezvous Band
 reviewed: false

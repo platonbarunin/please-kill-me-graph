@@ -11,7 +11,14 @@ ruwiki: null
 photo: null
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американская перформансистка и драматург, в юности актриса театра Уорхола и Джона Ваккаро. Её шоу о маргиналах и джентрификации идут в Нью-Йорке десятилетиями.
+  dates:
+  - 1950 — родилась
+  - 1967 — Театр нелепого Ваккаро
+  - 1971 — Women in Revolt
+  - 1990 — шоу Bitch! Dyke! Faghag! Whore!
+  career:
+  - Women in Revolt (1971)
+  - Bitch! Dyke! Faghag! Whore! (1990)
+  - Шоу Longing Lasts Longer
 reviewed: false

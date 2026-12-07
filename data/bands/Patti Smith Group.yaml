@@ -14,8 +14,16 @@ photo:
   license: CC BY-SA 2.0
   source: https://commons.wikimedia.org/wiki/File:Patti_Smith_in_Rosengrten_1978.jpg
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Группа Патти Смит, выросшая из её поэтических чтений под гитару Ленни Кая. Записала Horses — один из главных альбомов нью-йоркской сцены.
+  dates:
+  - 1974 — первый сингл «Hey Joe/Piss Factory»
+  - 1975 — Horses
+  - 1978 — Easter и «Because the Night»
+  - 1979 — Wave
+  career:
+  - Horses (1975)
+  - Radio Ethiopia (1976)
+  - Easter (1978)
+  - Wave (1979)
 reviewed: false
 memberships: []

@@ -14,7 +14,15 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Ed_Sanders_at_House_Divided.png
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский поэт, издатель и активист, участник группы The Fugs. Соединял бит-поколение и хиппи.
+  dates:
+  - 1939 — родился
+  - 1962 — журнал Fuck You
+  - 1965 — основание The Fugs
+  - 1971 — книга The Family о Мэнсоне
+  career:
+  - The Fugs
+  - 'Журнал Fuck You: A Magazine of the Arts'
+  - The Family (1971)
+  - Книжный Peace Eye Bookstore
 reviewed: false

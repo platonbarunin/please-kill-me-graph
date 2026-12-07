@@ -14,8 +14,16 @@ photo:
   license: CC BY 2.0
   source: https://commons.wikimedia.org/wiki/File:The_Clash_in_San_Diego,_1982_(cropped).jpg
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Британская панк-группа, «единственная группа, которая имеет значение». Добавила в панк регги, ска и открытую политику.
+  dates:
+  - 1976 — основание
+  - 1977 — дебютный альбом The Clash
+  - 1979 — London Calling
+  - 1986 — распад
+  career:
+  - The Clash (1977)
+  - London Calling (1979)
+  - Sandinista! (1980)
+  - Combat Rock (1982)
 reviewed: false
 memberships: []

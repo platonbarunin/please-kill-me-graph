@@ -15,19 +15,28 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Richard_Hell_3_by_David_Shankbone.jpg
 memberships:
 - org: Television
-  role: null
-  years: null
+  role: басист
+  years: 1973–1975
 - org: Richard Hell and the Voidoids
-  role: null
-  years: null
+  role: лидер
+  years: 1976–1982
 - org: The Heartbreakers
-  role: null
-  years: null
+  role: басист
+  years: '1975'
 - org: Sire Records
   role: артист лейбла
   years: null
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский басист, певец и писатель, сооснователь Television и The Heartbreakers, лидер The Voidoids. Его рваная одежда и песня «Blank Generation» стали образцом панка.
+  dates:
+  - 1949 — родился
+  - 1973 — основание Television
+  - 1975 — The Heartbreakers
+  - 1977 — Blank Generation
+  - 1996 — роман Go Now
+  career:
+  - Blank Generation (1977)
+  - Соавтор «Chinese Rocks»
+  - Роман Go Now (1996)
+  - Мемуары I Dreamed I Was a Very Clean Tramp
 reviewed: false

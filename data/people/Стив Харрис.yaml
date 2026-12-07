@@ -3,9 +3,15 @@ type: people
 original: Steve Harris
 aliases: []
 qid: ''
-memberships: []
+memberships:
+- org: Elektra Records
+  role: вице-президент
+  years: null
+- org: CBS Records
+  role: сотрудник
+  years: null
 text:
-  bio: ''
+  bio: Менеджер и продюсер, работавший вице-президентом Elektra Records и в Columbia Records. Вёл дела Карли Саймон.
   dates: []
   career: []
 reviewed: false

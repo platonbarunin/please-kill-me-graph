@@ -14,8 +14,14 @@ photo:
   license: CC BY-SA 3.0
   source: https://commons.wikimedia.org/wiki/File:Whisky_a_Go-Go.jpg
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Легендарный клуб на бульваре Сансет в Западном Голливуде. В 1960-х там играли The Doors, в 1970-х — панк-группы.
+  dates:
+  - 1964 — открытие
+  - 1966 — The Doors — домашняя группа
+  - 1977 — первые концерты лос-анджелесского панка
+  career:
+  - The Doors
+  - Концерты The Stooges
+  - Ранние выступления панк-групп Лос-Анджелеса
 reviewed: false
 memberships: []

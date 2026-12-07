@@ -14,7 +14,13 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Barbara_Rubin,_London,_May_1965.jpg
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американская кинорежиссёрка экспериментального кино и связующее звено нью-йоркского андеграунда. Познакомила Уорхола с Velvet Underground.
+  dates:
+  - 1945 — родилась
+  - 1963 — фильм Christmas on Earth
+  - 1980 — умерла
+  career:
+  - Christmas on Earth (1963)
+  - Участвовала в шоу Exploding Plastic Inevitable
+  - Связи с поэтами-битниками и Алленом Гинзбергом
 reviewed: false

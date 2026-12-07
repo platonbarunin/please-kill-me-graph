@@ -13,9 +13,19 @@ photo:
   author: Distributed by Sire Records
   license: Public domain
   source: https://commons.wikimedia.org/wiki/File:Cheetah_Chrome_in_1977.jpg
-memberships: []
+memberships:
+- org: Dead Boys
+  role: гитарист
+  years: 1976–1979
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский гитарист Rocket from the Tombs и Dead Boys. Один из самых ярких гитаристов первой волны панка.
+  dates:
+  - 1955 — родился
+  - 1975 — Rocket from the Tombs
+  - 1976 — Dead Boys
+  - 2026 — умер
+  career:
+  - Young, Loud and Snotty (1977)
+  - «Sonic Reducer»
+  - 'Мемуары Cheetah Chrome: A Dead Boy''s Tale'
 reviewed: false

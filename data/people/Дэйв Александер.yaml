@@ -15,13 +15,20 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Dave_Alexander,_1969.jpg
 memberships:
 - org: The Stooges
-  role: null
-  years: null
+  role: басист
+  years: 1967–1970
 - org: Elektra Records
   role: артист лейбла
   years: null
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский басист, первый басист The Stooges. Был уволен в 1970 году и умер в 27 лет.
+  dates:
+  - 1947 — родился
+  - 1967 — основание The Stooges
+  - 1970 — уходит из группы
+  - 1975 — умер
+  career:
+  - The Stooges (1969)
+  - Fun House (1970)
+  - Зал славы рок-н-ролла посмертно (2010)
 reviewed: false

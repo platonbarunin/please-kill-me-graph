@@ -15,10 +15,18 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Debbie_Harry_-_IFFR_2024_(headshot).jpg
 memberships:
 - org: Blondie
-  role: null
-  years: null
+  role: вокалистка
+  years: 1974–
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американская певица и актриса, вокалистка Blondie. Одна из главных звёзд, вышедших из клуба CBGB.
+  dates:
+  - 1945 — родилась
+  - 1974 — основание Blondie с Крисом Стейном
+  - 1978 — альбом Parallel Lines
+  - 2006 — Зал славы рок-н-ролла
+  career:
+  - Parallel Lines (1978) и хит «Heart of Glass»
+  - Хиты «Call Me» и «Rapture»
+  - Роль в «Видеодроме» Кроненберга
+  - Мемуары Face It (2019)
 reviewed: false

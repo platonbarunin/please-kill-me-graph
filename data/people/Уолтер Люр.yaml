@@ -10,10 +10,17 @@ ruwiki: null
 photo: null
 memberships:
 - org: The Heartbreakers
-  role: null
-  years: null
+  role: гитарист
+  years: 1975–1978
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский гитарист и певец The Heartbreakers. После группы долго работал брокером на Уолл-стрит и продолжал играть.
+  dates:
+  - 1949 — родился
+  - 1975 — The Heartbreakers
+  - 1977 — L.A.M.F.
+  - 2020 — умер
+  career:
+  - L.A.M.F. (1977)
+  - Группа The Waldos
+  - Совместные выступления с Джонни Фандерсом
 reviewed: false

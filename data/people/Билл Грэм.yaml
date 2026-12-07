@@ -14,7 +14,14 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Bill_Graham.jpg
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский концертный промоутер, бежавший ребёнком из нацистской Германии. Его залы Fillmore в Сан-Франциско и Нью-Йорке определили рок-концерт 1960-х.
+  dates:
+  - 1931 — родился в Берлине
+  - 1965 — начинает концерты в Сан-Франциско
+  - 1968 — открывает Fillmore East
+  - 1991 — погиб в авиакатастрофе
+  career:
+  - Fillmore West и Fillmore East
+  - Промоутер Grateful Dead и Jefferson Airplane
+  - Организатор благотворительного Live Aid в США (1985)
 reviewed: false

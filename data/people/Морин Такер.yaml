@@ -15,10 +15,17 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:The_Moe_Tucker_Band.jpg
 memberships:
 - org: The Velvet Underground
-  role: null
-  years: null
+  role: барабанщица
+  years: 1965–1971
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американская барабанщица The Velvet Underground, игравшая стоя и без тарелок. Иногда пела в группе, например в «After Hours».
+  dates:
+  - 1944 — родилась
+  - 1965 — присоединяется к The Velvet Underground
+  - 1967 — первый альбом
+  - 1996 — Зал славы рок-н-ролла
+  career:
+  - The Velvet Underground & Nico (1967)
+  - «After Hours» и «I'm Sticking with You»
+  - Сольный альбом Life in Exile After Abdication (1989)
 reviewed: false

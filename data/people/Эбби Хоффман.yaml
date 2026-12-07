@@ -14,7 +14,14 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Abbie_Hoffman,_cropped.jpg
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский активист, сооснователь «йиппи» и один из «Чикагской семёрки». Стал символом политических протестов 1960-х.
+  dates:
+  - 1936 — родился
+  - 1967 — основание Youth International Party
+  - 1969 — суд над «Чикагской семёркой»
+  - 1989 — умер
+  career:
+  - Книга Steal This Book (1971)
+  - Акция с деньгами на Нью-Йоркской бирже (1967)
+  - Суд над «Чикагской семёркой»
 reviewed: false

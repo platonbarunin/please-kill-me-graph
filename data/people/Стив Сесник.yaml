@@ -8,9 +8,19 @@ died: '2022-10-27'
 enwiki: https://en.wikipedia.org/wiki/Steve_Sesnick
 ruwiki: null
 photo: null
-memberships: []
+memberships:
+- org: The Velvet Underground
+  role: менеджер
+  years: 1967–1973
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский менеджер The Velvet Underground после ухода от Уорхола. Члены группы позже обвиняли его в её развале.
+  dates:
+  - 1941 — родился
+  - 1967 — менеджер The Velvet Underground
+  - 1970 — уход Лу Рида
+  - 2022 — умер
+  career:
+  - Менеджер Velvet Underground
+  - Клуб Boston Tea Party
+  - Вёл группу при Доуге Юле
 reviewed: false

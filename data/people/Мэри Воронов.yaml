@@ -14,7 +14,15 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Mary_Woronov_by_David_Shankbone.jpg
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американская актриса, писательница и художница, суперзвезда Уорхола. Танцевала с кнутом на шоу Exploding Plastic Inevitable, позже стала звездой культового кино.
+  dates:
+  - 1943 — родилась
+  - 1966 — Chelsea Girls
+  - 1979 — «Рок-н-ролльная средняя школа» с Ramones
+  - 1982 — «Поедая Рауля»
+  career:
+  - Chelsea Girls (1966)
+  - Exploding Plastic Inevitable
+  - Rock 'n' Roll High School (1979)
+  - Мемуары Swimming Underground
 reviewed: false

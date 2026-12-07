@@ -15,7 +15,14 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Brigid_Berlin_Newsweek.png
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американская художница и суперзвезда Уорхола, дочь медиамагната. Её записи разговоров на Фабрике легли в основу «живого» альбома Velvet Underground.
+  dates:
+  - 1939 — родилась
+  - 1966 — фильм Chelsea Girls
+  - 1969 — запись Velvet Underground в Max's Kansas City
+  - 2020 — умерла
+  career:
+  - Chelsea Girls (1966)
+  - Запись Live at Max's Kansas City (1972)
+  - 'Документальный фильм Pie in the Sky: The Brigid Berlin Story (2000)'
 reviewed: false

@@ -14,8 +14,8 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Lou_Reed_at_the_Hop_Farm_Music_Festival.jpg
 memberships:
 - org: The Velvet Underground
-  role: null
-  years: null
+  role: вокалист
+  years: гитарист, 1965–1970
 - org: Sire Records
   role: артист лейбла
   years: null
@@ -23,7 +23,16 @@ memberships:
   role: артист лейбла
   years: null
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский музыкант и поэт, лидер The Velvet Underground и автор большинства её песен. Писал о наркотиках, улице и трансгендерной сцене задолго до того, как это стало допустимо.
+  dates:
+  - 1942 — родился
+  - 1965 — основание The Velvet Underground
+  - 1970 — уходит из группы
+  - 1972 — Transformer
+  - 2013 — умер
+  career:
+  - The Velvet Underground & Nico (1967)
+  - Transformer (1972) и «Walk on the Wild Side»
+  - Berlin (1973)
+  - New York (1989)
 reviewed: false

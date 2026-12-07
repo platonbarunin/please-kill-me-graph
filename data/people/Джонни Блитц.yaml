@@ -9,9 +9,19 @@ died: null
 enwiki: https://en.wikipedia.org/wiki/Johnny_Blitz
 ruwiki: null
 photo: null
-memberships: []
+memberships:
+- org: Dead Boys
+  role: барабанщик
+  years: 1976–1979
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский барабанщик из Кливленда, участник Dead Boys. В 1978 году был тяжело ранен в уличной драке, и сцена устроила благотворительные концерты в его пользу.
+  dates:
+  - 1950 — родился
+  - 1976 — Dead Boys переезжают в Нью-Йорк
+  - 1977 — Young, Loud and Snotty
+  - 1978 — концерты Blitz Benefit в CBGB
+  career:
+  - Young, Loud and Snotty (1977)
+  - We Have Come for Your Children (1978)
+  - Rocket from the Tombs
 reviewed: false

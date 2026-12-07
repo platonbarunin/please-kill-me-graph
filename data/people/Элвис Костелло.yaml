@@ -15,7 +15,15 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Elvis_Costello_2012.JPG
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Британский певец и автор песен, вышедший из британского панка и новой волны. Соединил плотные тексты в духе Дилана с энергией панка.
+  dates:
+  - 1954 — родился
+  - 1977 — My Aim Is True
+  - 1978 — This Year's Model
+  - 2003 — Зал славы рок-н-ролла
+  career:
+  - My Aim Is True (1977)
+  - This Year's Model (1978)
+  - Armed Forces (1979)
+  - Сотрудничество с Бёртом Бакараком
 reviewed: false

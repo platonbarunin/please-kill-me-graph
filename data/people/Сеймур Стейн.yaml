@@ -14,10 +14,18 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Seymour_Stein_(2013).jpg
 memberships:
 - org: Sire Records
-  role: артист лейбла
-  years: null
+  role: основатель
+  years: 1966–
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский продюсер, сооснователь Sire Records. Подписал Ramones, Talking Heads, The Pretenders и Мадонну.
+  dates:
+  - 1942 — родился
+  - 1966 — основывает Sire
+  - 1975 — подписывает Ramones
+  - 2005 — Зал славы рок-н-ролла
+  career:
+  - Подписание Ramones и Talking Heads
+  - The Pretenders и Мадонна
+  - Вице-президент Warner Bros. Records
+  - Сооснователь Зала славы рок-н-ролла
 reviewed: false

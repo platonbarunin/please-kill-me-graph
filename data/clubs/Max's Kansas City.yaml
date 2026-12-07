@@ -17,8 +17,16 @@ photo:
   license: CC BY 2.0
   source: https://commons.wikimedia.org/wiki/File:Max%27s_Kansas_City.jpg
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Нью-йоркский бар-ресторан, открытый Микки Раскиным в 1965 году. Сначала место художников и людей Уорхола, потом одна из главных сцен глэма и панка.
+  dates:
+  - 1965 — открытие
+  - 1970 — последние концерты Velvet Underground
+  - 1974 — закрытие при Раскине
+  - 1975 — повторное открытие
+  - 1981 — окончательное закрытие
+  career:
+  - Задняя комната Уорхола
+  - Live at Max's Kansas City (1972)
+  - Концерты New York Dolls и сольные концерты Сида Вишеса (1978)
 reviewed: false
 memberships: []

@@ -3,9 +3,12 @@ type: people
 original: Monte Melnick
 aliases: []
 qid: ''
-memberships: []
+memberships:
+- org: Ramones
+  role: дорожный менеджер
+  years: 1974–1996
 text:
-  bio: ''
+  bio: Дорожный менеджер Ramones на протяжении всей их карьеры. Написал о группе книгу On the Road with the Ramones.
   dates: []
   career: []
 reviewed: false

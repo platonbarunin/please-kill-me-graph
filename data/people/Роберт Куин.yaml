@@ -16,8 +16,18 @@ memberships:
 - org: Sire Records
   role: артист лейбла
   years: null
+- org: Richard Hell and the Voidoids
+  role: гитарист
+  years: 1976–1982
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский гитарист, участник Richard Hell and the Voidoids и сессионный музыкант. Играл у Лу Рида на The Blue Mask.
+  dates:
+  - 1942 — родился
+  - 1976 — The Voidoids
+  - 1982 — The Blue Mask с Лу Ридом
+  - 2004 — умер
+  career:
+  - Blank Generation (1977)
+  - The Blue Mask (1982) и Legendary Hearts (1983)
+  - Работа с Томом Уэйтсом, Брайаном Ино, Мэттью Свитом
 reviewed: false

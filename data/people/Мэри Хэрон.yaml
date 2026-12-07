@@ -12,9 +12,20 @@ photo:
   author: Montclair Film
   license: CC BY 2.0
   source: https://commons.wikimedia.org/wiki/File:Mary_Harron,_2019_(40838092713)_(cropped).jpg
-memberships: []
+memberships:
+- org: Punk
+  role: автор
+  years: '1976'
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Канадский кинорежиссёр, в юности журналистка журнала Punk. Сняла «Американского психопата» и «Я стреляла в Энди Уорхола».
+  dates:
+  - 1953 — родилась
+  - 1976 — пишет для Punk
+  - 1996 — I Shot Andy Warhol
+  - 2000 — American Psycho
+  career:
+  - Статьи в журнале Punk
+  - I Shot Andy Warhol (1996)
+  - American Psycho (2000)
+  - The Notorious Bettie Page (2005)
 reviewed: false

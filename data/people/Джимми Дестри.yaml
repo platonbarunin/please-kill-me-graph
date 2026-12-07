@@ -14,10 +14,16 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Jimmy_Destri_1978.jpg
 memberships:
 - org: Blondie
-  role: null
-  years: null
+  role: клавишник
+  years: 1975–1982, 1997–2004
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский клавишник, первый и самый долговременный клавишник Blondie. Автор нескольких хитов группы.
+  dates:
+  - 1954 — родился
+  - 1975 — присоединяется к Blondie
+  - 1978 — Parallel Lines
+  career:
+  - Автор песни «Atomic» (вместе с Дебби Харри)
+  - Parallel Lines (1978)
+  - Eat to the Beat (1979)
 reviewed: false

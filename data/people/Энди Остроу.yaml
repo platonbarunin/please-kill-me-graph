@@ -4,9 +4,12 @@ original: Andy Ostrow
 aliases:
 - Мидж
 qid: ''
-memberships: []
+memberships:
+- org: Patti Smith Group
+  role: помощник
+  years: null
 text:
-  bio: ''
+  bio: Музыкант, в 1970-х помощник Патти Смит.
   dates: []
   career: []
 reviewed: false

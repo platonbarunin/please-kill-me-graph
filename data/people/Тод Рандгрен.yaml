@@ -14,7 +14,15 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:ToddRundgren.png
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский музыкант и продюсер, лидер Nazz и Utopia. Спродюсировал первый альбом New York Dolls.
+  dates:
+  - 1948 — родился
+  - 1972 — Something/Anything?
+  - 1973 — продюсирует New York Dolls
+  - 2021 — Зал славы рок-н-ролла
+  career:
+  - Something/Anything? (1972)
+  - Продюсер New York Dolls (1973)
+  - Продюсер Bat Out of Hell (1977)
+  - Группа Utopia
 reviewed: false

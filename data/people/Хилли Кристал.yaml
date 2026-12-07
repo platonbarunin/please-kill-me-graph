@@ -12,9 +12,20 @@ photo:
   author: Charliesamuels
   license: CC BY-SA 3.0
   source: https://commons.wikimedia.org/wiki/File:HillyKristal@CBGB%27s.jpg
-memberships: []
+memberships:
+- org: CBGB
+  role: основатель
+  years: владелец, 1973–2006
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский владелец клуба CBGB, открытого в 1973 году на Бауэри. Задумывал кантри-бар, а получил главный клуб панка.
+  dates:
+  - 1931 — родился
+  - 1973 — открывает CBGB
+  - 1975 — фестиваль неподписанных групп
+  - 2006 — закрытие CBGB
+  - 2007 — умер
+  career:
+  - CBGB
+  - Ранний менеджер Dead Boys
+  - Лейбл CBGB Records
 reviewed: false

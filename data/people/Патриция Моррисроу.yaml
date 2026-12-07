@@ -14,7 +14,12 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Patricia_Morrisroe.jpg
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американская журналистка и писательница, автор биографии Роберта Мэплторпа. Писала для The New York Times, Vogue и New York.
+  dates:
+  - 1951 — родилась
+  - '1995 — Mapplethorpe: A Biography'
+  career:
+  - 'Mapplethorpe: A Biography (1995)'
+  - Статьи в New York Magazine
+  - Книга Wide Awake о бессоннице
 reviewed: false

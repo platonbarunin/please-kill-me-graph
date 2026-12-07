@@ -16,6 +16,7 @@ def merge_facts(old, new):
     known = {m["org"]: m for m in old.get("memberships", []) if m.get("role") or m.get("years")}
     out["memberships"] = [known.get(m["org"], m) for m in new.get("memberships", [])]
     out["memberships"] += [m for m in old.get("memberships", []) if m["org"] not in {x["org"] for x in out["memberships"]}]
+    out |= old.get("overrides", {})  # ручные поправки ошибок Wikidata важнее загруженного
     return out
 
 

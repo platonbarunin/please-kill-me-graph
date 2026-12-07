@@ -14,10 +14,18 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Patti_Smith_performing_at_Lollapalooza_Festival,_Grant_Park,_Chicago_(2).jpg
 memberships:
 - org: Patti Smith Group
-  role: null
-  years: null
+  role: гитарист
+  years: 1974–
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский гитарист Patti Smith Group и музыкальный журналист. Составитель знаменитой антологии гаражного рока Nuggets.
+  dates:
+  - 1946 — родился
+  - 1971 — первые выступления с Патти Смит
+  - 1972 — сборник Nuggets
+  - 1975 — Horses
+  career:
+  - Nuggets (1972)
+  - Horses (1975)
+  - Easter (1978)
+  - Книга Lightning Striking (2022)
 reviewed: false

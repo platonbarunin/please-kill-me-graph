@@ -14,7 +14,14 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Portrait_of_Brion_Gysin_LCCN2004662972.jpg
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Британско-канадский художник и поэт, изобретатель техники «нарезок» вместе с Уильямом Берроузом. Создал «машину сновидений».
+  dates:
+  - 1916 — родился
+  - 1959 — открывает технику cut-up
+  - 1961 — Dreamachine
+  - 1986 — умер
+  career:
+  - Техника нарезок cut-up
+  - Dreamachine
+  - Роман The Process (1969)
 reviewed: false

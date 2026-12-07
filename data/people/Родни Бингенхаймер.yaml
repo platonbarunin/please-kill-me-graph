@@ -3,7 +3,7 @@ type: people
 original: Rodney Bingenheimer
 aliases: []
 qid: Q7356857
-born: '1947'
+born: '1946'
 died: null
 enwiki: https://en.wikipedia.org/wiki/Rodney_Bingenheimer
 ruwiki: null
@@ -14,7 +14,17 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:DJ_Rodney_Bingenheimer_2016_(cropped).jpg
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский радиодиджей, «мэр Сансет-стрип», ведущий легендарного шоу на KROQ. В начале 1970-х держал в Голливуде клуб English Disco.
+  dates:
+  - 1946 — родился
+  - 1972 — Rodney Bingenheimer's English Disco
+  - 1976 — шоу Rodney on the ROQ
+  - 2017 — шоу закрыто
+  career:
+  - English Disco
+  - Rodney on the ROQ (1976–2017)
+  - Ранний эфир Ramones, Blondie, The Runaways
+  - Фильм Mayor of the Sunset Strip (2003)
 reviewed: false
+overrides:
+  born: '1946'

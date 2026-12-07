@@ -15,7 +15,15 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Jayne_County_by_David_Shankbone.JPG
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американская певица, одна из первых открыто трансгендерных рок-исполнительниц. Под именем Уэйн Каунти выступала в Max's Kansas City и CBGB.
+  dates:
+  - 1947 — родилась
+  - 1972 — работает на Фабрике и в театре
+  - 1977 — Wayne County & the Electric Chairs
+  - 1979 — начинает жить как Джейн
+  career:
+  - Wayne County & the Electric Chairs
+  - Песня «Fuck Off»
+  - Роль в пьесе Уорхола Pork
+  - Мемуары Man Enough to Be a Woman
 reviewed: false

@@ -9,9 +9,19 @@ died: '2004-10-20'
 enwiki: https://en.wikipedia.org/wiki/Terry_Ork
 ruwiki: null
 photo: null
-memberships: []
+memberships:
+- org: Television
+  role: менеджер
+  years: 1973–1976
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский менеджер и продюсер, открывший Television и Ричарда Хелла для CBGB. Основал лейбл Ork Records.
+  dates:
+  - 1973 — менеджер Television
+  - 1975 — Ork Records
+  - 1975 — сингл «Little Johnny Jewel»
+  - 2004 — умер
+  career:
+  - Менеджер Television
+  - Ork Records
+  - Синглы Television, Ричарда Хелла, Alex Chilton
 reviewed: false

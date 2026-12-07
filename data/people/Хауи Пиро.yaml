@@ -10,7 +10,15 @@ ruwiki: null
 photo: null
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский басист нью-йоркской сцены, начинавший подростком в The Blessed. Позже играл в D Generation и Danzig.
+  dates:
+  - 1960 — родился
+  - 1977 — The Blessed
+  - 1991 — D Generation
+  - 2022 — умер
+  career:
+  - The Blessed
+  - D Generation
+  - Басист Danzig (2000–2003)
+  - Радиоведущий
 reviewed: false

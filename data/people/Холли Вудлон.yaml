@@ -15,7 +15,16 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:HollyWoodlawnMay07.jpg
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американская актриса-трансгендер, суперзвезда Уорхола. Упомянута в первой строке «Walk on the Wild Side» Лу Рида.
+  dates:
+  - 1946 — родилась
+  - 1970 — Trash
+  - 1972 — песня Лу Рида о ней
+  - 1991 — мемуары
+  - 2015 — умерла
+  career:
+  - Trash (1970)
+  - Women in Revolt (1971)
+  - A Low Life in High Heels (1991)
+  - Роль в сериале Transparent
 reviewed: false

@@ -14,10 +14,19 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Patti_Smith_at_the_81st_Venice_International_Film_Festival_in_2024.jpg
 memberships:
 - org: Patti Smith Group
-  role: null
-  years: null
+  role: лидер
+  years: 1974–
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американская певица и поэтесса, соединившая рок и поэзию. Её дебют Horses сделал её «крёстной матерью панка».
+  dates:
+  - 1946 — родилась
+  - 1971 — первое поэтическое чтение с гитарой Ленни Кая
+  - 1975 — Horses
+  - 1978 — «Because the Night»
+  - 2010 — мемуары Just Kids
+  career:
+  - Horses (1975)
+  - Easter (1978)
+  - Just Kids (2010) — Национальная книжная премия
+  - Зал славы рок-н-ролла (2007)
 reviewed: false

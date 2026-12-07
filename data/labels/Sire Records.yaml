@@ -10,8 +10,16 @@ enwiki: https://en.wikipedia.org/wiki/Sire_Records
 ruwiki: https://ru.wikipedia.org/wiki/Sire_Records
 photo: null
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский лейбл Сеймура Стейна, подписавший главные группы CBGB. Выпустил Ramones, Talking Heads, Richard Hell and the Voidoids и Dead Boys.
+  dates:
+  - 1966 — основание
+  - 1975 — подписаны Ramones
+  - '1977 — Talking Heads: 77'
+  - 1982 — подписана Мадонна
+  career:
+  - Ramones (1976)
+  - 'Talking Heads: 77'
+  - Blank Generation (1977)
+  - Young, Loud and Snotty (1977)
 reviewed: false
 memberships: []

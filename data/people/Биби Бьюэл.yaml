@@ -14,7 +14,15 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Bebe_Buell_at_the_2009_Tribeca_Film_Festival.jpg
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американская модель и певица, одна из самых заметных фигур рок-светской жизни 1970-х. Мать актрисы Лив Тайлер.
+  dates:
+  - 1953 — родилась
+  - 1972 — переезжает в Нью-Йорк
+  - 1974 — фотосессия для Playboy
+  - 1977 — рождается дочь Лив
+  career:
+  - Модель агентства Ford
+  - Многолетние отношения с Тодом Рандгреном
+  - Сольные записи и группа The Gargoyles
+  - Мемуары Rebel Heart (2001)
 reviewed: false

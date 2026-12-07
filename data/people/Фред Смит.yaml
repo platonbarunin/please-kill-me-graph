@@ -14,10 +14,17 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Fred_Smith_bassist_2014.jpg
 memberships:
 - org: Television
-  role: null
-  years: null
+  role: басист
+  years: 1975–1978, 1992–
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский басист Television, заменивший Ричарда Хелла. До этого недолго играл в раннем Blondie.
+  dates:
+  - 1948 — родился
+  - 1975 — приходит в Television
+  - 1977 — Marquee Moon
+  - 2026 — умер
+  career:
+  - Marquee Moon (1977)
+  - Adventure (1978)
+  - Работа с Томом Верленом в сольных проектах
 reviewed: false

@@ -14,13 +14,21 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Jim_Morrison_1969.JPG
 memberships:
 - org: The Doors
-  role: null
-  years: null
+  role: вокалист
+  years: 1965–1971
 - org: Elektra Records
   role: артист лейбла
   years: null
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский певец и поэт, вокалист и главный автор текстов The Doors. Умер в Париже в 27 лет и стал одной из самых мифологизированных фигур рока.
+  dates:
+  - 1943 — родился
+  - 1965 — основание The Doors
+  - 1967 — дебютный альбом The Doors
+  - 1971 — умер в Париже
+  career:
+  - The Doors (1967) и хит «Light My Fire»
+  - Strange Days (1967)
+  - L.A. Woman (1971)
+  - Сборник стихов The Lords and the New Creatures
 reviewed: false

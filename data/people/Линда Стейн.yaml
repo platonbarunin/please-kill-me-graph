@@ -3,9 +3,12 @@ type: people
 original: Linda Stein
 aliases: []
 qid: ''
-memberships: []
+memberships:
+- org: Ramones
+  role: менеджер
+  years: null
 text:
-  bio: ''
+  bio: Бывшая школьная учительница, ставшая вместе с Дэнни Филдсом менеджером Ramones. Была замужем за Сеймуром Стейном.
   dates: []
   career: []
 reviewed: false

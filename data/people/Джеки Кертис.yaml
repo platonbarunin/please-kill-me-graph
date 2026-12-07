@@ -14,7 +14,14 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Jackie_Curtis_Backstage_by_Gary_LeGault.jpg
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский драматург, актёр и певец, суперзвезда Уорхола. Выступал то в мужском, то в женском образе.
+  dates:
+  - 1947 — родился
+  - 1968 — пьеса Glamour, Glory and Gold
+  - 1971 — Women in Revolt
+  - 1985 — умер
+  career:
+  - Пьесы для офф-офф-Бродвея
+  - Flesh (1968) и Women in Revolt (1971)
+  - Упомянут в песне Лу Рида «Walk on the Wild Side»
 reviewed: false

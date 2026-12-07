@@ -14,8 +14,15 @@ photo:
   license: CC BY-SA 4.0
   source: https://commons.wikimedia.org/wiki/File:MC50_-_Fabrik_Hamburg_2018_02.jpg
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американская группа из Детройта, связанная с радикальной партией «Белых пантер». Их громкий политизированный рок — важнейший предшественник панка.
+  dates:
+  - 1964 — основание
+  - 1968 — концерт у съезда демократов в Чикаго
+  - 1969 — Kick Out the Jams
+  - 1972 — распад
+  career:
+  - Kick Out the Jams (1969)
+  - Back in the USA (1970)
+  - High Time (1971)
 reviewed: false
 memberships: []

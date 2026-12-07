@@ -14,7 +14,15 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Bob_Gruen.jpg
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский фотограф, автор многих классических снимков рок-музыки. Снимал Джона Леннона, New York Dolls, Sex Pistols и The Clash.
+  dates:
+  - 1945 — родился
+  - 1970-е — личный фотограф Леннона
+  - 1974 — видео-хроника New York Dolls
+  - 1978 — тур Sex Pistols по США
+  career:
+  - Снимок Леннона в футболке «New York City»
+  - Хроника New York Dolls
+  - Фото Sex Pistols в американском туре
+  - Книги фотографий о роке
 reviewed: false

@@ -4,8 +4,13 @@ original: null
 aliases: []
 qid: ''
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский рок-журнал 1970-х, который вели Ричард и Лиза Робинсон. Много снимков нью-йоркской сцены и New York Dolls.
+  dates:
+  - 1973 — основание
+  - 1970-е — освещает сцену Max's и CBGB
+  career:
+  - Фотографии Боба Груэна
+  - Публикации о New York Dolls
+  - Ранние материалы о группах CBGB
 reviewed: false
 memberships: []

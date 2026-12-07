@@ -14,13 +14,22 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Iggy_and_the_Stooges_-_Sziget_Fesztiv%C3%A1l,_2006.08.15_(4).jpg
 memberships:
 - org: The Stooges
-  role: null
-  years: null
+  role: гитарист
+  years: басист, 1967–1974, 2003–2009
 - org: The New Order
-  role: null
-  years: null
+  role: гитарист
+  years: 1975–1977
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский гитарист и сооснователь The Stooges вместе с братом Скоттом и Игги Попом. Его тяжёлые риффы на первых двух альбомах легли в основу панка.
+  dates:
+  - 1948 — родился
+  - 1967 — основание The Stooges
+  - 1970 — Fun House
+  - 2003 — воссоединение группы
+  - 2009 — умер
+  career:
+  - The Stooges (1969)
+  - Fun House (1970)
+  - Басист на Raw Power (1973)
+  - The New Order и Destroy All Monsters
 reviewed: false

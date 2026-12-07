@@ -13,9 +13,21 @@ photo:
   author: Bernard Gotfryd
   license: Public domain
   source: https://commons.wikimedia.org/wiki/File:Andy_Warhol_at_the_Jewish_Museum_(by_Bernard_Gotfryd)_%E2%80%93_LOC.jpg
-memberships: []
+memberships:
+- org: Фабрика Уорхола
+  role: основатель
+  years: 1962–1987
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский художник и кинорежиссёр, лидер поп-арта. Его Фабрика собрала суперзвёзд и Velvet Underground и стала одним из истоков всей этой сцены.
+  dates:
+  - 1928 — родился
+  - 1962 — банки супа Campbell's
+  - 1966 — Exploding Plastic Inevitable
+  - 1968 — покушение Валери Соланас
+  - 1987 — умер
+  career:
+  - Campbell's Soup Cans (1962)
+  - Продюсер The Velvet Underground & Nico (1967)
+  - Фильм Chelsea Girls (1966)
+  - Журнал Interview (1969)
 reviewed: false

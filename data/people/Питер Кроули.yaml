@@ -3,9 +3,12 @@ type: people
 original: Peter Crowley
 aliases: []
 qid: ''
-memberships: []
+memberships:
+- org: Max's Kansas City
+  role: букер
+  years: 1975–1981
 text:
-  bio: ''
+  bio: Букер Max's Kansas City во второй период клуба и менеджер Уэйна Каунти. Именно при нём Max's стал второй сценой панка после CBGB.
   dates: []
   career: []
 reviewed: false

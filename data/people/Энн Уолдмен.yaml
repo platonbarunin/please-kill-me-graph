@@ -14,7 +14,14 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Gloria_Graham_Anne_Waldman.jpg
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американская поэтесса, связанная с бит-поколением. Руководила Поэтическим проектом при церкви Святого Марка, а затем вместе с Алленом Гинзбергом основала школу поэтики при Наропе.
+  dates:
+  - 1945 — родилась
+  - 1968 — руководит Poetry Project
+  - 1974 — Школа Джека Керуака при Наропе
+  - 1975 — турне Rolling Thunder Revue
+  career:
+  - Поэма Fast Speaking Woman (1975)
+  - Iovis (трилогия)
+  - Jack Kerouac School of Disembodied Poetics
 reviewed: false

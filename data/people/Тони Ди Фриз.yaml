@@ -14,7 +14,15 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Tony_Defries.jpg
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Британский менеджер, который вёл Дэвида Боуи во время его взлёта. Его компания MainMan работала также с Игги Попом и Лу Ридом.
+  dates:
+  - 1943 — родился
+  - 1970 — становится менеджером Боуи
+  - 1972 — MainMan
+  - 1975 — разрыв с Боуи
+  career:
+  - Менеджер Боуи в эпоху Зигги Стардаста
+  - MainMan
+  - Контракт Игги Попа и The Stooges с MainMan
+  - Работа с Мотт зе Хупл и Миком Ронсоном
 reviewed: false

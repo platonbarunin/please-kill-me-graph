@@ -15,10 +15,17 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Sid_Vicious_1978_(cropped).jpg
 memberships:
 - org: Sex Pistols
-  role: null
-  years: null
+  role: басист
+  years: 1977–1978
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Британский музыкант, второй басист Sex Pistols, ставший олицетворением панк-нигилизма. Умер от передозировки в 21 год, ожидая суда по делу об убийстве Нэнси Спанджен.
+  dates:
+  - 1957 — родился
+  - 1977 — заменяет Глена Мэтлока в Sex Pistols
+  - 1978 — распад группы и смерть Нэнси Спанджен
+  - 1979 — умер
+  career:
+  - Never Mind the Bollocks (1977)
+  - Кавер «My Way» (1978)
+  - Концертный альбом Sid Sings (1979)
 reviewed: false

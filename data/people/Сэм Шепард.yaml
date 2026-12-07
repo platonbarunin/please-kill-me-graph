@@ -14,7 +14,15 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Sam_Shepard_Stealth_crop.jpg
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский драматург и актёр, лауреат Пулитцеровской премии. В начале 1970-х жил с Патти Смит и вместе с ней написал пьесу Cowboy Mouth.
+  dates:
+  - 1943 — родился
+  - 1971 — Cowboy Mouth с Патти Смит
+  - 1979 — Пулитцеровская премия
+  - 2017 — умер
+  career:
+  - Buried Child (1978)
+  - Cowboy Mouth (1971)
+  - «Парни что надо» (1983)
+  - «Париж, Техас» (сценарий, 1984)
 reviewed: false

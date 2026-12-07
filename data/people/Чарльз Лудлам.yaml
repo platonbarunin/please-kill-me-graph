@@ -10,7 +10,14 @@ ruwiki: null
 photo: null
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский актёр, драматург и режиссёр, основатель Ridiculous Theatrical Company. Одна из главных фигур «театра нелепого».
+  dates:
+  - 1943 — родился
+  - 1967 — основывает Ridiculous Theatrical Company
+  - 1984 — The Mystery of Irma Vep
+  - 1987 — умер
+  career:
+  - The Mystery of Irma Vep (1984)
+  - Bluebeard (1970)
+  - Camille (1973)
 reviewed: false

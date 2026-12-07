@@ -14,7 +14,14 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Angie_Bowie_at_Satan%27s_Hollow,_Manchester,_on_Saturday_the_17th_of_April_2010.jpg
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американская модель, актриса и журналистка, жена Дэвида Боуи в 1970–1980 годах. Участвовала в создании сценического образа эпохи Зигги Стардаста.
+  dates:
+  - 1949 — родилась
+  - 1970 — выходит замуж за Дэвида Боуи
+  - 1980 — развод
+  - 1993 — мемуары Backstage Passes
+  career:
+  - Помогала создавать костюмы Зигги Стардаста
+  - Мемуары Backstage Passes (1993)
+  - Работа моделью и актрисой
 reviewed: false

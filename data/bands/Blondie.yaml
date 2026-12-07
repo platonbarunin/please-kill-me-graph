@@ -13,8 +13,16 @@ photo:
   license: Public domain
   source: https://commons.wikimedia.org/wiki/File:Blondie1977.jpg
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американская группа Дебби Харри и Криса Стейна, вышедшая из сцены CBGB. Стала самой коммерчески успешной группой этой сцены.
+  dates:
+  - 1974 — основание
+  - 1976 — дебютный альбом
+  - 1978 — Parallel Lines
+  - 2006 — Зал славы рок-н-ролла
+  career:
+  - Parallel Lines (1978)
+  - «Heart of Glass»
+  - Eat to the Beat (1979)
+  - «Rapture» — один из первых рэп-хитов
 reviewed: false
 memberships: []

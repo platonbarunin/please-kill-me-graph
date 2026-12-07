@@ -8,9 +8,20 @@ died: '1982-04-30'
 enwiki: https://en.wikipedia.org/wiki/Lester_Bangs
 ruwiki: https://ru.wikipedia.org/wiki/%D0%91%D1%8D%D0%BD%D0%B3%D1%81,_%D0%9B%D0%B5%D1%81%D1%82%D0%B5%D1%80
 photo: null
-memberships: []
+memberships:
+- org: Creem
+  role: редактор
+  years: 1971–1976
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский рок-критик, автор Creem и Rolling Stone, которого называют лучшим рок-критиком Америки. Писал о Лу Риде, Игги Попе и панке с яростью и юмором.
+  dates:
+  - 1948 — родился
+  - 1971 — редактор Creem
+  - 1976 — переезжает в Нью-Йорк
+  - 1982 — умер
+  career:
+  - Статьи в Creem и Rolling Stone
+  - Сборник Psychotic Reactions and Carburetor Dung (1987)
+  - Пел в группе Birdland
+  - Сыгран Филипом Сеймуром Хоффманом в «Почти знаменит»
 reviewed: false

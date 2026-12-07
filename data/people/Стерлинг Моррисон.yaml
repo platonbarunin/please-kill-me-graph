@@ -14,10 +14,18 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:The_Moe_Tucker_Band_and_Sterling_Morrison_(2).jpg
 memberships:
 - org: The Velvet Underground
-  role: null
-  years: null
+  role: гитарист
+  years: 1965–1971
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский гитарист и сооснователь The Velvet Underground. После ухода из музыки стал преподавателем средневековой литературы и капитаном буксира.
+  dates:
+  - 1942 — родился
+  - 1965 — The Velvet Underground
+  - 1971 — уходит из группы
+  - 1995 — умер
+  career:
+  - The Velvet Underground & Nico (1967)
+  - White Light/White Heat (1968)
+  - Loaded (1970)
+  - Воссоединение группы (1993)
 reviewed: false

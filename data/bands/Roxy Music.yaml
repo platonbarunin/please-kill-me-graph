@@ -13,8 +13,15 @@ photo:
   license: CC BY-SA 2.0
   source: https://commons.wikimedia.org/wiki/File:Roxy_Music_band.jpg
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Британская арт-рок-группа Брайана Ферри, в которой начинал Брайан Ино. Их глэм и стиль повлияли на панк и новую волну.
+  dates:
+  - 1970 — основание
+  - 1972 — дебютный альбом
+  - 1973 — уход Брайана Ино
+  - 1982 — Avalon
+  career:
+  - Roxy Music (1972)
+  - For Your Pleasure (1973)
+  - Avalon (1982)
 reviewed: false
 memberships: []

@@ -15,16 +15,24 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Marky_Ramone_at_the_2009_Tribeca_Film_Festival.jpg
 memberships:
 - org: Ramones
-  role: null
-  years: null
+  role: барабанщик
+  years: 1978–1983, 1987–1996
 - org: Richard Hell and the Voidoids
-  role: null
-  years: null
+  role: барабанщик
+  years: 1976–1978
 - org: Sire Records
   role: артист лейбла
   years: null
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский барабанщик Ramones с самым долгим стажем в группе. До этого играл в Richard Hell and the Voidoids.
+  dates:
+  - 1952 — родился
+  - 1977 — Blank Generation с Voidoids
+  - 1978 — приходит в Ramones
+  - 2002 — Зал славы рок-н-ролла
+  career:
+  - Blank Generation (1977)
+  - Road to Ruin (1978)
+  - End of the Century (1980)
+  - Группа Marky Ramone's Blitzkrieg
 reviewed: false

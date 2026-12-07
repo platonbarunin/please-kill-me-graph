@@ -14,7 +14,15 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Amos_Poe_at_2009_Tribeca.jpg
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский режиссёр нью-йоркского андеграунда, снимавший панк-сцену изнутри. Его ранние фильмы стали летописью клуба CBGB.
+  dates:
+  - 1949 — родился
+  - 1976 — фильмы The Blank Generation и Unmade Beds
+  - 1978 — фильм The Foreigner
+  - 2025 — умер
+  career:
+  - The Blank Generation (1976) — документальная хроника CBGB
+  - The Foreigner (1978) с Дебби Харри
+  - Unmade Beds (1976)
+  - Сценарий фильма «Рокет Джибралтар»
 reviewed: false

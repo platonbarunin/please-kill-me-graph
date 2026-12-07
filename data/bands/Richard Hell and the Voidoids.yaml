@@ -14,8 +14,14 @@ photo:
   license: Public domain
   source: https://commons.wikimedia.org/wiki/File:Richard_Hell_and_the_Voidoids_1977_press_photo.jpg
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Нью-йоркская панк-группа Ричарда Хелла с гитаристами Робертом Куином и Айвеном Джулианом. Их песня «Blank Generation» стала гимном сцены.
+  dates:
+  - 1976 — основание
+  - 1977 — Blank Generation
+  - 1982 — Destiny Street
+  career:
+  - Blank Generation (1977)
+  - Destiny Street (1982)
+  - «Blank Generation»
 reviewed: false
 memberships: []

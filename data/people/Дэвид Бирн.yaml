@@ -14,13 +14,21 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:David_Byrne_San_Diego.jpg
 memberships:
 - org: Talking Heads
-  role: null
-  years: null
+  role: вокалист
+  years: гитарист, 1975–1991
 - org: Sire Records
   role: артист лейбла
   years: null
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Шотландско-американский музыкант, вокалист и главный автор Talking Heads. Группа выросла на сцене CBGB.
+  dates:
+  - 1952 — родился в Шотландии
+  - 1975 — основание Talking Heads
+  - '1977 — Talking Heads: 77'
+  - 1984 — фильм Stop Making Sense
+  career:
+  - 'Talking Heads: 77'
+  - Remain in Light (1980)
+  - Stop Making Sense (1984)
+  - «Оскар» за музыку к «Последнему императору»
 reviewed: false

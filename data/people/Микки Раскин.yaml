@@ -8,9 +8,19 @@ died: '1983-05-16'
 enwiki: https://en.wikipedia.org/wiki/Mickey_Ruskin
 ruwiki: https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D1%81%D0%BA%D0%B8%D0%BD,_%D0%9C%D0%B8%D0%BA%D0%BA%D0%B8
 photo: null
-memberships: []
+memberships:
+- org: Max's Kansas City
+  role: основатель
+  years: владелец, 1965–1974
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский ресторатор, основатель Max's Kansas City. Его бар стал вторым домом для художников, поэтов, людей Уорхола и ранней панк-сцены.
+  dates:
+  - 1933 — родился
+  - 1965 — открывает Max's Kansas City
+  - 1974 — Max's закрывается при нём
+  - 1983 — умер
+  career:
+  - Max's Kansas City
+  - Кафе Les Deux Mégots и Annex
+  - Меценат нью-йоркских художников
 reviewed: false

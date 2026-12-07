@@ -3,9 +3,15 @@ type: people
 original: Michael Sticca
 aliases: []
 qid: ''
-memberships: []
+memberships:
+- org: Dead Boys
+  role: дорожный менеджер
+  years: null
+- org: Blondie
+  role: дорожный менеджер
+  years: null
 text:
-  bio: ''
+  bio: Дорожный менеджер Dead Boys и Blondie.
   dates: []
   career: []
 reviewed: false

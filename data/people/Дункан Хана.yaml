@@ -10,7 +10,14 @@ ruwiki: null
 photo: null
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский художник и писатель, в юности завсегдатай Max's Kansas City и сцены Уорхола. Его дневники 1970-х изданы книгой.
+  dates:
+  - 1952 — родился
+  - 1970-е — живёт в Нью-Йорке и ходит в Max's
+  - 2018 — книга Twentieth-Century Boy
+  - 2022 — умер
+  career:
+  - Живопись в стиле ретро-фигуратива
+  - 'Twentieth-Century Boy: Notebooks of the Seventies (2018)'
+  - Роль в фильме Амоса Поу Unmade Beds
 reviewed: false

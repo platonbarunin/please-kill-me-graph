@@ -15,10 +15,17 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Arthur_Kane.jpg
 memberships:
 - org: New York Dolls
-  role: null
-  years: null
+  role: басист
+  years: 1971–1975, 2004
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский басист, один из основателей New York Dolls. Был в группе до её распада в 1975-м, а в 2004-м успел выступить на воссоединении.
+  dates:
+  - 1949 — родился
+  - 1971 — основание New York Dolls
+  - 1973 — дебютный альбом New York Dolls
+  - 2004 — воссоединение группы и смерть
+  career:
+  - New York Dolls (1973) и Too Much Too Soon (1974)
+  - Группа Killer Kane Band (1970-е)
+  - Документальный фильм о нём New York Doll (2005)
 reviewed: false

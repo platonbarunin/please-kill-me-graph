@@ -14,7 +14,13 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Pamela_Des_Barres,_July_2007.jpg
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американская писательница и бывшая групи лос-анджелесской сцены. Участница группы GTOs, спродюсированной Фрэнком Заппой.
+  dates:
+  - 1948 — родилась
+  - 1969 — альбом GTOs
+  - 1987 — мемуары I'm with the Band
+  career:
+  - Группа GTOs
+  - I'm with the Band (1987)
+  - Rock Bottom и Let's Spend the Night Together
 reviewed: false

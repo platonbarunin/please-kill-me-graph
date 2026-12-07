@@ -3,9 +3,12 @@ type: people
 original: Peter Jordan
 aliases: []
 qid: ''
-memberships: []
+memberships:
+- org: New York Dolls
+  role: дорожный менеджер
+  years: басист на замене
 text:
-  bio: ''
+  bio: Дорожный менеджер и музыкант New York Dolls, временно заменявший Артура Кейна на басу. Оставил музыку после тяжёлого ранения в конце 1970-х.
   dates: []
   career: []
 reviewed: false

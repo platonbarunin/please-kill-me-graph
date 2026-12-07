@@ -14,7 +14,15 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Robert_Mapplethorpe_1963_yearbook_photo.jpg
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский фотограф, автор чёрно-белых портретов, цветов и откровенных снимков. Близкий друг Патти Смит, снял обложку Horses.
+  dates:
+  - 1946 — родился
+  - 1967 — знакомится с Патти Смит
+  - 1975 — обложка Horses
+  - 1989 — умер
+  career:
+  - Обложка Horses (1975)
+  - Портреты знаменитостей 1970-х и 1980-х
+  - Выставка The Perfect Moment (1988)
+  - Фонд Роберта Мэплторпа
 reviewed: false

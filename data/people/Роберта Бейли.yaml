@@ -8,9 +8,21 @@ died: null
 enwiki: https://en.wikipedia.org/wiki/Roberta_Bayley
 ruwiki: null
 photo: null
-memberships: []
+memberships:
+- org: Punk
+  role: фотограф
+  years: 1975–1979
+- org: CBGB
+  role: работала на входе
+  years: '1975'
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский фотограф, снимавшая панк-сцену Нью-Йорка 1970-х. Автор фото на обложке первого альбома Ramones.
+  dates:
+  - 1950 — родилась
+  - 1975 — работает у дверей CBGB
+  - 1976 — обложка Ramones
+  career:
+  - Обложка Ramones (1976)
+  - Главный фотограф журнала Punk
+  - Книга Blank Generation Revisited
 reviewed: false

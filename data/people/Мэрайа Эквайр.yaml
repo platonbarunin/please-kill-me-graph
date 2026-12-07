@@ -3,9 +3,12 @@ type: people
 original: Mariah Aguiar
 aliases: []
 qid: ''
-memberships: []
+memberships:
+- org: CBGB
+  role: сотрудница
+  years: null
 text:
-  bio: ''
+  bio: Работала в клубе CBGB в его лучшие годы.
   dates: []
   career: []
 reviewed: false

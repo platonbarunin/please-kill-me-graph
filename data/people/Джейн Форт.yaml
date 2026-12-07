@@ -10,7 +10,14 @@ ruwiki: null
 photo: null
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американская актриса и модель, суперзвезда Уорхола начала 1970-х. Работала на Фабрике и снималась в фильмах Пола Морисси.
+  dates:
+  - 1953 — родилась
+  - 1970 — фильм Trash
+  - 1971 — Women in Revolt
+  career:
+  - Trash (1970)
+  - Women in Revolt (1971)
+  - L'Amour (1972)
+  - Муза иллюстратора Антонио Лопеса
 reviewed: false

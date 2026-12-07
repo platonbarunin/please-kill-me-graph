@@ -15,10 +15,17 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Tina_Weymouth,_1977.jpg
 memberships:
 - org: Talking Heads
-  role: null
-  years: null
+  role: басистка
+  years: 1975–1991
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американская басистка, сооснователь Talking Heads и Tom Tom Club. Вышла замуж за барабанщика группы Криса Франца.
+  dates:
+  - 1950 — родилась
+  - 1975 — Talking Heads
+  - 1981 — Tom Tom Club
+  - 2002 — Зал славы рок-н-ролла
+  career:
+  - 'Talking Heads: 77'
+  - Remain in Light (1980)
+  - Tom Tom Club и «Genius of Love»
 reviewed: false

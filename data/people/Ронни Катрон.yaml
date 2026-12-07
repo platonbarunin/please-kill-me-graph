@@ -10,7 +10,15 @@ ruwiki: https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D1%80%D0%BE%D0%BD,_%D0%
 photo: null
 memberships: []
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американский художник поп-арта, в юности танцор шоу Velvet Underground и ассистент Уорхола. Позже рисовал мультяшных героев и вёл ночные клубы.
+  dates:
+  - 1948 — родился
+  - 1966 — Exploding Plastic Inevitable
+  - 1972 — ассистент Уорхола
+  - 2013 — умер
+  career:
+  - Exploding Plastic Inevitable
+  - Ассистент Уорхола (1972–1982)
+  - Живопись с героями комиксов
+  - Mudd Club
 reviewed: false

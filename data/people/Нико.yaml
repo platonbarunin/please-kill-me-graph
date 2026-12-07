@@ -15,13 +15,21 @@ photo:
   source: https://commons.wikimedia.org/wiki/File:Velvet_Underground_%26_Nico_publicity_photo_(retouched)_(cropped).jpg
 memberships:
 - org: The Velvet Underground
-  role: null
-  years: null
+  role: вокалистка
+  years: 1966–1967
 - org: Elektra Records
   role: артист лейбла
   years: null
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Немецкая певица, модель и актриса, по настоянию Уорхола спевшая на первом альбоме Velvet Underground. Затем выпустила мрачные сольные альбомы.
+  dates:
+  - 1938 — родилась в Кёльне
+  - 1960 — роль в «Сладкой жизни»
+  - 1967 — The Velvet Underground & Nico
+  - 1988 — умерла на Ибице
+  career:
+  - The Velvet Underground & Nico (1967)
+  - Chelsea Girl (1967)
+  - The Marble Index (1968)
+  - Desertshore (1970)
 reviewed: false

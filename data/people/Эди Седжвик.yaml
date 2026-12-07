@@ -12,9 +12,20 @@ photo:
   author: Terry Stevenson
   license: Public domain
   source: https://commons.wikimedia.org/wiki/File:Edie_Sedgwick_smoking_a_cigarette.jpg
-memberships: []
+memberships:
+- org: Фабрика Уорхола
+  role: суперзвезда
+  years: 1965–1966
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Американская актриса и светская львица, самая известная суперзвезда Уорхола. В 1965 году Vogue назвал её «youthquaker».
+  dates:
+  - 1943 — родилась
+  - 1965 — встреча с Уорхолом
+  - 1966 — уход с Фабрики
+  - 1971 — умерла
+  career:
+  - Poor Little Rich Girl (1965)
+  - Kitchen (1965)
+  - Ciao! Manhattan (1972)
+  - Икона стиля 1960-х
 reviewed: false

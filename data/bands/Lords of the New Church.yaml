@@ -9,8 +9,14 @@ enwiki: https://en.wikipedia.org/wiki/The_Lords_of_the_New_Church
 ruwiki: https://ru.wikipedia.org/wiki/The_Lords_of_the_New_Church
 photo: null
 text:
-  bio: ''
-  dates: []
-  career: []
+  bio: Британско-американская супергруппа Стива Бейторса из Dead Boys и Брайана Джеймса из The Damned. Играли мрачный готический рок.
+  dates:
+  - 1981 — основание
+  - 1982 — дебютный альбом
+  - 1989 — распад
+  career:
+  - The Lords of the New Church (1982)
+  - «Open Your Eyes»
+  - Is Nothing Sacred? (1983)
 reviewed: false
 memberships: []
