@@ -46,8 +46,13 @@ async function init(el: HTMLElement) {
     g.addEdge(e.s, e.t, { kind: e.kind, w: e.w })
   }
   const sizes = g.mapNodes((_, a) => a.size).sort((a, b) => b - a)
-  // на главной поле ниже — меньше подписей, иначе их раздвигание ломает раскладку
-  const labelThreshold = sizes[Math.min(preview ? 12 : LABELED, sizes.length) - 1] ?? 0
+  // сколько крупных точек подписать: по площади поля (на маленьком экране меньше), иначе раздвигание подписей ломает раскладку
+  const thresholdFor = () => {
+    const room = Math.floor((container.clientWidth * container.clientHeight) / 18000)
+    const n = Math.max(5, Math.min(preview ? 12 : LABELED, room))
+    return sizes[Math.min(n, sizes.length) - 1] ?? 0
+  }
+  let labelThreshold = thresholdFor()
 
   const types = new Map(g.mapNodes((n, a) => [n, a.kind] as [string, string]))
   const edgeList: Edge[] = g.mapEdges((key, a, s, t) => ({ key, s, t, kind: a.kind, w: a.w }))
@@ -209,6 +214,7 @@ async function init(el: HTMLElement) {
   function arrange() {
     orig.forEach((p, n) => g.mergeNodeAttributes(n, p))
     vis = view(types, edgeList, shown)
+    labelThreshold = thresholdFor()
     // кадр по видимым точкам, чтобы выбранная часть сцены заняла всё поле; справа — место под подписи
     const xs: number[] = [], ys: number[] = []
     vis.nodes.forEach((n) => (xs.push(g.getNodeAttribute(n, "x")), ys.push(g.getNodeAttribute(n, "y"))))
