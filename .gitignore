@@ -25,7 +25,3 @@ prof/
 tsconfig.tsbuildinfo
 .superpowers/
 
-# Карта сцены: генерируется при сборке
-quartz/static/scene-map.json
-quartz/static/scenemap.js
-content/karta-preview.svg

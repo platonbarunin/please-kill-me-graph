@@ -136,6 +136,15 @@ SECTION_INTRO = {
 }
 
 
+MAP_PAGE = """---
+title: Карта сцены
+---
+
+Каждая точка — человек, группа, лейбл, журнал или клуб. Линия — участие (толстая) или упоминание в книге (тонкая).
+Найдите имя в поиске, приближайте колесом или щипком, нажмите на точку, чтобы открыть карточку.
+"""
+
+
 def render_index(counts):
     legend = "".join(f'<li style="--dot: var(--node-{t})">{TYPES[t]} — {counts.get(t, 0)}</li>' for t in TYPES)
     return "\n".join([
@@ -143,8 +152,11 @@ def render_index(counts):
         "Спутник к книге Легса Макнила и Джиллиан Маккейн «Прошу, убей меня!» — устной истории американского панка. "
         "Встретили имя во время чтения — найдите его через поиск: имена записаны так, как в русском издании.",
         "",
-        "Граф выше — вся сцена: потяните, приблизьте, нажмите на точку. Линия между людьми значит, что один рассказывает о другом в книге "
-        "(показаны связи от двух упоминаний), линия к группе или клубу — участие или работу там.",
+        "## [[karta|Открыть карту сцены]]",
+        "",
+        '<a class="map-preview" href="./karta"><img src="./karta-preview.svg" alt="Превью карты сцены: точки людей, групп и мест"></a>',
+        "",
+        "На карте вся сцена: кто с кем играл, работал и о ком рассказывал. Люди стоят рядом со своими группами и клубами.",
         "",
         f'<ul class="legend">{legend}</ul>',
         "",
@@ -184,6 +196,7 @@ def build_all(nodes, mentions, content=Path("content")):
         f.parent.mkdir(parents=True, exist_ok=True)
         f.write_text(render_note(n, out_m[n["name"]], in_m[n["name"]], members[n["name"]]), encoding="utf-8")
 
+    (content / "karta.md").write_text(MAP_PAGE, encoding="utf-8")
     counts = collections.Counter(n["type"] for n in nodes)
     (content / "index.md").write_text(render_index(counts), encoding="utf-8")
     for t, title in TYPES.items():

@@ -109,3 +109,18 @@ class TestIndex(unittest.TestCase):
         self.assertIn("Люди — 3", md)
         self.assertIn("не содержит текста книги", md)
         self.assertIn('class="legend"', md)
+
+
+class TestMapPages(unittest.TestCase):
+    def test_index_has_map_link_and_preview(self):
+        from build_notes import render_index
+        md = render_index({"people": 1})
+        self.assertIn("[[karta|Открыть карту сцены]]", md)
+        self.assertIn('src="./karta-preview.svg"', md)
+
+    def test_map_page_written(self):
+        import tempfile
+        from build_notes import build_all
+        with tempfile.TemporaryDirectory() as d:
+            build_all([{"name": "Игги Поп", "type": "people", "text": {"bio": "", "dates": [], "career": []}}], [], content=Path(d))
+            self.assertIn("title: Карта сцены", (Path(d) / "karta.md").read_text(encoding="utf-8"))

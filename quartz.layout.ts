@@ -22,12 +22,10 @@ export const defaultContentPageLayout: PageLayout = {
       condition: (page) => page.fileData.slug !== "index",
     }),
     Component.ArticleTitle(),
-    // на главной — граф всей сцены во всю ширину
+    // проект: «Карта сцены» на своей странице
     Component.ConditionalRender({
-      component: Component.Graph({
-        localGraph: { depth: -1, scale: 0.9, repelForce: 0.6, linkDistance: 40, fontSize: 0.5 },
-      }),
-      condition: (page) => page.fileData.slug === "index",
+      component: Component.SceneMap(),
+      condition: (page) => page.fileData.slug === "karta",
     }),
   ],
   left: [
@@ -52,7 +50,7 @@ export const defaultContentPageLayout: PageLayout = {
         localGraph: { depth: 1, focusOnHover: true, showTags: false, repelForce: 1.4, linkDistance: 55, fontSize: 0.5 },
         globalGraph: { showTags: false },
       }),
-      condition: (page) => page.fileData.slug !== "index",
+      condition: (page) => !["index", "karta"].includes(page.fileData.slug!),
     }),
   ],
 }

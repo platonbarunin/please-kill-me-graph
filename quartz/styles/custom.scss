@@ -140,3 +140,16 @@ a.internal {
     line-height: 1.2;
   }
 }
+
+// Превью карты на главной — во всю ширину колонки, не плавает как фото
+article p:has(> a.map-preview) {
+  float: none;
+  width: auto;
+  margin: 0 0 1rem;
+}
+a.map-preview img {
+  width: 100%;
+  border: 2px solid var(--dark);
+  background: var(--light);
+  filter: none;
+}
