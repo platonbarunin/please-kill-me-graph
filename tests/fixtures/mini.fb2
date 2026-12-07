@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FictionBook><body>
+<section><title><p>Глава 1</p><p>Тестовая</p></title>
+<p><emphasis><strong>Рон Эштон:</strong></emphasis> Мы играли в Stooges, и Игги Поп прыгал. Потом были MC5.</p>
+<p>Ещё раз про The Stooges и Рона Эштона нет, а клуб «CBGB» был позже.</p>
+<empty-line/>
+<p><emphasis><strong>Стерлинг Моррисон:</strong></emphasis> Я видел Рона Эштона однажды.</p>
+<empty-line/>
+<p><emphasis><strong>«Нью-Йорк пост», 13 октября 1978 года:</strong></emphasis> Заметка про Игги Попа.</p>
+</section>
+<section><title><p>Действующие лица</p></title>
+<p><emphasis><strong>Рон Эштон:</strong></emphasis> Музыкант.</p>
+<p><emphasis><strong>Игги Поп (он же Джеймс Остерберг):</strong></emphasis> Певец.</p>
+</section>
+</body></FictionBook>
