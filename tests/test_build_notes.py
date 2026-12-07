@@ -70,3 +70,33 @@ class TestBuildNotes(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestLint(unittest.TestCase):
+    def setUp(self):
+        from build_notes import lint_text, ngrams
+        self.lint, self.ngrams = lint_text, ngrams
+
+    def test_ok(self):
+        t = {"bio": "Гитарист Stooges. Играл с братом Скоттом.", "dates": ["1948 — родился", "2009 — умер"],
+             "career": ["a", "b", "c"]}
+        self.assertEqual(self.lint(t, set(), has_wiki=True), [])
+
+    def test_bio_must_be_two_sentences(self):
+        t = {"bio": "Одно предложение.", "dates": ["1", "2"], "career": ["a", "b", "c"]}
+        self.assertTrue(any("2 предложения" in e for e in self.lint(t, set(), has_wiki=True)))
+
+    def test_list_lengths(self):
+        t = {"bio": "А. Б.", "dates": ["1"], "career": ["a"] * 6}
+        errs = self.lint(t, set(), has_wiki=True)
+        self.assertTrue(any("dates" in e for e in errs))
+        self.assertTrue(any("career" in e for e in errs))
+
+    def test_no_wiki_role_line_only(self):
+        self.assertEqual(self.lint({"bio": "Фотограф сцены.", "dates": [], "career": []}, set(), has_wiki=False), [])
+
+    def test_copied_book_text_detected(self):
+        book = self.ngrams("и вот мы сидели в подвале клуба и ждали когда начнется концерт")
+        t = {"bio": "Он вспоминал: мы сидели в подвале клуба и ждали когда начнется концерт. Конец.",
+             "dates": [], "career": []}
+        self.assertTrue(any("книг" in e for e in self.lint(t, book, has_wiki=False)))

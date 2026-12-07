@@ -87,6 +87,46 @@ def render_note(n, mentions_out, mentions_in, members):
     return "\n".join(out)
 
 
+N = 8  # столько слов подряд совпало с книгой — значит, скопировано
+
+
+def ngrams(text, n=N):
+    w = re.findall(r"\w+", text.lower())
+    return {tuple(w[i:i + n]) for i in range(len(w) - n + 1)}
+
+
+def lint_text(t, book_ngrams, has_wiki):
+    errs = []
+    bio = (t.get("bio") or "").strip()
+    sentences = [x for x in re.split(r"(?<=[.!?…])\s+(?=[A-ZА-ЯЁ«])", bio) if x]
+    if has_wiki and len(sentences) != 2:
+        errs.append(f"bio: нужно 2 предложения, сейчас {len(sentences)}")
+    if not has_wiki and not 1 <= len(sentences) <= 2:
+        errs.append("bio: нужна 1–2 предложения о роли")
+    if has_wiki and not 2 <= len(t.get("dates") or []) <= 5:
+        errs.append("dates: нужно 2–5")
+    if has_wiki and not 3 <= len(t.get("career") or []) <= 5:
+        errs.append("career: нужно 3–5")
+    if not has_wiki and (len(t.get("dates") or []) > 5 or len(t.get("career") or []) > 5):
+        errs.append("dates/career: не больше 5")
+    all_text = " ".join([bio, *(t.get("dates") or []), *(t.get("career") or [])])
+    if ngrams(all_text) & book_ngrams:
+        errs.append(f"совпадение с текстом книги ({N}+ слов подряд)")
+    return errs
+
+
+def lint_all(nodes):
+    """Сверяет тексты со всей книгой (включая «Действующих лиц»); книга нужна только локально."""
+    fb2 = next(Path("book").glob("*.fb2"))
+    book_ng = ngrams(re.sub(r"<[^>]+>", " ", fb2.read_text(encoding="utf-8")))
+    bad = 0
+    for n in nodes:
+        for e in lint_text(n.get("text") or {}, book_ng, has_wiki=bool(n.get("enwiki"))):
+            print(f"{n['name']}: {e}")
+            bad += 1
+    return bad
+
+
 def load_nodes(data=Path("data")):
     nodes = []
     for t in TYPES:
@@ -124,6 +164,8 @@ def build_all(nodes, mentions, content=Path("content")):
 
 
 def main():
+    if "--lint" in sys.argv:
+        sys.exit(1 if lint_all(load_nodes()) else 0)
     mentions = [(r["source"], r["target"], int(r["count"]))
                 for r in csv.DictReader(open("data/mentions.csv", encoding="utf-8"))]
     print("заметок:", build_all(load_nodes(), mentions))
