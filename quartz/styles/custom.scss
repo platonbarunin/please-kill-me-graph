@@ -142,14 +142,46 @@ a.internal {
 }
 
 // Превью карты на главной — во всю ширину колонки, не плавает как фото
-article p:has(> a.map-preview) {
-  float: none;
-  width: auto;
-  margin: 0 0 1rem;
+// живая карта на главной: ниже, чем на странице карты
+.scene-map-preview .scene-map-canvas {
+  height: min(60vh, 480px);
 }
-a.map-preview img {
-  width: 100%;
-  border: 2px solid var(--dark);
-  background: var(--light);
-  filter: none;
+
+// Галерея группы: сетка снимков с подписями; клик открывает файл на Commons
+.gallery {
+  clear: both; // основное фото плавает справа — галерея начинается под ним
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 1.2rem 1rem;
+  margin: 0.5rem 0 1.5rem;
+
+  figure {
+    margin: 0;
+  }
+  a {
+    display: block;
+  }
+  a:focus-visible {
+    outline: 3px solid var(--secondary);
+    outline-offset: 3px;
+  }
+  .external-icon {
+    display: none;
+  }
+  img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    margin: 0;
+  }
+  figcaption {
+    font-size: 0.8rem;
+    line-height: 1.35;
+    margin-top: 0.35rem;
+    color: var(--darkgray);
+  }
+}
+article h2:has(+ .gallery),
+article h2:has(+ p + .gallery) {
+  clear: both;
 }

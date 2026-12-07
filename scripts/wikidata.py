@@ -202,3 +202,19 @@ def commons_batch(filenames, width=400):
             title = norm.get(page["title"], page["title"])
             out[title.removeprefix("File:")] = {"query": {"pages": {pid: page}}}
     return out
+
+
+def commons_extras(qids):
+    """{qid: {"category": категория Commons (P373) или None, "logo": файл логотипа (P154) или None}}."""
+    vals = " ".join("wd:" + q for q in qids)
+    rows = sparql(f"""SELECT ?item ?cat ?logo WHERE {{
+      VALUES ?item {{ {vals} }}
+      OPTIONAL {{ ?item wdt:P373 ?cat }} OPTIONAL {{ ?item wdt:P154 ?logo }}
+    }}""")
+    out = {}
+    for r in rows:
+        q = r["item"].rsplit("/", 1)[-1]
+        logo = r.get("logo")
+        out.setdefault(q, {"category": r.get("cat"),
+                           "logo": urllib.parse.unquote(logo.rsplit("/", 1)[-1]).replace("_", " ") if logo else None})
+    return out

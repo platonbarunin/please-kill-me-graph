@@ -29,6 +29,14 @@ if __name__ == "__main__":
     unittest.main()
 
 
+class TestKeepGalleryPicks(unittest.TestCase):
+    def test_photo_from_gallery_pick_survives_refetch_without_image(self):
+        old = {"photo": {"file": "photos/Elektra Records.png"}, "gallery": [{"file": "x"}]}
+        m = merge_facts(old, {"photo": None})
+        self.assertEqual(m["photo"], {"file": "photos/Elektra Records.png"})
+        self.assertEqual(m["gallery"], [{"file": "x"}])
+
+
 class TestOverrides(unittest.TestCase):
     def test_overrides_win_over_wikidata(self):
         old = {"born": "1956", "overrides": {"born": "1956", "photo": None}}

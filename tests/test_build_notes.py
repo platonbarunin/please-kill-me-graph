@@ -116,7 +116,8 @@ class TestMapPages(unittest.TestCase):
         from build_notes import render_index
         md = render_index({"people": 1})
         self.assertIn("[[karta|Открыть карту сцены]]", md)
-        self.assertIn('src="./karta-preview.svg"', md)
+        self.assertIn('data-mode="preview"', md)  # живая карта на главной
+        self.assertIn('data-data="./static/scene-map.json"', md)
 
     def test_map_page_written(self):
         import tempfile
@@ -124,3 +125,34 @@ class TestMapPages(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             build_all([{"name": "Игги Поп", "type": "people", "text": {"bio": "", "dates": [], "career": []}}], [], content=Path(d))
             self.assertIn("title: Карта сцены", (Path(d) / "karta.md").read_text(encoding="utf-8"))
+
+
+GAL = [{"file": "photos/gallery/The Stooges 1.jpg", "year": 1969, "caption": "рекламное фото", "author": "Elektra <Records>",
+        "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:A.jpg"},
+       {"file": "photos/gallery/The Stooges 2.jpg", "year": None, "caption": "на сцене", "author": "X",
+        "license": "CC BY 2.0", "source": "https://commons.wikimedia.org/wiki/File:B.jpg"}]
+
+
+class TestGallery(unittest.TestCase):
+    def note(self):
+        return render_note({"name": "The Stooges", "type": "bands", "gallery": GAL, "text": {}}, [], [], [])
+
+    def test_gallery_rendered_with_year_and_author(self):
+        md = self.note()
+        self.assertIn("## Галерея", md)
+        self.assertIn('src="../photos/gallery/The Stooges 1.jpg"', md)
+        self.assertIn('href="https://commons.wikimedia.org/wiki/File:A.jpg"', md)
+        self.assertIn("1969 — рекламное фото", md)
+        self.assertIn("Elektra &lt;Records&gt;", md)  # подписи из Commons экранируются
+        self.assertIn('alt="The Stooges: рекламное фото, 1969"', md)
+
+    def test_gallery_unknown_year_text(self):
+        self.assertIn("год неизвестен — на сцене", self.note())
+
+    def test_credits_include_gallery(self):
+        import tempfile
+        from build_notes import build_all
+        with tempfile.TemporaryDirectory() as d:
+            build_all([{"name": "The Stooges", "type": "bands", "gallery": GAL, "text": {}}], [], content=Path(d))
+            credits = (Path(d) / "photos" / "CREDITS.md").read_text(encoding="utf-8")
+            self.assertIn("- The Stooges 2: X, CC BY 2.0, https://commons.wikimedia.org/wiki/File:B.jpg", credits)

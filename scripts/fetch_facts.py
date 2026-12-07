@@ -13,6 +13,8 @@ def merge_facts(old, new):
     out = {**old, **new}
     out["text"] = old.get("text") or new.get("text")
     out["reviewed"] = old.get("reviewed", False)
+    if new.get("photo") is None and old.get("photo"):  # фото, выбранное вручную (gallery.py apply), не терять
+        out["photo"] = old["photo"]
     known = {m["org"]: m for m in old.get("memberships", []) if m.get("role") or m.get("years")}
     out["memberships"] = [known.get(m["org"], m) for m in new.get("memberships", [])]
     out["memberships"] += [m for m in old.get("memberships", []) if m["org"] not in {x["org"] for x in out["memberships"]}]

@@ -1,7 +1,8 @@
 """data/<тип>/*.yaml + data/mentions.csv → content/ (заметки Obsidian/Quartz).
 Заметки целиком генерируются: правки — только в data/.
 Запуск: .venv/bin/python -I scripts/build_notes.py"""
-import collections, csv, re, shutil, sys
+import collections
+import html, csv, re, shutil, sys
 from pathlib import Path
 import yaml
 
@@ -43,6 +44,17 @@ def _mentions(pairs):
     return [f"- {link(n) if c >= MIN_LINK else n} — {c}" for n, c in pairs]
 
 
+def _figure_for(org):
+    """Снимок галереи — HTML: ссылка наружу на Commons и подпись «год — что на снимке»."""
+    def fig(g):
+        e = lambda v: html.escape(str(v), quote=True)
+        year = str(g["year"]) if g.get("year") else "год неизвестен"
+        return (f'<figure><a href="{e(g["source"])}" target="_blank" rel="noopener">'
+                f'<img src="../{e(g["file"])}" alt="{e(org)}: {e(g["caption"])}, {e(year)}" loading="lazy"></a>'
+                f'<figcaption>{e(year)} — {e(g["caption"])}. Фото: {e(g["author"])}, {e(g["license"])}</figcaption></figure>')
+    return fig
+
+
 def render_note(n, mentions_out, mentions_in, members):
     """members — для объединения: [(человек, роль, годы)]; у человека связи в n['memberships']."""
     fm = {"title": n["name"], "tags": [n["type"]]}
@@ -72,6 +84,8 @@ def render_note(n, mentions_out, mentions_in, members):
         out += ["## Ключевые даты", *[f"- {d}" for d in t["dates"]], ""]
     if t.get("career"):
         out += ["## Ключевые моменты", *[f"- {c}" for c in t["career"]], ""]
+    if n.get("gallery"):
+        out += ["## Галерея", "", '<div class="gallery">', *map(_figure_for(n["name"]), n["gallery"]), "</div>", ""]
     if n.get("memberships"):
         out += ["## Группы и объединения", *[_rel(m["org"], m.get("role"), m.get("years")) for m in n["memberships"]], ""]
     if members:
@@ -154,9 +168,12 @@ def render_index(counts):
         "",
         "## [[karta|Открыть карту сцены]]",
         "",
-        '<a class="map-preview" href="./karta"><img src="./karta-preview.svg" alt="Превью карты сцены: точки людей, групп и мест"></a>',
+        '<div id="scene-map" class="scene-map scene-map-preview" data-mode="preview" data-root="." '
+        'data-src="./static/scenemap.js" data-data="./static/scene-map.json">'
+        '<div class="scene-map-canvas" role="img" aria-label="Карта сцены: клик по точке открывает её на большой карте"></div></div>',
         "",
-        "На карте вся сцена: кто с кем играл, работал и о ком рассказывал. Люди стоят рядом со своими группами и клубами.",
+        "На карте вся сцена: кто с кем играл, работал и о ком рассказывал. Карту можно двигать, "
+        "клик по точке открывает её на большой карте с поиском и фильтрами.",
         "",
         f'<ul class="legend">{legend}</ul>',
         "",
@@ -206,6 +223,8 @@ def build_all(nodes, mentions, content=Path("content")):
     credits = ["# Авторы фотографий", "", "Все фото — с Wikimedia Commons под свободными лицензиями.", ""]
     credits += [f"- {n['name']}: {n['photo']['author']}, {n['photo']['license']}, {n['photo']['source']}"
                 for n in nodes if n.get("photo")]
+    credits += [f"- {Path(g['file']).stem}: {g['author']}, {g['license']}, {g['source']}"
+                for n in nodes for g in n.get("gallery") or []]
     (content / "photos").mkdir(parents=True, exist_ok=True)
     (content / "photos" / "CREDITS.md").write_text("\n".join(credits) + "\n", encoding="utf-8")
     return len(nodes)

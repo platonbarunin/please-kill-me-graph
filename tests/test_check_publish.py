@@ -30,3 +30,11 @@ class TestCheckPublish(unittest.TestCase):
 class TestCheckPublishStrict(unittest.TestCase):
     def test_only_mini_fixture_allowed(self):
         self.assertTrue(problems(["tests/fixtures/real.fb2"], [], CREDITS))
+
+
+class TestGalleryCredits(unittest.TestCase):
+    def test_gallery_photo_without_credit_rejected(self):
+        self.assertTrue(problems(["content/photos/gallery/The Stooges 1.jpg"], [], CREDITS))
+
+    def test_gallery_photo_with_credit_ok(self):
+        self.assertEqual(problems(["content/photos/gallery/The Stooges 1.jpg"], [], "- The Stooges 1: A, PD, https://x\n"), [])
