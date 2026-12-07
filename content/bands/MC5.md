@@ -13,8 +13,6 @@ ruwiki: https://ru.wikipedia.org/wiki/MC5
 reviewed: false
 ---
 
-> [!note] Карточка сгенерирована и не проверена человеком — возможны ошибки.
-
 ![[photos/MC5.jpg|300]]
 *Фото: Frank Schwichtenberg, CC BY-SA 4.0, [источник](https://commons.wikimedia.org/wiki/File:MC50_-_Fabrik_Hamburg_2018_02.jpg)*
 
@@ -64,3 +62,5 @@ reviewed: false
 
 ---
 Источники: [Википедия (en)](https://en.wikipedia.org/wiki/MC5), [Википедия (ru)](https://ru.wikipedia.org/wiki/MC5), [Wikidata](https://www.wikidata.org/wiki/Q830316)
+
+*Карточка собрана автоматически — возможны ошибки.*

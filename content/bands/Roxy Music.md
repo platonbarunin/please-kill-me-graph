@@ -9,8 +9,6 @@ ruwiki: https://ru.wikipedia.org/wiki/Roxy_Music
 reviewed: false
 ---
 
-> [!note] Карточка сгенерирована и не проверена человеком — возможны ошибки.
-
 ![[photos/Roxy Music.jpg|300]]
 *Фото: Jean-Luc, CC BY-SA 2.0, [источник](https://commons.wikimedia.org/wiki/File:Roxy_Music_band.jpg)*
 
@@ -37,3 +35,5 @@ reviewed: false
 
 ---
 Источники: [Википедия (en)](https://en.wikipedia.org/wiki/Roxy_Music), [Википедия (ru)](https://ru.wikipedia.org/wiki/Roxy_Music), [Wikidata](https://www.wikidata.org/wiki/Q334648)
+
+*Карточка собрана автоматически — возможны ошибки.*

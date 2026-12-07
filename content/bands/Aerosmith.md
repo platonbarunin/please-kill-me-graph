@@ -10,8 +10,6 @@ ruwiki: https://ru.wikipedia.org/wiki/Aerosmith
 reviewed: false
 ---
 
-> [!note] Карточка сгенерирована и не проверена человеком — возможны ошибки.
-
 ![[photos/Aerosmith.jpg|300]]
 *Фото: Photographer's Mate 2nd Class Rob Rubio, Public domain, [источник](https://commons.wikimedia.org/wiki/File:Aerosmith_B.jpg)*
 
@@ -42,3 +40,5 @@ reviewed: false
 
 ---
 Источники: [Википедия (en)](https://en.wikipedia.org/wiki/Aerosmith), [Википедия (ru)](https://ru.wikipedia.org/wiki/Aerosmith), [Wikidata](https://www.wikidata.org/wiki/Q126826)
+
+*Карточка собрана автоматически — возможны ошибки.*

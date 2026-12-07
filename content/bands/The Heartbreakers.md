@@ -12,8 +12,6 @@ ruwiki: https://ru.wikipedia.org/wiki/Johnny_Thunders_%26_The_Heartbreakers
 reviewed: false
 ---
 
-> [!note] Карточка сгенерирована и не проверена человеком — возможны ошибки.
-
 **1975 — н. в.**
 
 Американская панк-группа Джонни Фандерса и Джерри Нолана после ухода из New York Dolls. В первом составе играл Ричард Хелл.
@@ -50,3 +48,5 @@ reviewed: false
 
 ---
 Источники: [Википедия (en)](https://en.wikipedia.org/wiki/The_Heartbreakers), [Википедия (ru)](https://ru.wikipedia.org/wiki/Johnny_Thunders_%26_The_Heartbreakers), [Wikidata](https://www.wikidata.org/wiki/Q1508520)
+
+*Карточка собрана автоматически — возможны ошибки.*

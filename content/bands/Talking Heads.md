@@ -10,8 +10,6 @@ ruwiki: https://ru.wikipedia.org/wiki/Talking_Heads
 reviewed: false
 ---
 
-> [!note] Карточка сгенерирована и не проверена человеком — возможны ошибки.
-
 ![[photos/Talking Heads.jpg|300]]
 *Фото: Distributed by Sire Records. Photographer uncredited., Public domain, [источник](https://commons.wikimedia.org/wiki/File:Talking_Heads_Remain_In_Light_(1980_Sire_publicity_photo)_(5-4_cropped).jpg)*
 
@@ -47,3 +45,5 @@ reviewed: false
 
 ---
 Источники: [Википедия (en)](https://en.wikipedia.org/wiki/Talking_Heads), [Википедия (ru)](https://ru.wikipedia.org/wiki/Talking_Heads), [Wikidata](https://www.wikidata.org/wiki/Q205001)
+
+*Карточка собрана автоматически — возможны ошибки.*

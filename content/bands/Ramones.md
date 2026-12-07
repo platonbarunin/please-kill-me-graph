@@ -11,8 +11,6 @@ ruwiki: https://ru.wikipedia.org/wiki/Ramones
 reviewed: false
 ---
 
-> [!note] Карточка сгенерирована и не проверена человеком — возможны ошибки.
-
 ![[photos/Ramones.jpg|300]]
 *Фото: Helge Øverås, CC BY 2.5, [источник](https://commons.wikimedia.org/wiki/File:Ramones_30081980_10_800.jpg)*
 
@@ -76,3 +74,5 @@ reviewed: false
 
 ---
 Источники: [Википедия (en)](https://en.wikipedia.org/wiki/Ramones), [Википедия (ru)](https://ru.wikipedia.org/wiki/Ramones), [Wikidata](https://www.wikidata.org/wiki/Q483407)
+
+*Карточка собрана автоматически — возможны ошибки.*

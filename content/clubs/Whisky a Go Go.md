@@ -12,8 +12,6 @@ ruwiki: https://ru.wikipedia.org/wiki/Whisky_a_Go_Go
 reviewed: false
 ---
 
-> [!note] Карточка сгенерирована и не проверена человеком — возможны ошибки.
-
 ![[photos/Whisky a Go Go.jpg|300]]
 *Фото: Photograph by Mike Dillon, CC BY-SA 3.0, [источник](https://commons.wikimedia.org/wiki/File:Whisky_a_Go-Go.jpg)*
 
@@ -38,3 +36,5 @@ reviewed: false
 
 ---
 Источники: [Википедия (en)](https://en.wikipedia.org/wiki/Whisky_a_Go_Go), [Википедия (ru)](https://ru.wikipedia.org/wiki/Whisky_a_Go_Go), [Wikidata](https://www.wikidata.org/wiki/Q1277567)
+
+*Карточка собрана автоматически — возможны ошибки.*

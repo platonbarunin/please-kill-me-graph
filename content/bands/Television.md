@@ -10,8 +10,6 @@ ruwiki: https://ru.wikipedia.org/wiki/Television
 reviewed: false
 ---
 
-> [!note] Карточка сгенерирована и не проверена человеком — возможны ошибки.
-
 ![[photos/Television.jpg|300]]
 *Фото: Bene Riobó, CC BY-SA 3.0, [источник](https://commons.wikimedia.org/wiki/File:Television.jpg)*
 
@@ -56,3 +54,5 @@ reviewed: false
 
 ---
 Источники: [Википедия (en)](https://en.wikipedia.org/wiki/Television_(band)), [Википедия (ru)](https://ru.wikipedia.org/wiki/Television), [Wikidata](https://www.wikidata.org/wiki/Q1160206)
+
+*Карточка собрана автоматически — возможны ошибки.*

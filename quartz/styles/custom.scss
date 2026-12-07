@@ -230,3 +230,43 @@ article h2:has(+ .gallery),
 article h2:has(+ p + .gallery) {
   clear: both;
 }
+
+// Жёлтые вставки, как на панк-обложках: яркий фон, но текст на нём всегда чёрный — читается в обеих темах
+:root {
+  --zine-yellow: #ffe03a;
+  --zine-ink: #111111;
+}
+
+// маркер: полоса фломастера под текстом (на случайной папке проводника и текущей «крошке»)
+.zine-mark,
+.breadcrumb-element:last-child a {
+  color: var(--zine-ink) !important;
+  background: linear-gradient(100deg, transparent 0.2em, var(--zine-yellow) 0.25em, var(--zine-yellow) calc(100% - 0.3em), transparent 100%)
+    0 60% / 100% 78% no-repeat;
+  padding: 0 0.3em;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+// главное фото «приклеено» полоской жёлтого скотча
+article p:has(> img) {
+  position: relative;
+  &::before {
+    content: "";
+    position: absolute;
+    top: 0.15rem; // заходит на верхний край фото
+    left: 50%;
+    width: 5.5rem;
+    height: 1.2rem;
+    transform: translateX(-50%) rotate(-4deg);
+    background: var(--zine-yellow);
+    opacity: 0.85;
+    z-index: 1;
+    pointer-events: none;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .zine-mark {
+    transition: background-size 0.25s ease;
+  }
+}

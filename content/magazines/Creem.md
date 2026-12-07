@@ -11,8 +11,6 @@ ruwiki: https://ru.wikipedia.org/wiki/Creem
 reviewed: false
 ---
 
-> [!note] Карточка сгенерирована и не проверена человеком — возможны ошибки.
-
 ![[photos/Creem.jpg|300]]
 *Фото: Gered Mankowitz, Public domain, [источник](https://commons.wikimedia.org/wiki/File:Creem_Magazine_July_1974_cover.jpg)*
 
@@ -40,3 +38,5 @@ reviewed: false
 
 ---
 Источники: [Википедия (en)](https://en.wikipedia.org/wiki/Creem), [Википедия (ru)](https://ru.wikipedia.org/wiki/Creem), [Wikidata](https://www.wikidata.org/wiki/Q869645)
+
+*Карточка собрана автоматически — возможны ошибки.*

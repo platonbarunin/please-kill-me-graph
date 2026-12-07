@@ -68,8 +68,6 @@ def render_note(n, mentions_out, mentions_in, members):
     fm["reviewed"] = bool(n.get("reviewed"))
 
     out = ["---", yaml.safe_dump(fm, allow_unicode=True, sort_keys=False).strip(), "---", ""]
-    if not n.get("reviewed"):
-        out += ["> [!note] Карточка сгенерирована и не проверена человеком — возможны ошибки.", ""]
     p = n.get("photo")
     if p:
         out += [f"![[{p['file']}|300]]",
@@ -98,6 +96,8 @@ def render_note(n, mentions_out, mentions_in, members):
            ("Wikidata", f"https://www.wikidata.org/wiki/{n['qid']}" if n.get("qid") else None)) if u]
     if src:
         out += ["---", "Источники: " + ", ".join(src), ""]
+    if not n.get("reviewed"):
+        out += ["*Карточка собрана автоматически — возможны ошибки.*", ""]
     return "\n".join(out)
 
 

@@ -13,8 +13,6 @@ ruwiki: https://ru.wikipedia.org/wiki/Max%27s_Kansas_City
 reviewed: false
 ---
 
-> [!note] Карточка сгенерирована и не проверена человеком — возможны ошибки.
-
 ![[photos/Max's Kansas City.jpg|300]]
 *Фото: Original author is Eden, Janine and Jim from New York City
 Modified by Sirabder87, CC BY 2.0, [источник](https://commons.wikimedia.org/wiki/File:Max%27s_Kansas_City.jpg)*
@@ -77,3 +75,5 @@ Modified by Sirabder87, CC BY 2.0, [источник](https://commons.wikimedia.
 
 ---
 Источники: [Википедия (en)](https://en.wikipedia.org/wiki/Max%27s_Kansas_City), [Википедия (ru)](https://ru.wikipedia.org/wiki/Max%27s_Kansas_City), [Wikidata](https://www.wikidata.org/wiki/Q1458004)
+
+*Карточка собрана автоматически — возможны ошибки.*

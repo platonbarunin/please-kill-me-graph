@@ -12,8 +12,6 @@ ruwiki: https://ru.wikipedia.org/wiki/Dead_Boys
 reviewed: false
 ---
 
-> [!note] Карточка сгенерирована и не проверена человеком — возможны ошибки.
-
 ![[photos/Dead Boys.jpg|300]]
 *Фото: Distributed by Sire Records, Public domain, [источник](https://commons.wikimedia.org/wiki/File:Dead_Boys_1977_press_photo.jpg)*
 
@@ -60,3 +58,5 @@ reviewed: false
 
 ---
 Источники: [Википедия (en)](https://en.wikipedia.org/wiki/Dead_Boys), [Википедия (ru)](https://ru.wikipedia.org/wiki/Dead_Boys), [Wikidata](https://www.wikidata.org/wiki/Q1180791)
+
+*Карточка собрана автоматически — возможны ошибки.*

@@ -12,8 +12,6 @@ ruwiki: https://ru.wikipedia.org/wiki/The_Dictators
 reviewed: false
 ---
 
-> [!note] Карточка сгенерирована и не проверена человеком — возможны ошибки.
-
 **1973 — н. в.**
 
 Нью-йоркская группа, одна из первых панк-групп города. Смешивали юмор, рестлинг и поп-культуру с громкими гитарами.
@@ -45,3 +43,5 @@ reviewed: false
 
 ---
 Источники: [Википедия (en)](https://en.wikipedia.org/wiki/The_Dictators), [Википедия (ru)](https://ru.wikipedia.org/wiki/The_Dictators), [Wikidata](https://www.wikidata.org/wiki/Q645464)
+
+*Карточка собрана автоматически — возможны ошибки.*

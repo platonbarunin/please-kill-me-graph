@@ -12,8 +12,6 @@ ruwiki: https://ru.wikipedia.org/wiki/New_Musical_Express
 reviewed: false
 ---
 
-> [!note] Карточка сгенерирована и не проверена человеком — возможны ошибки.
-
 ![[photos/New Musical Express.jpg|300]]
 *Фото: Adrian Boot, Public domain, [источник](https://commons.wikimedia.org/wiki/File:New_Musical_Express_May_16,_1981.jpg)*
 
@@ -42,3 +40,5 @@ reviewed: false
 
 ---
 Источники: [Википедия (en)](https://en.wikipedia.org/wiki/NME), [Википедия (ru)](https://ru.wikipedia.org/wiki/New_Musical_Express), [Wikidata](https://www.wikidata.org/wiki/Q192632)
+
+*Карточка собрана автоматически — возможны ошибки.*

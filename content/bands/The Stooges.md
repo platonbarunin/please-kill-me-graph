@@ -13,8 +13,6 @@ ruwiki: https://ru.wikipedia.org/wiki/The_Stooges
 reviewed: false
 ---
 
-> [!note] Карточка сгенерирована и не проверена человеком — возможны ошибки.
-
 ![[photos/The Stooges.jpg|300]]
 *Фото: Distributed by Elektra Records, Public domain, [источник](https://commons.wikimedia.org/wiki/File:The_Stooges_(1969_Publicity_Photo).jpg)*
 
@@ -73,3 +71,5 @@ reviewed: false
 
 ---
 Источники: [Википедия (en)](https://en.wikipedia.org/wiki/The_Stooges), [Википедия (ru)](https://ru.wikipedia.org/wiki/The_Stooges), [Wikidata](https://www.wikidata.org/wiki/Q208767)
+
+*Карточка собрана автоматически — возможны ошибки.*

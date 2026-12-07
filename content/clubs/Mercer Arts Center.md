@@ -10,8 +10,6 @@ enwiki: https://en.wikipedia.org/wiki/Mercer_Arts_Center
 reviewed: false
 ---
 
-> [!note] Карточка сгенерирована и не проверена человеком — возможны ошибки.
-
 Нью-йоркский центр искусств в отеле Бродвей Сентрал, где играли New York Dolls и Suicide. Обрушение здания в 1973 году закрыло центр.
 
 ## Ключевые даты
@@ -34,3 +32,5 @@ reviewed: false
 
 ---
 Источники: [Википедия (en)](https://en.wikipedia.org/wiki/Mercer_Arts_Center), [Wikidata](https://www.wikidata.org/wiki/Q6818258)
+
+*Карточка собрана автоматически — возможны ошибки.*

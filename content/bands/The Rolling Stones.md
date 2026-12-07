@@ -11,8 +11,6 @@ ruwiki: https://ru.wikipedia.org/wiki/The_Rolling_Stones
 reviewed: false
 ---
 
-> [!note] Карточка сгенерирована и не проверена человеком — возможны ошибки.
-
 ![[photos/The Rolling Stones.jpg|300]]
 *Фото: Jim Pietryga, CC BY-SA 3.0, [источник](https://commons.wikimedia.org/wiki/File:The_Rolling_Stones_Summerfest_in_Milwaukee_-_2015.jpg)*
 
@@ -50,3 +48,5 @@ reviewed: false
 
 ---
 Источники: [Википедия (en)](https://en.wikipedia.org/wiki/The_Rolling_Stones), [Википедия (ru)](https://ru.wikipedia.org/wiki/The_Rolling_Stones), [Wikidata](https://www.wikidata.org/wiki/Q11036)
+
+*Карточка собрана автоматически — возможны ошибки.*

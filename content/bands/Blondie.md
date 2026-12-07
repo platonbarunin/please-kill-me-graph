@@ -10,8 +10,6 @@ ruwiki: https://ru.wikipedia.org/wiki/Blondie
 reviewed: false
 ---
 
-> [!note] Карточка сгенерирована и не проверена человеком — возможны ошибки.
-
 ![[photos/Blondie.jpg|300]]
 *Фото: Private Stock Records, Public domain, [источник](https://commons.wikimedia.org/wiki/File:Blondie1977.jpg)*
 
@@ -56,3 +54,5 @@ reviewed: false
 
 ---
 Источники: [Википедия (en)](https://en.wikipedia.org/wiki/Blondie_(band)), [Википедия (ru)](https://ru.wikipedia.org/wiki/Blondie), [Wikidata](https://www.wikidata.org/wiki/Q202741)
+
+*Карточка собрана автоматически — возможны ошибки.*

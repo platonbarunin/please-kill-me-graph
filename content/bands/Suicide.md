@@ -10,8 +10,6 @@ ruwiki: https://ru.wikipedia.org/wiki/Suicide
 reviewed: false
 ---
 
-> [!note] Карточка сгенерирована и не проверена человеком — возможны ошибки.
-
 ![[photos/Suicide.jpg|300]]
 *Фото: Canada Jack Jeremy Gilbert, CC BY-SA 3.0, [источник](https://commons.wikimedia.org/wiki/File:Suicide(band)crop.jpg)*
 
@@ -39,3 +37,5 @@ reviewed: false
 
 ---
 Источники: [Википедия (en)](https://en.wikipedia.org/wiki/Suicide_(band)), [Википедия (ru)](https://ru.wikipedia.org/wiki/Suicide), [Wikidata](https://www.wikidata.org/wiki/Q285108)
+
+*Карточка собрана автоматически — возможны ошибки.*

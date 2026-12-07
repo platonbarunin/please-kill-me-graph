@@ -12,8 +12,6 @@ ruwiki: https://ru.wikipedia.org/wiki/Atlantic_Records
 reviewed: false
 ---
 
-> [!note] Карточка сгенерирована и не проверена человеком — возможны ошибки.
-
 **1947 — н. в.**
 
 Американский лейбл, начинавший с джаза и ритм-энд-блюза. В 1970-х выпускал Mink DeVille и много рок-групп.
@@ -43,3 +41,5 @@ reviewed: false
 
 ---
 Источники: [Википедия (en)](https://en.wikipedia.org/wiki/Atlantic_Records), [Википедия (ru)](https://ru.wikipedia.org/wiki/Atlantic_Records), [Wikidata](https://www.wikidata.org/wiki/Q202440)
+
+*Карточка собрана автоматически — возможны ошибки.*

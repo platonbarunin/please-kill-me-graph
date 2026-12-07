@@ -12,8 +12,6 @@ ruwiki: https://ru.wikipedia.org/wiki/Sire_Records
 reviewed: false
 ---
 
-> [!note] Карточка сгенерирована и не проверена человеком — возможны ошибки.
-
 **Sire · 1966 — н. в.**
 
 Американский лейбл Сеймура Стейна, подписавший главные группы CBGB. Выпустил Ramones, Talking Heads, Richard Hell and the Voidoids и Dead Boys.
@@ -55,3 +53,5 @@ reviewed: false
 
 ---
 Источники: [Википедия (en)](https://en.wikipedia.org/wiki/Sire_Records), [Википедия (ru)](https://ru.wikipedia.org/wiki/Sire_Records), [Wikidata](https://www.wikidata.org/wiki/Q165711)
+
+*Карточка собрана автоматически — возможны ошибки.*

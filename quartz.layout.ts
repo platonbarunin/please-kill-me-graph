@@ -5,7 +5,7 @@ import * as Component from "./quartz/components"
 export const sharedPageComponents: SharedLayout = {
   head: Component.Head(),
   header: [],
-  afterBody: [],
+  afterBody: [Component.ZineMarks()],
   footer: Component.Footer({
     links: {
       "Исходный код и данные": "https://github.com/", // shortcut: заменить на адрес репозитория при публикации

@@ -12,8 +12,6 @@ enwiki: https://en.wikipedia.org/wiki/The_New_Order_(band)
 reviewed: false
 ---
 
-> [!note] Карточка сгенерирована и не проверена человеком — возможны ошибки.
-
 **1975 — 1976**
 
 Американская хард-рок-группа Рона Эштона из Лос-Анджелеса. Существовала недолго и не выпустила полноценного альбома.
@@ -39,3 +37,5 @@ reviewed: false
 
 ---
 Источники: [Википедия (en)](https://en.wikipedia.org/wiki/The_New_Order_(band)), [Wikidata](https://www.wikidata.org/wiki/Q7753700)
+
+*Карточка собрана автоматически — возможны ошибки.*

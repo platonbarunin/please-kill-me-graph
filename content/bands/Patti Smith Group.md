@@ -10,8 +10,6 @@ enwiki: https://en.wikipedia.org/wiki/Patti_Smith_Group
 reviewed: false
 ---
 
-> [!note] Карточка сгенерирована и не проверена человеком — возможны ошибки.
-
 ![[photos/Patti Smith Group.jpg|300]]
 *Фото: Klaus Hiltscher, CC BY-SA 2.0, [источник](https://commons.wikimedia.org/wiki/File:Patti_Smith_in_Rosengrten_1978.jpg)*
 
@@ -46,3 +44,5 @@ reviewed: false
 
 ---
 Источники: [Википедия (en)](https://en.wikipedia.org/wiki/Patti_Smith_Group), [Wikidata](https://www.wikidata.org/wiki/Q12043957)
+
+*Карточка собрана автоматически — возможны ошибки.*

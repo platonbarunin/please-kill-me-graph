@@ -12,8 +12,6 @@ ruwiki: https://ru.wikipedia.org/wiki/Sex_Pistols
 reviewed: false
 ---
 
-> [!note] Карточка сгенерирована и не проверена человеком — возможны ошибки.
-
 ![[photos/Sex Pistols.jpg|300]]
 *Фото: Photograph: Koen Suyk. In: Nationaal Archief, Den Haag, Rijksfotoarchief: Fotocollectie Algemeen Nederlands Fotopersbureau (ANEFO), 1945-1989 - negatiefstroken zwart/wit, nummer toegang 2.24.01.05, bestanddeelnummer 928-9665, CC0, [источник](https://commons.wikimedia.org/wiki/File:Sex_Pistols_in_Paradiso.jpg)*
 
@@ -61,3 +59,5 @@ reviewed: false
 
 ---
 Источники: [Википедия (en)](https://en.wikipedia.org/wiki/Sex_Pistols), [Википедия (ru)](https://ru.wikipedia.org/wiki/Sex_Pistols), [Wikidata](https://www.wikidata.org/wiki/Q82545)
+
+*Карточка собрана автоматически — возможны ошибки.*

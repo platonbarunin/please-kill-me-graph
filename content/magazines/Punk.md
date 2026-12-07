@@ -12,8 +12,6 @@ ruwiki: https://ru.wikipedia.org/wiki/Punk_(%D0%B6%D1%83%D1%80%D0%BD%D0%B0%D0%BB
 reviewed: false
 ---
 
-> [!note] Карточка сгенерирована и не проверена человеком — возможны ошибки.
-
 **1976 — н. в.**
 
 Нью-йоркский журнал и фанзин, основанный Джоном Хольмстромом, Гедом Данном и Легсом Макнилом. Помог закрепить слово «панк» за новой сценой вокруг CBGB.
@@ -49,3 +47,5 @@ reviewed: false
 
 ---
 Источники: [Википедия (en)](https://en.wikipedia.org/wiki/Punk_(magazine)), [Википедия (ru)](https://ru.wikipedia.org/wiki/Punk_(%D0%B6%D1%83%D1%80%D0%BD%D0%B0%D0%BB)), [Wikidata](https://www.wikidata.org/wiki/Q972918)
+
+*Карточка собрана автоматически — возможны ошибки.*

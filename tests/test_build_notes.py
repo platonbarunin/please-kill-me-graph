@@ -64,8 +64,10 @@ class TestBuildNotes(unittest.TestCase):
         md = render_note(node(name="Фред «Соник» Смит"), [], [], [])
         self.assertIn("Фред «Соник» Смит", frontmatter(md)["aliases"])
 
-    def test_unreviewed_banner(self):
-        self.assertIn("сгенерирован", render_note(node(reviewed=False), [], [], []))
+    def test_unreviewed_note_at_bottom(self):
+        md = render_note(node(reviewed=False), [], [], [])
+        self.assertNotIn("[!note]", md)  # без плашки сверху
+        self.assertTrue(md.rstrip().endswith("*Карточка собрана автоматически — возможны ошибки.*"))
 
 
 if __name__ == "__main__":

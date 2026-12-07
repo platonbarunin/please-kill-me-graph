@@ -12,8 +12,6 @@ ruwiki: https://ru.wikipedia.org/wiki/The_Damned
 reviewed: false
 ---
 
-> [!note] Карточка сгенерирована и не проверена человеком — возможны ошибки.
-
 ![[photos/The Damned.jpg|300]]
 *Фото: Amber, CC BY 2.0, [источник](https://commons.wikimedia.org/wiki/File:The_Damned.jpg)*
 
@@ -38,3 +36,5 @@ reviewed: false
 
 ---
 Источники: [Википедия (en)](https://en.wikipedia.org/wiki/The_Damned_(band)), [Википедия (ru)](https://ru.wikipedia.org/wiki/The_Damned), [Wikidata](https://www.wikidata.org/wiki/Q940536)
+
+*Карточка собрана автоматически — возможны ошибки.*

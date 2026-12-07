@@ -13,8 +13,6 @@ ruwiki: https://ru.wikipedia.org/wiki/The_Velvet_Underground
 reviewed: false
 ---
 
-> [!note] Карточка сгенерирована и не проверена человеком — возможны ошибки.
-
 ![[photos/The Velvet Underground.png|300]]
 *Фото: Name, Billy, Public domain, [источник](https://commons.wikimedia.org/wiki/File:Velvet_Underground_1968_by_Billy_Name.png)*
 
@@ -73,3 +71,5 @@ reviewed: false
 
 ---
 Источники: [Википедия (en)](https://en.wikipedia.org/wiki/The_Velvet_Underground), [Википедия (ru)](https://ru.wikipedia.org/wiki/The_Velvet_Underground), [Wikidata](https://www.wikidata.org/wiki/Q103550)
+
+*Карточка собрана автоматически — возможны ошибки.*

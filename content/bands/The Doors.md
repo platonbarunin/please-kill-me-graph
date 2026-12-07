@@ -12,8 +12,6 @@ ruwiki: https://ru.wikipedia.org/wiki/The_Doors
 reviewed: false
 ---
 
-> [!note] Карточка сгенерирована и не проверена человеком — возможны ошибки.
-
 ![[photos/The Doors.jpg|300]]
 *Фото: Joel Brodsky; Distributed by Elektra Records, Public domain, [источник](https://commons.wikimedia.org/wiki/File:Doors_electra_publicity_photo.JPG)*
 
@@ -52,3 +50,5 @@ reviewed: false
 
 ---
 Источники: [Википедия (en)](https://en.wikipedia.org/wiki/The_Doors), [Википедия (ru)](https://ru.wikipedia.org/wiki/The_Doors), [Wikidata](https://www.wikidata.org/wiki/Q45354)
+
+*Карточка собрана автоматически — возможны ошибки.*

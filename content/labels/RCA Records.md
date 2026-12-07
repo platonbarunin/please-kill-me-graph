@@ -12,8 +12,6 @@ ruwiki: https://ru.wikipedia.org/wiki/RCA_Records
 reviewed: false
 ---
 
-> [!note] Карточка сгенерирована и не проверена человеком — возможны ошибки.
-
 **1901 — н. в.**
 
 Один из крупнейших американских лейблов. В 1970-х выпускал Дэвида Боуи, Лу Рида и Игги Попа.
@@ -43,3 +41,5 @@ reviewed: false
 
 ---
 Источники: [Википедия (en)](https://en.wikipedia.org/wiki/RCA_Records), [Википедия (ru)](https://ru.wikipedia.org/wiki/RCA_Records), [Wikidata](https://www.wikidata.org/wiki/Q202585)
+
+*Карточка собрана автоматически — возможны ошибки.*

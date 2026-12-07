@@ -14,8 +14,6 @@ ruwiki: https://ru.wikipedia.org/wiki/Elektra_Records
 reviewed: false
 ---
 
-> [!note] Карточка сгенерирована и не проверена человеком — возможны ошибки.
-
 **Elektra · 1950 — н. в.**
 
 Американский лейбл, основанный Джейком Хольцманом. В конце 1960-х подписал The Doors, MC5 и The Stooges.
@@ -66,3 +64,5 @@ reviewed: false
 
 ---
 Источники: [Википедия (en)](https://en.wikipedia.org/wiki/Elektra_Records), [Википедия (ru)](https://ru.wikipedia.org/wiki/Elektra_Records), [Wikidata](https://www.wikidata.org/wiki/Q726251)
+
+*Карточка собрана автоматически — возможны ошибки.*

@@ -11,8 +11,6 @@ ruwiki: https://ru.wikipedia.org/wiki/Melody_Maker
 reviewed: false
 ---
 
-> [!note] Карточка сгенерирована и не проверена человеком — возможны ошибки.
-
 **1926 — 2000**
 
 Британский музыкальный еженедельник, один из старейших в мире. В 1970-х активно писал о панке.
@@ -37,3 +35,5 @@ reviewed: false
 
 ---
 Источники: [Википедия (en)](https://en.wikipedia.org/wiki/Melody_Maker), [Википедия (ru)](https://ru.wikipedia.org/wiki/Melody_Maker), [Wikidata](https://www.wikidata.org/wiki/Q580896)
+
+*Карточка собрана автоматически — возможны ошибки.*

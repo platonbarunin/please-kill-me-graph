@@ -12,8 +12,6 @@ ruwiki: https://ru.wikipedia.org/wiki/The_Clash
 reviewed: false
 ---
 
-> [!note] Карточка сгенерирована и не проверена человеком — возможны ошибки.
-
 ![[photos/The Clash.jpg|300]]
 *Фото: UCLA Library Special Collections, CC BY 2.0, [источник](https://commons.wikimedia.org/wiki/File:The_Clash_in_San_Diego,_1982_(cropped).jpg)*
 
@@ -48,3 +46,5 @@ reviewed: false
 
 ---
 Источники: [Википедия (en)](https://en.wikipedia.org/wiki/The_Clash), [Википедия (ru)](https://ru.wikipedia.org/wiki/The_Clash), [Wikidata](https://www.wikidata.org/wiki/Q125603)
+
+*Карточка собрана автоматически — возможны ошибки.*

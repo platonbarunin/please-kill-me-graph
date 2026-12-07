@@ -12,8 +12,6 @@ ruwiki: https://ru.wikipedia.org/wiki/New_York_Dolls
 reviewed: false
 ---
 
-> [!note] Карточка сгенерирована и не проверена человеком — возможны ошибки.
-
 ![[photos/New York Dolls.jpg|300]]
 *Фото: Jay Rusnock, CC BY 2.0, [источник](https://commons.wikimedia.org/wiki/File:New_York_Dolls_(2006).jpg)*
 
@@ -77,3 +75,5 @@ reviewed: false
 
 ---
 Источники: [Википедия (en)](https://en.wikipedia.org/wiki/New_York_Dolls), [Википедия (ru)](https://ru.wikipedia.org/wiki/New_York_Dolls), [Wikidata](https://www.wikidata.org/wiki/Q830586)
+
+*Карточка собрана автоматически — возможны ошибки.*

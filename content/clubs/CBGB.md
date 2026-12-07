@@ -11,8 +11,6 @@ ruwiki: https://ru.wikipedia.org/wiki/CBGB
 reviewed: false
 ---
 
-> [!note] Карточка сгенерирована и не проверена человеком — возможны ошибки.
-
 ![[photos/CBGB.jpg|300]]
 *Фото: Adicarlo at English Wikipedia, CC BY-SA 3.0, [источник](https://commons.wikimedia.org/wiki/File:CBGB_club_facade.jpg)*
 
@@ -72,3 +70,5 @@ reviewed: false
 
 ---
 Источники: [Википедия (en)](https://en.wikipedia.org/wiki/CBGB), [Википедия (ru)](https://ru.wikipedia.org/wiki/CBGB), [Wikidata](https://www.wikidata.org/wiki/Q1022965)
+
+*Карточка собрана автоматически — возможны ошибки.*

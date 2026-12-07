@@ -13,8 +13,6 @@ ruwiki: https://ru.wikipedia.org/wiki/The_Village_Voice
 reviewed: false
 ---
 
-> [!note] Карточка сгенерирована и не проверена человеком — возможны ошибки.
-
 ![[photos/The Village Voice.jpg|300]]
 *Фото: Ajay Suresh from New York, NY, USA, CC BY 2.0, [источник](https://commons.wikimedia.org/wiki/File:Village_Voice_(48072654421).jpg)*
 
@@ -41,3 +39,5 @@ reviewed: false
 
 ---
 Источники: [Википедия (en)](https://en.wikipedia.org/wiki/The_Village_Voice), [Википедия (ru)](https://ru.wikipedia.org/wiki/The_Village_Voice), [Wikidata](https://www.wikidata.org/wiki/Q876158)
+
+*Карточка собрана автоматически — возможны ошибки.*

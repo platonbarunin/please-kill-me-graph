@@ -12,8 +12,6 @@ ruwiki: https://ru.wikipedia.org/wiki/Richard_Hell_and_the_Voidoids
 reviewed: false
 ---
 
-> [!note] Карточка сгенерирована и не проверена человеком — возможны ошибки.
-
 ![[photos/Richard Hell and the Voidoids.jpg|300]]
 *Фото: Distributed by Sire Records, Public domain, [источник](https://commons.wikimedia.org/wiki/File:Richard_Hell_and_the_Voidoids_1977_press_photo.jpg)*
 
@@ -45,3 +43,5 @@ reviewed: false
 
 ---
 Источники: [Википедия (en)](https://en.wikipedia.org/wiki/Richard_Hell_and_the_Voidoids), [Википедия (ru)](https://ru.wikipedia.org/wiki/Richard_Hell_and_the_Voidoids), [Wikidata](https://www.wikidata.org/wiki/Q1473255)
+
+*Карточка собрана автоматически — возможны ошибки.*
