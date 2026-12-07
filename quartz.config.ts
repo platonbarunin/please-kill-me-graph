@@ -15,7 +15,7 @@ const config: QuartzConfig = {
     analytics: null,
     locale: "ru-RU",
     // shortcut: заглушка, заменить при публикации
-    baseUrl: "example.github.io/please-kill-me-graph",
+    baseUrl: "platonbarunin.github.io/please-kill-me-graph",
     ignorePatterns: ["private", "templates", ".obsidian"],
     defaultDateType: "modified",
     theme: {

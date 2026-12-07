@@ -8,7 +8,7 @@ export const sharedPageComponents: SharedLayout = {
   afterBody: [Component.ZineMarks()],
   footer: Component.Footer({
     links: {
-      "Исходный код и данные": "https://github.com/", // shortcut: заменить на адрес репозитория при публикации
+      "Исходный код и данные": "https://github.com/platonbarunin/please-kill-me-graph",
       "Лицензии": "https://creativecommons.org/licenses/by-sa/4.0/deed.ru",
     },
   }),
