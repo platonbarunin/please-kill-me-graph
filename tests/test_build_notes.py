@@ -1,0 +1,72 @@
+import sys, unittest
+from pathlib import Path
+import yaml
+sys.path.insert(0, str(Path(__file__).parent.parent / "scripts"))
+from build_notes import safe_filename, render_note, check_collisions, link
+
+
+def node(**kw):
+    n = {"name": "Рон Эштон", "type": "people", "original": "Ron Asheton", "aliases": [], "qid": "Q335807",
+         "born": "1948-07-17", "died": "2009-01-06", "enwiki": "https://en.wikipedia.org/wiki/Ron_Asheton",
+         "ruwiki": None, "photo": {"file": "photos/Рон Эштон.jpg", "author": "A. B.", "license": "CC BY-SA 4.0",
+                                   "source": "https://commons.wikimedia.org/wiki/File:X.jpg"},
+         "memberships": [], "text": {"bio": "Гитарист. Основал группу.", "dates": ["1967 — основал Stooges"],
+                                     "career": ["Fun House (1970)"]}, "reviewed": True}
+    n.update(kw)
+    return n
+
+
+def frontmatter(md):
+    return yaml.safe_load(md.split("---\n")[1])
+
+
+class TestBuildNotes(unittest.TestCase):
+    def test_full_card(self):
+        md = render_note(node(), [], [], [])
+        self.assertEqual(frontmatter(md)["title"], "Рон Эштон")
+        self.assertIn("![[photos/Рон Эштон.jpg|300]]", md)
+        self.assertIn("A. B.", md)
+        self.assertIn("CC BY-SA 4.0", md)
+        self.assertIn("## Ключевые даты", md)
+        self.assertNotIn("сгенерирован", md)
+
+    def test_node_without_wikidata_renders(self):
+        md = render_note(node(qid="", photo=None, born=None, died=None, enwiki=None,
+                              text={"bio": "Роль в сцене.", "dates": [], "career": []}), [], [], [])
+        self.assertIn("Роль в сцене.", md)
+        self.assertNotIn("![[", md)
+        self.assertNotIn("## Ключевые даты", md)
+
+    def test_weak_mentions_not_linked(self):
+        md = render_note(node(), [("Игги Поп", 5), ("Нико", 1)], [], [])
+        self.assertIn("[[Игги Поп]] — 5", md)
+        self.assertIn("Нико — 1", md)
+        self.assertNotIn("[[Нико]]", md)
+
+    def test_memberships_linked(self):
+        md = render_note(node(memberships=[{"org": "The Stooges", "role": "гитарист", "years": "1967–1974"}]), [], [], [])
+        self.assertIn("[[The Stooges]] — гитарист, 1967–1974", md)
+
+    def test_org_members(self):
+        md = render_note(node(name="The Stooges", type="bands"), [], [], [("Рон Эштон", "гитарист", "1967–1974")])
+        self.assertIn("## Участники и люди", md)
+        self.assertIn("[[Рон Эштон]] — гитарист, 1967–1974", md)
+        self.assertEqual(frontmatter(md)["tags"], ["bands"])
+
+    def test_name_collision_fails(self):
+        with self.assertRaises(ValueError):
+            check_collisions([node(name="Suicide", type="bands"), node(name="Suicide")])
+
+    def test_unsafe_name(self):
+        self.assertEqual(safe_filename("Фред «Соник» Смит"), "Фред Соник Смит")
+        self.assertEqual(safe_filename("Max's Kansas City"), "Max's Kansas City")
+        self.assertEqual(link("Фред «Соник» Смит"), "[[Фред Соник Смит|Фред «Соник» Смит]]")
+        md = render_note(node(name="Фред «Соник» Смит"), [], [], [])
+        self.assertIn("Фред «Соник» Смит", frontmatter(md)["aliases"])
+
+    def test_unreviewed_banner(self):
+        self.assertIn("сгенерирован", render_note(node(reviewed=False), [], [], []))
+
+
+if __name__ == "__main__":
+    unittest.main()

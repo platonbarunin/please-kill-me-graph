@@ -1,0 +1,44 @@
+# Объединения из книги. name — как на сайте; aliases — как они пишутся в русском издании
+# (кириллические формы склоняются автоматически, латиница ищется точно).
+- {name: Ramones, type: bands, aliases: []}
+- {name: Sex Pistols, type: bands, aliases: [Pistols]}
+- {name: The Stooges, type: bands, aliases: [Stooges, Iggy and the Stooges]}
+- {name: New York Dolls, type: bands, aliases: [Dolls]}
+- {name: MC5, type: bands, aliases: [МС5]}
+- {name: The Velvet Underground, type: bands, aliases: [Velvet Underground, Вельвет]}
+- {name: Dead Boys, type: bands, aliases: []}
+- {name: Television, type: bands, aliases: []}
+- {name: Blondie, type: bands, aliases: []}
+- {name: The Heartbreakers, type: bands, aliases: [Heartbreakers]}
+- {name: The Dictators, type: bands, aliases: [Dictators]}
+- {name: The Doors, type: bands, aliases: [Doors]}
+- {name: The Clash, type: bands, aliases: [Clash]}
+- {name: The Damned, type: bands, aliases: [Damned]}
+- {name: Patti Smith Group, type: bands, aliases: [Patty Smith Group]}
+- {name: Lords of the New Church, type: bands, aliases: []}
+- {name: Talking Heads, type: bands, aliases: []}
+- {name: Richard Hell and the Voidoids, type: bands, aliases: [Voidoids]}
+- {name: Suicide, type: bands, aliases: []}
+- {name: The New Order, type: bands, aliases: [New Order]}
+- {name: The Rolling Stones, type: bands, aliases: [Rolling Stones]}
+- {name: Aerosmith, type: bands, aliases: []}
+- {name: Roxy Music, type: bands, aliases: []}
+- {name: Elektra Records, type: labels, aliases: [Электра, Электра Рекордз]}
+- {name: RCA Records, type: labels, aliases: [RCA]}
+- {name: CBS Records, type: labels, aliases: [CBS]}
+- {name: Atlantic Records, type: labels, aliases: [Атлантик]}
+- {name: Sire Records, type: labels, aliases: [Sire]}
+- {name: Punk, type: magazines, aliases: [«Панк]}
+- {name: Creem, type: magazines, aliases: []}
+- {name: Rolling Stone, type: magazines, aliases: []}
+- {name: The Village Voice, type: magazines, aliases: [Village Voice]}
+- {name: Melody Maker, type: magazines, aliases: []}
+- {name: New Musical Express, type: magazines, aliases: [NME]}
+- {name: Rock Scene, type: magazines, aliases: []}
+- {name: CBGB, type: clubs, aliases: []}
+- {name: Max's Kansas City, type: clubs, aliases: [«Макс, Макс Канзас-Сити]}
+- {name: Фабрика Уорхола, type: clubs, aliases: [Фабрика, Factory]}
+- {name: Whisky a Go Go, type: clubs, aliases: [Виски-дискотека]}
+- {name: Mercer Arts Center, type: clubs, aliases: [Мерсер]}
+- {name: Club 82, type: clubs, aliases: [Клаб 82]}
+- {name: Coventry, type: clubs, aliases: [Ковентри]}

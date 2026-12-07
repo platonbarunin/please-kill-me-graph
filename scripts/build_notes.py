@@ -1,0 +1,133 @@
+"""data/<тип>/*.yaml + data/mentions.csv → content/ (заметки Obsidian/Quartz).
+Заметки целиком генерируются: правки — только в data/.
+Запуск: .venv/bin/python -I scripts/build_notes.py"""
+import collections, csv, re, shutil, sys
+from pathlib import Path
+import yaml
+
+TYPES = {"people": "Люди", "bands": "Группы", "labels": "Лейблы", "magazines": "Журналы", "clubs": "Клубы и места"}
+MIN_LINK = 2  # слабее — простым текстом, чтобы граф не стал клубком
+
+
+def safe_filename(name):
+    return re.sub(r"\s+", " ", re.sub(r'[\\/:*?"<>|«»#^\[\]]', "", name)).strip()
+
+
+def link(name):
+    s = safe_filename(name)
+    return f"[[{s}]]" if s == name else f"[[{s}|{name}]]"
+
+
+def check_collisions(nodes):
+    seen = {}
+    for n in nodes:
+        key = safe_filename(n["name"]).lower()
+        if key in seen:
+            raise ValueError(f"Одинаковое имя файла у «{n['name']}» ({n['type']}) и «{seen[key]}»")
+        seen[key] = f"{n['name']} ({n['type']})"
+
+
+def _years(n):
+    a, b = (n.get("born"), n.get("died")) if n["type"] == "people" else (n.get("inception"), n.get("dissolved"))
+    if not a and not b:
+        return None
+    return f"{a or '?'} — {b or ('н. в.' if n['type'] != 'people' else '')}".rstrip(" —")
+
+
+def _rel(name, role, years):
+    tail = ", ".join(x for x in (role, years) if x)
+    return f"- {link(name)}" + (f" — {tail}" if tail else "")
+
+
+def _mentions(pairs):
+    return [f"- {link(n) if c >= MIN_LINK else n} — {c}" for n, c in pairs]
+
+
+def render_note(n, mentions_out, mentions_in, members):
+    """members — для объединения: [(человек, роль, годы)]; у человека связи в n['memberships']."""
+    fm = {"title": n["name"], "tags": [n["type"]]}
+    aliases = [a for a in [n["name"] if safe_filename(n["name"]) != n["name"] else None, n.get("original"),
+                           *n.get("aliases", [])] if a and a != safe_filename(n["name"])]
+    if aliases:
+        fm["aliases"] = list(dict.fromkeys(aliases))
+    for k in ("original", "born", "died", "inception", "dissolved", "qid", "enwiki", "ruwiki"):
+        if n.get(k):
+            fm[k] = n[k]
+    fm["reviewed"] = bool(n.get("reviewed"))
+
+    out = ["---", yaml.safe_dump(fm, allow_unicode=True, sort_keys=False).strip(), "---", ""]
+    if not n.get("reviewed"):
+        out += ["> [!note] Карточка сгенерирована и не проверена человеком — возможны ошибки.", ""]
+    p = n.get("photo")
+    if p:
+        out += [f"![[{p['file']}|300]]",
+                f"*Фото: {p['author']}, {p['license']}, [источник]({p['source']})*", ""]
+    head = " · ".join(x for x in (n.get("original") if n.get("original") != n["name"] else None, _years(n)) if x)
+    if head:
+        out += [f"**{head}**", ""]
+    t = n.get("text") or {}
+    if t.get("bio"):
+        out += [t["bio"], ""]
+    if t.get("dates"):
+        out += ["## Ключевые даты", *[f"- {d}" for d in t["dates"]], ""]
+    if t.get("career"):
+        out += ["## Ключевые моменты", *[f"- {c}" for c in t["career"]], ""]
+    if n.get("memberships"):
+        out += ["## Группы и объединения", *[_rel(m["org"], m.get("role"), m.get("years")) for m in n["memberships"]], ""]
+    if members:
+        out += ["## Участники и люди", *[_rel(*m) for m in members], ""]
+    if mentions_out:
+        out += ["## Рассказывает о", *_mentions(mentions_out), ""]
+    if mentions_in:
+        out += ["## Кто упоминает в книге", *_mentions(mentions_in), ""]
+    src = [f"[{lbl}]({u})" for lbl, u in (("Википедия (en)", n.get("enwiki")), ("Википедия (ru)", n.get("ruwiki")),
+           ("Wikidata", f"https://www.wikidata.org/wiki/{n['qid']}" if n.get("qid") else None)) if u]
+    if src:
+        out += ["---", "Источники: " + ", ".join(src), ""]
+    return "\n".join(out)
+
+
+def load_nodes(data=Path("data")):
+    nodes = []
+    for t in TYPES:
+        for f in sorted((data / t).glob("*.yaml")):
+            nodes.append(yaml.safe_load(f.read_text(encoding="utf-8")))
+    return nodes
+
+
+def build_all(nodes, mentions, content=Path("content")):
+    check_collisions(nodes)
+    names = {n["name"] for n in nodes}
+    out_m, in_m = collections.defaultdict(list), collections.defaultdict(list)
+    for s, t, c in mentions:
+        if s in names and t in names:
+            out_m[s].append((t, c))
+            in_m[t].append((s, c))
+    members = collections.defaultdict(list)
+    for n in nodes:
+        for m in n.get("memberships", []):
+            members[m["org"]].append((n["name"], m.get("role"), m.get("years")))
+
+    for t in TYPES:
+        shutil.rmtree(content / t, ignore_errors=True)
+    for n in nodes:
+        f = content / n["type"] / (safe_filename(n["name"]) + ".md")
+        f.parent.mkdir(parents=True, exist_ok=True)
+        f.write_text(render_note(n, out_m[n["name"]], in_m[n["name"]], members[n["name"]]), encoding="utf-8")
+
+    credits = ["# Авторы фотографий", "", "Все фото — с Wikimedia Commons под свободными лицензиями.", ""]
+    credits += [f"- {n['name']}: {n['photo']['author']}, {n['photo']['license']}, {n['photo']['source']}"
+                for n in nodes if n.get("photo")]
+    (content / "photos").mkdir(parents=True, exist_ok=True)
+    (content / "photos" / "CREDITS.md").write_text("\n".join(credits) + "\n", encoding="utf-8")
+    return len(nodes)
+
+
+def main():
+    mentions = [(r["source"], r["target"], int(r["count"]))
+                for r in csv.DictReader(open("data/mentions.csv", encoding="utf-8"))]
+    print("заметок:", build_all(load_nodes(), mentions))
+
+
+if __name__ == "__main__":
+    main()

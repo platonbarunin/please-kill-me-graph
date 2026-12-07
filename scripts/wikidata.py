@@ -1,5 +1,5 @@
 """Тонкий клиент Wikidata и Wikimedia Commons: поиск, факты, свободные фото."""
-import html, json, re, time, urllib.parse, urllib.request
+import html, json, re, time, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 
 UA = "please-kill-me-graph/0.1 (open-source hobby project)"
@@ -10,15 +10,21 @@ COMMONS_API = "https://commons.wikimedia.org/w/api.php"
 def _get(url, params=None):
     if params:
         url += "?" + urllib.parse.urlencode(params)
-    time.sleep(0.5)  # вежливость к API
     req = urllib.request.Request(url, headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return r.read()
+    for attempt in range(6):
+        time.sleep(1)  # вежливость к API
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 503) or attempt == 5:
+                raise
+            time.sleep(int(e.headers.get("Retry-After") or 0) or 10 * 2 ** attempt)
 
 
 def search(name, lang="ru"):
     d = json.loads(_get(WD_API, {"action": "wbsearchentities", "search": name, "language": lang,
-                                 "uselang": lang, "format": "json", "limit": 5}))
+                                 "uselang": "en", "format": "json", "limit": 5}))
     return [{"qid": x["id"], "label": x.get("label", ""), "description": x.get("description", "")}
             for x in d.get("search", [])]
 
