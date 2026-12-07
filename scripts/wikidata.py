@@ -136,7 +136,7 @@ def parse_commons(api_response):
             "thumb": ii.get("thumburl")}
 
 
-def commons_meta(filename, width=400):
+def commons_meta(filename, width=500):  # стандартный размер миниатюр Wikimedia
     return json.loads(_get(COMMONS_API, {"action": "query", "titles": "File:" + filename, "prop": "imageinfo",
                                          "iiprop": "extmetadata|url", "iiurlwidth": width, "format": "json"}))
 
@@ -189,7 +189,7 @@ def facts_batch(qids):
     return parse_fact_rows(first)
 
 
-def commons_batch(filenames, width=400):
+def commons_batch(filenames, width=500):  # стандартный размер миниатюр Wikimedia
     """{имя файла: ответ в формате commons_meta} — по 50 файлов за запрос."""
     out = {}
     for i in range(0, len(filenames), 50):

@@ -59,7 +59,7 @@ def parse_category(api_response):
     return [c for p in api_response["query"]["pages"].values() if (c := _candidate(p))]
 
 
-def category_files(category, width=400):
+def category_files(category, width=500):  # 500 — стандартный размер миниатюр Wikimedia, нестандартные режут по лимитам
     d = json.loads(_get(COMMONS_API, {"action": "query", "generator": "categorymembers", "gcmtitle": "Category:" + category,
                                       "gcmtype": "file", "gcmlimit": 100, "prop": "imageinfo",
                                       "iiprop": "extmetadata|url", "iiurlwidth": width, "format": "json"}))
@@ -82,8 +82,8 @@ def candidates():
             if not Path(c["preview"]).exists():
                 try:
                     download(c["thumb"], c["preview"])
-                except OSError as e:  # Commons режет частые запросы — превью пропускаем, кандидат остаётся
-                    print(f"  нет превью {c['file']}: {e}")
+                except OSError as err:  # Commons режет частые запросы — превью пропускаем, кандидат остаётся
+                    print(f"  нет превью {c['file']}: {err}")
                     c["preview"] = None
         out[n["name"]] = {"type": n["type"], "category": e.get("category"), "candidates": cands}
         print(f"{n['name']}: {len(cands)}")
