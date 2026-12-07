@@ -139,7 +139,29 @@ async function init(el: HTMLElement) {
     container.style.cursor = ""
     renderer.refresh({ skipIndexation: true })
   })
+  // перетаскивание точки: связи тянутся за ней; после перетаскивания клик не открывает карточку
+  let dragged: string | null = null
+  let moved = false
+  renderer.on("downNode", ({ node }) => {
+    dragged = node
+    moved = false
+    if (!renderer.getCustomBBox()) renderer.setCustomBBox(renderer.getBBox()) // иначе карта перемасштабируется на ходу
+  })
+  renderer.on("moveBody", ({ event }) => {
+    if (!dragged) return
+    moved = true
+    const p = renderer.viewportToGraph(event)
+    g.mergeNodeAttributes(dragged, { x: p.x, y: p.y })
+    event.preventSigmaDefault() // не двигать при этом саму карту
+    event.original.preventDefault()
+    event.original.stopPropagation()
+  })
+  const drop = () => (dragged = null)
+  renderer.on("upNode", drop)
+  renderer.on("upStage", drop)
+
   renderer.on("clickNode", ({ node }) => {
+    if (moved) return void (moved = false)
     window.location.href = preview
       ? `${root}/karta?n=${encodeURIComponent(node)}`
       : `${root}/${g.getNodeAttribute(node, "url")}`

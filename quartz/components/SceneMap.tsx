@@ -46,7 +46,7 @@ const SceneMap: QuartzComponent = ({ fileData }: QuartzComponentProps) => {
         </label>
       </div>
       <div class="scene-map-canvas" role="img" aria-label="Карта сцены: граф людей, групп и мест"></div>
-      <p class="scene-map-hint">Esc — сбросить выделение. Клик по точке открывает карточку.</p>
+      <p class="scene-map-hint">Точку можно перетащить. Клик по точке открывает карточку, Esc сбрасывает выделение.</p>
     </div>
   )
 }

@@ -80,7 +80,11 @@ def candidates():
         for i, c in enumerate(cands, 1):
             c["preview"] = str(OUT / "preview" / n["name"] / f"{i:02d}{photo_ext(c['thumb'])}")
             if not Path(c["preview"]).exists():
-                download(c["thumb"], c["preview"])
+                try:
+                    download(c["thumb"], c["preview"])
+                except OSError as e:  # Commons режет частые запросы — превью пропускаем, кандидат остаётся
+                    print(f"  нет превью {c['file']}: {e}")
+                    c["preview"] = None
         out[n["name"]] = {"type": n["type"], "category": e.get("category"), "candidates": cands}
         print(f"{n['name']}: {len(cands)}")
     OUT.mkdir(parents=True, exist_ok=True)

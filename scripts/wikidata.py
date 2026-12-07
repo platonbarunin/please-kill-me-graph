@@ -18,7 +18,7 @@ def _get(url, params=None, post=None):
             with urllib.request.urlopen(req, timeout=30) as r:
                 return r.read()
         except urllib.error.HTTPError as e:
-            if e.code not in (429, 503) or attempt == 5:
+            if e.code not in (429, 500, 502, 503, 504) or attempt == 5:  # временные сбои Wikimedia
                 raise
             time.sleep(int(e.headers.get("Retry-After") or 0) or 10 * 2 ** attempt)
 
