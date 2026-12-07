@@ -110,6 +110,17 @@ def _is_free(lic, short):
             or short.startswith(("public domain", "cc0", "cc by")))
 
 
+UNKNOWN = re.compile(r"unknown author|not provided|machine-readable", re.I)
+
+
+def clean_author(author, license_short):
+    """Убирает e-mail из подписи; «автор неизвестен» допустим только для PD/CC0 (для CC BY автор обязателен)."""
+    author = re.sub(r"\s*-?\s*\S+@\S+(\s+https?://\S+)?", "", author).strip(" -,")
+    if UNKNOWN.search(author):
+        return "автор неизвестен" if license_short.lower().startswith(("public domain", "cc0")) else None
+    return author or None
+
+
 def parse_commons(api_response):
     """Ответ Commons imageinfo → {author, license, source, thumb} или None, если фото брать нельзя."""
     page = next(iter(api_response["query"]["pages"].values()))
@@ -117,6 +128,7 @@ def parse_commons(api_response):
     m = {k: v.get("value", "") for k, v in ii.get("extmetadata", {}).items()}
     author = html.unescape(re.sub(r"<[^>]+>", "", m.get("Artist", ""))).strip()
     short = m.get("LicenseShortName", "")
+    author = clean_author(author, short)
     if not author or not _is_free(m.get("License"), short):
         return None
     return {"author": author, "license": short, "source": ii.get("descriptionurl")

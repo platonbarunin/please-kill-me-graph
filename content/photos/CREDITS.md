@@ -12,7 +12,7 @@
 - Артуро Вега: spike x, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Arturo_Vega1.jpg
 - Барбара Рубин: Peter Hale, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Barbara_Rubin,_London,_May_1965.jpg
 - Биби Бьюэл: David Shankbone, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Bebe_Buell_at_the_2009_Tribeca_Film_Festival.jpg
-- Билл Грэм: Mark Sarfati - sarfati@osw.com https://osw.com, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Bill_Graham.jpg
+- Билл Грэм: Mark Sarfati, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Bill_Graham.jpg
 - Билли Нейм: David Shankbone, CC BY 2.5, https://commons.wikimedia.org/wiki/File:Billy_Name_(Greenman)_by_David_Shankbone.jpg
 - Билли Фикка: Photograph by Roberta Bayley. Distributed by Elektra Records., Public domain, https://commons.wikimedia.org/wiki/File:Billy_Ficca.jpg
 - Боб Груэн: Hanna Toresson, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Bob_Gruen.jpg
@@ -41,7 +41,7 @@
 - Джим Моррисон: Elektra Records, Public domain, https://commons.wikimedia.org/wiki/File:Jim_Morrison_1969.JPG
 - Джимми Дестри: Unknown photographer; Distributed by Chrysalis Records, Public domain, https://commons.wikimedia.org/wiki/File:Jimmy_Destri_1978.jpg
 - Джиния Рейвен: Janus Records, Public domain, https://commons.wikimedia.org/wiki/File:Genya_Ravan_(1974).jpg
-- Джон Белуши: Unknown authorUnknown author or not provided, Public domain, https://commons.wikimedia.org/wiki/File:John_Belushi_at_the_32nd_Annual_Radio_and_Television_Correspondents_Association_Dinner_-_NARA_-_30805929.jpg
+- Джон Белуши: автор неизвестен, Public domain, https://commons.wikimedia.org/wiki/File:John_Belushi_at_the_32nd_Annual_Radio_and_Television_Correspondents_Association_Dinner_-_NARA_-_30805929.jpg
 - Джон Джиорно: Kirjavirta, Public domain, https://commons.wikimedia.org/wiki/File:John-Giorno.jpg
 - Джон Кейл: Hreinn Gudlaugsson, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:John-cale.jpg
 - Джон Синклер: Wayne Dabney, CC BY 3.0, https://commons.wikimedia.org/wiki/File:John_Sinclair08100.jpg
@@ -65,7 +65,7 @@
 - Крис Стейн: Anna Hanks, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Chris_Stein_2014.jpg
 - Крис Франц: Cory Doctorow from Beautiful Downtown Burbank, USA, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Chris_Franz,_Stop_Making_Sense_event,_TIFF,_Scotiabank_Theatre,_Toronto,_Ontario,_Canada_(53181590342).jpg
 - Кэнди Дарлинг: Theodore Gershuny (director), Public domain, https://commons.wikimedia.org/wiki/File:Candy_Darling_in_Silent_Night,_Bloody_Night.png
-- Ла Монти Янг: Unknown authorUnknown author, Public domain, https://commons.wikimedia.org/wiki/File:La_Monte_Young_(Stampa_Sera,_1970).png
+- Ла Монти Янг: автор неизвестен, Public domain, https://commons.wikimedia.org/wiki/File:La_Monte_Young_(Stampa_Sera,_1970).png
 - Легс Макнил: Robman94, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Legs_McNeil.JPG
 - Ленни Кай: CGAphoto from Miami, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Patti_Smith_performing_at_Lollapalooza_Festival,_Grant_Park,_Chicago_(2).jpg
 - Лу Рид: Man Alive!, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Lou_Reed_at_the_Hop_Farm_Music_Festival.jpg
@@ -91,9 +91,9 @@
 - Ричард Ллойд: Photograph by Roberta Bayley. Distributed by Elektra Records., Public domain, https://commons.wikimedia.org/wiki/File:Richard_Lloyd_(guitarist).jpg
 - Ричард Хелл: David Shankbone, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Richard_Hell_3_by_David_Shankbone.jpg
 - Ричи Рамон: Mabg1989, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Richie_Ramone_-_Chile_2018.jpg
-- Роб Тайнер: Unknown authorUnknown author, Public domain, https://commons.wikimedia.org/wiki/File:MC5_1960s_(Rob_Tyner).jpg
+- Роб Тайнер: автор неизвестен, Public domain, https://commons.wikimedia.org/wiki/File:MC5_1960s_(Rob_Tyner).jpg
 - Роберт Куин: Distributed by Sire Records, Public domain, https://commons.wikimedia.org/wiki/File:Richard_Hell_and_the_Voidoids_1977_press_photo.jpg
-- Роберт Мэплторп: Unknown authorUnknown author, Public domain, https://commons.wikimedia.org/wiki/File:Robert_Mapplethorpe_1963_yearbook_photo.jpg
+- Роберт Мэплторп: автор неизвестен, Public domain, https://commons.wikimedia.org/wiki/File:Robert_Mapplethorpe_1963_yearbook_photo.jpg
 - Родни Бингенхаймер: Masao Nakagami, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:DJ_Rodney_Bingenheimer_2016_(cropped).jpg
 - Рон Эштон: Derzsi Elekes Andor, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Iggy_and_the_Stooges_-_Sziget_Fesztiv%C3%A1l,_2006.08.15_(4).jpg
 - Рэй Манзарек: Elektra Records, Public domain, https://commons.wikimedia.org/wiki/File:The_Doors_(1971)_(cropped).png
@@ -109,8 +109,8 @@
 - Стивен Тайлер: Gage Skidmore, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Steven_Tyler_by_Gage_Skidmore_3.jpg
 - Сэм Лэй: Jmwydra, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Sam_Lay_2012.jpg
 - Сэм Шепард: Soerfm, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Sam_Shepard_Stealth_crop.jpg
-- Тина Уэймаут: Michael Markos - michaelmarkos11@gmail.com, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Tina_Weymouth,_1977.jpg
-- Тод Рандгрен: No machine-readable author provided. CommonsHelper2 Bot assumed (based on copyright claims)., Public domain, https://commons.wikimedia.org/wiki/File:ToddRundgren.png
+- Тина Уэймаут: Michael Markos, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Tina_Weymouth,_1977.jpg
+- Тод Рандгрен: автор неизвестен, Public domain, https://commons.wikimedia.org/wiki/File:ToddRundgren.png
 - Том Верлен: Bene Riobó, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Tom_Verlaine_2014.jpg
 - Томми Рамон: http://en.wikipedia.org/wiki/User:Deadblob93, Public domain, https://commons.wikimedia.org/wiki/File:Tommy_Ramone.JPG
 - Тони Ди Фриз: Marlene Defries, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Tony_Defries.jpg
@@ -118,7 +118,7 @@
 - Ультра Вайолет: David Shankbone, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Ultra_Violet_Shankbone_2008_New_York_City.jpg
 - Уэйн Крамер: Frank Schwichtenberg, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wayne_Kramer_-_Fabrik_Hamburg_2018_04.jpg
 - Фред Смит: Bene Riobó, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Fred_Smith_bassist_2014.jpg
-- Фред «Соник» Смит: Unknown authorUnknown author, Public domain, https://commons.wikimedia.org/wiki/File:MC5_1960s_(Fred_%22Sonic%22_Smith).jpg
+- Фред «Соник» Смит: автор неизвестен, Public domain, https://commons.wikimedia.org/wiki/File:MC5_1960s_(Fred_%22Sonic%22_Smith).jpg
 - Хилли Кристал: Charliesamuels, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:HillyKristal@CBGB%27s.jpg
 - Холли Вудлон: Angela George at https://www.flickr.com/photos/sharongraphics/, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:HollyWoodlawnMay07.jpg
 - Чарльз Мэнсон: California Department of Corrections and Rehabilitation, Public domain, https://commons.wikimedia.org/wiki/File:MansonB33920_8-14-17_(cropped).jpg

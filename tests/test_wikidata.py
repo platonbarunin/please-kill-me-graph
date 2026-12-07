@@ -58,3 +58,18 @@ class TestBatch(unittest.TestCase):
         self.assertEqual(f["member_of"], ["Q2", "Q3"])
         self.assertEqual(f["labels"], [])
         self.assertIsNone(f["ruwiki"])
+
+
+class TestCleanAuthor(unittest.TestCase):
+    def test_email_stripped(self):
+        from wikidata import clean_author
+        self.assertEqual(clean_author("Michael Markos - michaelmarkos11@gmail.com", "CC BY-SA 2.0"), "Michael Markos")
+        self.assertEqual(clean_author("Mark Sarfati - sarfati@osw.com https://osw.com", "CC BY 3.0"), "Mark Sarfati")
+
+    def test_unknown_author_pd_ok_cc_rejected(self):
+        from wikidata import clean_author
+        self.assertEqual(clean_author("Unknown authorUnknown author", "Public domain"), "автор неизвестен")
+        self.assertEqual(clean_author("No machine-readable author provided. Bot assumed.", "Public domain"), "автор неизвестен")
+        self.assertIsNone(clean_author("Unknown author", "CC BY-SA 4.0"))
+        self.assertEqual(clean_author("Unknown photographer; Distributed by Chrysalis Records", "Public domain"),
+                         "Unknown photographer; Distributed by Chrysalis Records")

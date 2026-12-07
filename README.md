@@ -42,7 +42,7 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 npm ci && npx quartz build --serve            # http://localhost:8080
 ```
 
-Перед публикацией: `python3 scripts/check_publish.py`. Скрипт падает, если в git
+Перед публикацией: `.venv/bin/python -I scripts/check_publish.py`. Скрипт падает, если в git
 попала книга, рабочие файлы, фото без автора или личная почта в коммитах.
 Он же запускается в GitHub Actions перед сборкой.
 

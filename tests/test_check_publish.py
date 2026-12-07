@@ -25,3 +25,8 @@ class TestCheckPublish(unittest.TestCase):
 
     def test_photo_without_credit_rejected(self):
         self.assertTrue(problems(["content/photos/Игги Поп.jpg"], [], CREDITS))
+
+
+class TestCheckPublishStrict(unittest.TestCase):
+    def test_only_mini_fixture_allowed(self):
+        self.assertTrue(problems(["tests/fixtures/real.fb2"], [], CREDITS))

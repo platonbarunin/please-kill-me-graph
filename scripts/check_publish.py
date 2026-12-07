@@ -11,7 +11,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))  # -I не добавл
 from build_notes import safe_filename  # noqa: E402
 
 FORBIDDEN = re.compile(r"^book/|^build/|\.(fb2|epub|pdf|mobi)$|quotes\.json$")
-ALLOWED = re.compile(r"^tests/fixtures/")  # синтетический fb2 для тестов
+ALLOWED = re.compile(r"^tests/fixtures/mini\.fb2$")  # синтетический fb2 для тестов
 
 
 def git(*args):
