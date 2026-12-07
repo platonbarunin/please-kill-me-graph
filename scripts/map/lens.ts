@@ -1,44 +1,41 @@
-// «Смотреть через»: какие узлы и связи видны на карте при выбранном типе объединений.
-export type Lens = "all" | "bands" | "clubs" | "labels" | "magazines"
+// Что видно на карте при выбранных типах объединений («Показать: группы, лейблы, журналы, клубы»).
+export const ORG_TYPES = ["bands", "labels", "magazines", "clubs"] as const
+export type OrgType = (typeof ORG_TYPES)[number]
 export interface Edge {
   key: string
-  s: string
+  s: string // в связи участия s — участник (человек или группа), t — объединение
   t: string
   kind: "member" | "mention"
   w: number
 }
+export const MIN_MENTIONS = 3 // столько раз надо рассказать о клубе или журнале, чтобы считаться связанным
 
 /**
- * all — вся карта: участие всегда, упоминания от minW.
- * Иначе: все объединения выбранного типа; люди, которые в них состоят или упоминают их ≥ minW раз;
- * и группы этих людей (для «групп» — их лейблы), чтобы было видно, какие группы связаны с клубом или журналом.
+ * Все типы включены — вся сцена, линии только «кто где состоит» (упоминания видны у выбранной точки).
+ * Иначе — объединения включённых типов и их участники (у лейбла это и группы, и сольные артисты);
+ * у клубов и журналов ещё и те, кто рассказывает о них ≥ MIN_MENTIONS раз. Никакого «второго шага».
  */
-export function view(types: Map<string, string>, edges: Edge[], lens: Lens, minW: number) {
-  const strong = (e: Edge) => e.kind === "member" || e.w >= minW
-  if (lens === "all") {
-    return { nodes: new Set(types.keys()), edges: new Set(edges.filter(strong).map((e) => e.key)) }
+export function view(types: Map<string, string>, edges: Edge[], shown: Set<string>) {
+  const memberEdges = edges.filter((e) => e.kind === "member")
+  if (ORG_TYPES.every((t) => shown.has(t))) {
+    return { nodes: new Set(types.keys()), edges: new Set(memberEdges.map((e) => e.key)) }
   }
-  const second = lens === "bands" ? "labels" : "bands"
-  const nodes = new Set([...types].filter(([, t]) => t === lens).map(([id]) => id))
+  const nodes = new Set([...types].filter(([, t]) => shown.has(t)).map(([id]) => id))
   const keep = new Set<string>()
-  const people = new Set<string>()
+  for (const e of memberEdges) {
+    if (!shown.has(types.get(e.t)!)) continue
+    keep.add(e.key)
+    nodes.add(e.s)
+  }
   for (const e of edges) {
-    for (const [c, p] of [[e.s, e.t], [e.t, e.s]]) {
-      if (types.get(c) === lens && types.get(p) === "people" && strong(e)) {
+    if (e.kind !== "mention" || e.w < MIN_MENTIONS) continue
+    for (const [o, p] of [[e.s, e.t], [e.t, e.s]]) {
+      const t = types.get(o)!
+      if ((t === "clubs" || t === "magazines") && shown.has(t) && types.get(p) === "people") {
         keep.add(e.key)
-        people.add(p)
+        nodes.add(p)
       }
     }
   }
-  for (const e of edges) {
-    if (e.kind !== "member") continue
-    for (const [p, o] of [[e.s, e.t], [e.t, e.s]]) {
-      if (people.has(p) && types.get(o) === second) {
-        keep.add(e.key)
-        nodes.add(o)
-      }
-    }
-  }
-  for (const p of people) nodes.add(p)
   return { nodes, edges: keep }
 }

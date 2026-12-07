@@ -5,12 +5,11 @@ import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } fro
 import script from "./scripts/scenemap.inline"
 import style from "./styles/scenemap.scss"
 
-const LENSES: [string, string][] = [
-  ["all", "всю сцену"],
+const TYPES: [string, string][] = [
   ["bands", "группы"],
-  ["clubs", "клубы и места"],
   ["labels", "лейблы"],
   ["magazines", "журналы"],
+  ["clubs", "клубы и места"],
 ]
 
 const SceneMap: QuartzComponent = ({ fileData }: QuartzComponentProps) => {
@@ -29,24 +28,19 @@ const SceneMap: QuartzComponent = ({ fileData }: QuartzComponentProps) => {
           <input type="search" list="scene-map-names" placeholder="Имя, группа, клуб" autocomplete="off" />
           <datalist id="scene-map-names"></datalist>
         </label>
-        <fieldset class="scene-map-lens">
-          <legend>Смотреть через</legend>
-          {LENSES.map(([t, title], i) => (
+        <fieldset class="scene-map-types">
+          <legend>Показать</legend>
+          {TYPES.map(([t, title]) => (
             <label>
-              <input type="radio" name="scene-map-lens" value={t} checked={i === 0} />
-              {t !== "all" && <span class="dot" style={`--dot: var(--node-${t})`}></span>}
+              <input type="checkbox" value={t} checked />
+              <span class="dot" style={`--dot: var(--node-${t})`}></span>
               {title}
             </label>
           ))}
         </fieldset>
-        <label class="scene-map-strength">
-          Упоминаний не меньше
-          <input type="range" min="1" max="10" value="3" />
-          <output>3</output>
-        </label>
       </div>
       <div class="scene-map-canvas" role="img" aria-label="Карта сцены: граф людей, групп и мест"></div>
-      <p class="scene-map-hint">Точку можно перетащить. Клик по точке открывает карточку, Esc сбрасывает выделение.</p>
+      <p class="scene-map-hint">Нажмите на точку, чтобы увидеть все её связи; двойной клик открывает карточку. Точки можно перетаскивать. Линии — кто где состоит, упоминания в книге видны у выбранной точки.</p>
     </div>
   )
 }

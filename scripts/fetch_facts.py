@@ -49,6 +49,7 @@ def main():
     org_by_qid = {r["qid"]: r["name"] for r in rows if r["qid"] and r["type"] != "people"}
     band_parts = {q: entities[q]["has_parts"] for q in org_by_qid}
     org_qid = {v: k for k, v in org_by_qid.items()}
+    label_names = {r["name"] for r in rows if r["type"] == "labels"}
 
     for r in rows:
         name, typ, qid = r["name"], r["type"], r["qid"]
@@ -74,6 +75,9 @@ def main():
                               "сотрудник" if org_qid[o] in f["employers"] else None)
             node["memberships"] = [{"org": o, "role": role(o), "years": None}
                                    for o in memberships_for(qid, f, org_by_qid, band_parts)] if f else []
+        elif typ == "bands" and f:  # группа → её лейблы (Ramones — Sire): на карте видно, кто где выходил
+            node["memberships"] = [{"org": org_by_qid[q], "role": "лейбл", "years": None}
+                                   for q in f["labels"] if q in org_by_qid and org_by_qid[q] in label_names]
         node |= {"text": {"bio": "", "dates": [], "career": []}, "reviewed": False}
         path = Path("data") / typ / (safe_filename(name) + ".yaml")
         old = yaml.safe_load(path.read_text(encoding="utf-8")) if path.exists() else {}

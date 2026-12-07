@@ -25,4 +25,10 @@ text:
   - Back in the USA (1970)
   - High Time (1971)
 reviewed: false
-memberships: []
+memberships:
+- org: Atlantic Records
+  role: лейбл
+  years: null
+- org: Elektra Records
+  role: лейбл
+  years: null

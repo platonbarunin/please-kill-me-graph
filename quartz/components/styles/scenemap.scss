@@ -101,3 +101,38 @@
     outline-offset: 2px;
   }
 }
+
+// плашка выбранной точки: имя, что это, ссылка на карточку
+.scene-map-card {
+  position: absolute;
+  left: 0.6rem;
+  bottom: 0.6rem;
+  z-index: 2;
+  max-width: calc(100% - 1.2rem);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.2rem 0.8rem;
+  padding: 0.5rem 0.8rem;
+  color: var(--light);
+  background: var(--dark);
+  font-size: 0.9rem;
+  &[hidden] {
+    display: none;
+  }
+  strong {
+    font-size: 1.05rem;
+  }
+  span {
+    opacity: 0.8;
+  }
+  a {
+    color: var(--light);
+    text-decoration: underline;
+    font-weight: 600;
+  }
+  a:focus-visible {
+    outline: 3px solid var(--secondary);
+    outline-offset: 2px;
+  }
+}

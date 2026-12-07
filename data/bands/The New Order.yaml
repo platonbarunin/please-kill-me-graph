@@ -19,4 +19,7 @@ text:
   - Вокалист Дэйв Гилберт из The Rockets
   - Посмертные сборники записей
 reviewed: false
-memberships: []
+memberships:
+- org: RCA Records
+  role: лейбл
+  years: null

@@ -28,4 +28,10 @@ text:
   - The Velvet Underground (1969)
   - Loaded (1970)
 reviewed: false
-memberships: []
+memberships:
+- org: Sire Records
+  role: лейбл
+  years: null
+- org: Atlantic Records
+  role: лейбл
+  years: null
