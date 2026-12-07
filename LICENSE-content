@@ -1,0 +1,11 @@
+Тексты карточек и данные в папках content/ и data/ распространяются
+по лицензии Creative Commons Attribution-ShareAlike 4.0 International
+(CC BY-SA 4.0): https://creativecommons.org/licenses/by-sa/4.0/legalcode.ru
+
+Тексты основаны на статьях Википедии (CC BY-SA 4.0) и данных Wikidata (CC0).
+
+Исключение — фотографии в content/photos/. У каждой своя лицензия и свой
+автор, они перечислены в content/photos/CREDITS.md и под каждым фото на сайте.
+
+Движок сайта Quartz (папка quartz/ и файлы настройки) — MIT,
+см. LICENSE-quartz.txt. Остальной код (scripts/, tests/) — MIT, см. LICENSE.
