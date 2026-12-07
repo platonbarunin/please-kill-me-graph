@@ -89,8 +89,9 @@ def resolve_speaker(s, people):
     return s
 
 
-def build_nodes(cast, quotes):
-    """Каст + говорящие, которых нет в касте (без газетных вырезок). Имена говорящих нормализуются на месте."""
+def build_nodes(cast, quotes, extra=()):
+    """Каст + говорящие, которых нет в касте (без газетных вырезок) + extra: упоминаемые, но не говорящие.
+    Имена говорящих нормализуются на месте."""
     nodes = [dict(p) for p in cast]
     known = {p["name"] for p in nodes}
     for q in quotes:
@@ -98,6 +99,10 @@ def build_nodes(cast, quotes):
         if is_person(q["speaker"]) and q["speaker"] not in known:
             known.add(q["speaker"])
             nodes.append({"name": q["speaker"], "aliases": []})
+    for p in extra:
+        if p["name"] not in known:
+            known.add(p["name"])
+            nodes.append({"name": p["name"], "aliases": p.get("aliases", []), "extra": True})
     return nodes
 
 
@@ -112,7 +117,8 @@ def org_candidates(quotes):
 def build_matchers(nodes):
     people = [n for n in nodes if "type" not in n]
     surnames = collections.Counter(p["name"].split()[-1] for p in people if len(p["name"].split()) > 1)
-    firsts = collections.Counter(p["name"].split()[0] for p in people)
+    # упоминаемые-не-говорящие (extra) не претендуют на голое имя и не делают его неоднозначным
+    firsts = collections.Counter(p["name"].split()[0] for p in people if not p.get("extra"))
     out = {}
     for n in nodes:
         keys = [n["name"], *n.get("aliases", [])]
@@ -120,7 +126,7 @@ def build_matchers(nodes):
         if "type" not in n:
             if len(parts) > 1 and surnames[parts[-1]] == 1 and len(parts[-1]) >= 4:
                 keys.append(parts[-1])
-            if firsts[parts[0]] == 1 and parts[0] not in STOP and len(parts[0]) >= 4:
+            if not n.get("extra") and firsts[parts[0]] == 1 and parts[0] not in STOP and len(parts[0]) >= 4:
                 keys.append(parts[0])
         out[n["name"]] = re.compile("|".join(name_re(k) for k in keys))
     return out
@@ -147,7 +153,12 @@ def main(argv):
         orgs = yaml.safe_load(Path(argv[argv.index("--orgs") + 1]).read_text(encoding="utf-8"))
     body = load_body(fb2)
     cast, quotes = parse_cast(body), parse_quotes(body)
-    people = build_nodes(cast, quotes)
+    extra_path = Path("data/extra_people.yaml")
+    extra = []
+    if extra_path.exists():
+        import yaml
+        extra = yaml.safe_load(extra_path.read_text(encoding="utf-8"))
+    people = build_nodes(cast, quotes, extra)
     mentions = count_mentions(quotes, people + orgs)
 
     excl = Path("data/mention_exclude.csv")

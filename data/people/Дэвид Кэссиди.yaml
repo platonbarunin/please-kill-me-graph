@@ -1,0 +1,27 @@
+name: Дэвид Кэссиди
+type: people
+original: David Cassidy
+aliases: []
+qid: Q457306
+born: '1950-04-12'
+died: '2017-11-21'
+enwiki: https://en.wikipedia.org/wiki/David_Cassidy
+ruwiki: https://ru.wikipedia.org/wiki/%D0%9A%D1%8D%D1%81%D1%81%D0%B8%D0%B4%D0%B8,_%D0%94%D1%8D%D0%B2%D0%B8%D0%B4
+photo:
+  file: photos/Дэвид Кэссиди.jpg
+  author: Allan warren
+  license: CC BY-SA 3.0
+  source: https://commons.wikimedia.org/wiki/File:David_Cassidy_7_Allan_Warren.jpg
+memberships: []
+text:
+  bio: Американский актёр и певец, кумир подростков начала 1970-х благодаря сериалу «Семья Партридж». Его плакаты висели в спальнях миллионов школьниц.
+  dates:
+  - 1950 — родился
+  - 1970 — начало сериала «Семья Партридж»
+  - 1974 — конец сериала
+  - 2017 — умер
+  career:
+  - Сериал «Семья Партридж» (1970–1974)
+  - Сингл I Think I Love You (1970)
+  - Сольная карьера и стадионные туры
+reviewed: false

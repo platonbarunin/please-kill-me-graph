@@ -6,7 +6,7 @@ title: "Прошу, убей меня: кто есть кто"
 
 Граф выше — вся сцена: потяните, приблизьте, нажмите на точку. Линия между людьми значит, что один рассказывает о другом в книге (показаны связи от двух упоминаний), линия к группе или клубу — участие или работу там.
 
-<ul class="legend"><li style="--dot: var(--node-people)">Люди — 232</li><li style="--dot: var(--node-bands)">Группы — 23</li><li style="--dot: var(--node-labels)">Лейблы — 5</li><li style="--dot: var(--node-magazines)">Журналы — 7</li><li style="--dot: var(--node-clubs)">Клубы и места — 7</li></ul>
+<ul class="legend"><li style="--dot: var(--node-people)">Люди — 247</li><li style="--dot: var(--node-bands)">Группы — 23</li><li style="--dot: var(--node-labels)">Лейблы — 5</li><li style="--dot: var(--node-magazines)">Журналы — 7</li><li style="--dot: var(--node-clubs)">Клубы и места — 7</li></ul>
 
 ## Откуда данные
 - Кто о ком рассказывает — подсчёт упоминаний по тексту книги. Сайт не содержит текста книги: только имена и числа. Книгу стоит купить и прочитать.

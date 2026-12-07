@@ -1,0 +1,29 @@
+name: Элвис Пресли
+type: people
+original: Elvis Presley
+aliases: []
+qid: Q303
+born: '1935-01-08'
+died: '1977-08-16'
+enwiki: https://en.wikipedia.org/wiki/Elvis_Presley
+ruwiki: https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%B5%D1%81%D0%BB%D0%B8,_%D0%AD%D0%BB%D0%B2%D0%B8%D1%81
+photo:
+  file: photos/Элвис Пресли.jpg
+  author: MGM
+  license: Public domain
+  source: https://commons.wikimedia.org/wiki/File:Elvis_Presley_Publicity_Photo_for_The_Trouble_with_Girls_1968.jpg
+memberships: []
+text:
+  bio: Американский певец и актёр, самая большая звезда раннего рок-н-ролла. Записывался на Sun Records, затем на RCA, снялся в десятках фильмов.
+  dates:
+  - 1935 — родился
+  - 1954 — первая запись на Sun Records
+  - 1956 — Heartbreak Hotel
+  - 1968 — телешоу-возвращение
+  - 1977 — умер
+  career:
+  - Heartbreak Hotel (1956)
+  - Hound Dog (1956)
+  - Фильм «Тюремный рок» (1957)
+  - Телеконцерт '68 Comeback Special
+reviewed: false

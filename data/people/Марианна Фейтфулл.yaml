@@ -1,0 +1,28 @@
+name: Марианна Фейтфулл
+type: people
+original: Marianne Faithfull
+aliases:
+- Мариан Фэйтфул
+qid: Q48280
+born: '1946-12-29'
+died: '2025-01-30'
+enwiki: https://en.wikipedia.org/wiki/Marianne_Faithfull
+ruwiki: https://ru.wikipedia.org/wiki/%D0%A4%D0%B5%D0%B9%D1%82%D1%84%D1%83%D0%BB%D0%BB,_%D0%9C%D0%B0%D1%80%D0%B8%D0%B0%D0%BD%D0%BD%D0%B0
+photo:
+  file: photos/Марианна Фейтфулл.jpg
+  author: Manfred Werner - Tsui
+  license: CC BY-SA 3.0
+  source: https://commons.wikimedia.org/wiki/File:Marianne_Faithfull,_Women%27s_World_Awards_2009_b.jpg
+memberships: []
+text:
+  bio: Британская певица и актриса, начавшая карьеру с песни Джаггера и Ричардса. В конце 1960-х была подругой Мика Джаггера, а в 1979 году вернулась с хриплым голосом и альбомом Broken English.
+  dates:
+  - 1946 — родилась
+  - 1964 — сингл As Tears Go By
+  - 1979 — альбом Broken English
+  - 2025 — умерла
+  career:
+  - As Tears Go By (1964)
+  - Соавтор Sister Morphine (1969)
+  - Альбом Broken English (1979)
+reviewed: false

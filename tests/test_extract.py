@@ -53,3 +53,18 @@ class TestExtract(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestExtraPeople(unittest.TestCase):
+    def test_extra_people_added_once(self):
+        from extract import build_nodes
+        cast = [{"name": "Рон Эштон", "aliases": []}]
+        nodes = build_nodes(cast, [], extra=[{"name": "Джон Ландау", "aliases": []}, {"name": "Рон Эштон", "aliases": []}])
+        self.assertEqual([n["name"] for n in nodes], ["Рон Эштон", "Джон Ландау"])
+
+    def test_extra_person_does_not_take_or_block_first_name(self):
+        from extract import build_matchers
+        m = build_matchers([{"name": "Джерри Нолан", "aliases": []},
+                            {"name": "Джерри Векслер", "aliases": [], "extra": True}])
+        self.assertTrue(m["Джерри Нолан"].search("и тут Джерри сказал"))
+        self.assertFalse(m["Джерри Векслер"].search("и тут Джерри сказал"))

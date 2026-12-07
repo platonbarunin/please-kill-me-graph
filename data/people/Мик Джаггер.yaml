@@ -1,0 +1,31 @@
+name: Мик Джаггер
+type: people
+original: Mick Jagger
+aliases: []
+qid: Q128121
+born: '1943'
+died: null
+enwiki: https://en.wikipedia.org/wiki/Mick_Jagger
+ruwiki: https://ru.wikipedia.org/wiki/%D0%94%D0%B6%D0%B0%D0%B3%D0%B3%D0%B5%D1%80,_%D0%9C%D0%B8%D0%BA
+photo:
+  file: photos/Мик Джаггер.jpg
+  author: Raph_PH
+  license: CC BY 2.0
+  source: https://commons.wikimedia.org/wiki/File:RStonesHydePark030722_(49_of_125)_(52193656268)_(cropped).jpg
+memberships:
+- org: The Rolling Stones
+  role: null
+  years: null
+text:
+  bio: Британский певец, автор песен и бессменный вокалист The Rolling Stones. Вместе с Китом Ричардсом составил один из самых известных авторских дуэтов рока.
+  dates:
+  - 1943 — родился
+  - 1962 — основание The Rolling Stones
+  - 1969 — концерт в Алтамонте
+  - 2003 — посвящён в рыцари
+  career:
+  - (I Can't Get No) Satisfaction (1965)
+  - Роль в фильме «Представление» (1970)
+  - Альбом Sticky Fingers (1971)
+  - Сольный альбом She's the Boss (1985)
+reviewed: false

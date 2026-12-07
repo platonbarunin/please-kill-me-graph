@@ -1,0 +1,32 @@
+name: Фил Спектор
+type: people
+original: Phil Spector
+aliases: []
+qid: Q213793
+born: '1939-12-26'
+died: '2021-01-16'
+enwiki: https://en.wikipedia.org/wiki/Phil_Spector
+ruwiki: https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B5%D0%BA%D1%82%D0%BE%D1%80,_%D0%A4%D0%B8%D0%BB
+photo:
+  file: photos/Фил Спектор.jpg
+  author: Kingkongphoto & www.celebrity-photos.com from Laurel  Maryland, USA
+  license: CC BY-SA 2.0
+  source: https://commons.wikimedia.org/wiki/File:Phil_Spector_2000.jpg
+memberships:
+- org: Ramones
+  role: продюсер
+  years: '1980'
+text:
+  bio: Американский продюсер, придумавший плотный оркестровый звук «стена звука». В 1980 году спродюсировал альбом Ramones End of the Century, а в 2009-м был осуждён за убийство.
+  dates:
+  - 1939 — родился
+  - 1963 — Be My Baby для The Ronettes
+  - 1980 — альбом Ramones End of the Century
+  - 2009 — осуждён за убийство
+  - 2021 — умер в заключении
+  career:
+  - «Стена звука» в поп-синглах 1960-х
+  - You've Lost That Lovin' Feelin' (1964)
+  - Let It Be The Beatles (1970)
+  - End of the Century Ramones (1980)
+reviewed: false

@@ -1,0 +1,26 @@
+name: Анита Палленберг
+type: people
+original: Anita Pallenberg
+aliases: []
+qid: Q60306
+born: '1942-04-06'
+died: '2017-06-13'
+enwiki: https://en.wikipedia.org/wiki/Anita_Pallenberg
+ruwiki: https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BB%D0%BB%D0%B5%D0%BD%D0%B1%D0%B5%D1%80%D0%B3,_%D0%90%D0%BD%D0%B8%D1%82%D0%B0
+photo:
+  file: photos/Анита Палленберг.png
+  author: Unknown.
+  license: Public domain
+  source: https://commons.wikimedia.org/wiki/File:Anita_Pallenberg_(cropped).png
+memberships: []
+text:
+  bio: Итальянская актриса и модель, близкая к The Rolling Stones с середины 1960-х. Была подругой Брайана Джонса, а затем много лет — спутницей Кита Ричардса.
+  dates:
+  - 1942 — родилась
+  - 1967 — уходит от Брайана Джонса к Киту Ричардсу
+  - 2017 — умерла
+  career:
+  - Роль в «Барбарелле» (1968)
+  - Роль в фильме «Представление» (1970)
+  - Жизнь во Франции во время записи Exile on Main St.
+reviewed: false

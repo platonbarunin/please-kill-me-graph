@@ -1,0 +1,31 @@
+name: Род Стюарт
+type: people
+original: Rod Stewart
+aliases: []
+qid: Q182655
+born: '1945'
+died: null
+enwiki: https://en.wikipedia.org/wiki/Rod_Stewart
+ruwiki: https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D1%8E%D0%B0%D1%80%D1%82,_%D0%A0%D0%BE%D0%B4
+photo:
+  file: photos/Род Стюарт.jpg
+  author: Michael Cohn Photo
+  license: CC BY-SA 4.0
+  source: https://commons.wikimedia.org/wiki/File:Rod_Stewart_at_Coca-Cola_Amphitheater,_Birmingham,_Alabama_2025.jpg
+memberships:
+- org: Atlantic Records
+  role: артист лейбла
+  years: null
+text:
+  bio: Британский певец с хриплым голосом, начинавший в Jeff Beck Group и The Faces. В 1970-х стал одной из главных звёзд стадионного рока.
+  dates:
+  - 1945 — родился
+  - 1969 — вступает в The Faces
+  - 1971 — Maggie May
+  - 1978 — Da Ya Think I'm Sexy?
+  career:
+  - Вокалист Jeff Beck Group
+  - Вокалист The Faces (1969–1975)
+  - Альбом Every Picture Tells a Story (1971)
+  - Сингл Da Ya Think I'm Sexy? (1978)
+reviewed: false
