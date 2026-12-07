@@ -151,7 +151,16 @@ async function init(el: HTMLElement) {
     if (!dragged) return
     moved = true
     const p = renderer.viewportToGraph(event)
+    const dx = p.x - g.getNodeAttribute(dragged, "x")
+    const dy = p.y - g.getNodeAttribute(dragged, "y")
     g.mergeNodeAttributes(dragged, { x: p.x, y: p.y })
+    // соседи тянутся за точкой, тем сильнее, чем крепче связь — группа растягивается, подписи расходятся
+    g.forEachEdge(dragged, (e, a, s, t) => {
+      const n = s === dragged ? t : s
+      if (!vis.nodes.has(n) || !edgeShown(e)) return
+      const k = a.kind === "member" ? 0.6 : Math.min(a.w, 10) / 20
+      g.mergeNodeAttributes(n, { x: g.getNodeAttribute(n, "x") + dx * k, y: g.getNodeAttribute(n, "y") + dy * k })
+    })
     event.preventSigmaDefault() // не двигать при этом саму карту
     event.original.preventDefault()
     event.original.stopPropagation()
