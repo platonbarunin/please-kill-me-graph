@@ -55,6 +55,7 @@
 }
 
 .scene-map-canvas {
+  position: relative;
   height: min(78vh, 760px);
   border: 2px solid var(--dark);
   background: var(--light);
@@ -76,5 +77,27 @@
   }
   .scene-map-search {
     width: 100%;
+  }
+}
+
+.scene-map-reset {
+  position: absolute;
+  top: 0.6rem;
+  right: 0.6rem;
+  z-index: 2;
+  font: inherit;
+  font-size: 0.85rem;
+  padding: 0.3rem 0.7rem;
+  color: var(--light);
+  background: var(--dark);
+  border: 2px solid var(--dark);
+  cursor: pointer;
+  &:hover {
+    background: var(--secondary);
+    border-color: var(--secondary);
+  }
+  &:focus-visible {
+    outline: 3px solid var(--secondary);
+    outline-offset: 2px;
   }
 }

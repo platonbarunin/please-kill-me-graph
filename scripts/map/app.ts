@@ -16,8 +16,7 @@ async function init(el: HTMLElement) {
   const search = el.querySelector('input[type="search"]') as HTMLInputElement | null
   const datalist = el.querySelector("datalist") as HTMLDataListElement | null
   const range = el.querySelector('input[type="range"]') as HTMLInputElement | null
-  // превью на главной: без панели, без масштаба колесом (не мешать прокрутке), клик ведёт на страницу карты
-  const preview = el.dataset.mode === "preview"
+  // превью на главной (data-mode="preview"): без панели, без масштаба колесом, клик ведёт на страницу карты
   const output = el.querySelector("output") as HTMLOutputElement
   const lenses = [...el.querySelectorAll<HTMLInputElement>('.scene-map-lens input[type="radio"]')]
 
@@ -34,7 +33,9 @@ async function init(el: HTMLElement) {
     g.addEdge(e.s, e.t, { kind: e.kind, w: e.w })
   }
   const sizes = g.mapNodes((_, a) => a.size).sort((a, b) => b - a)
-  const labelThreshold = sizes[Math.min(LABELED, sizes.length) - 1] ?? 0
+  const preview = el.dataset.mode === "preview"
+  // на главной поле ниже — меньше подписей, иначе их раздвигание ломает раскладку
+  const labelThreshold = sizes[Math.min(preview ? 12 : LABELED, sizes.length) - 1] ?? 0
 
   const types = new Map(g.mapNodes((n, a) => [n, a.kind] as [string, string]))
   const edgeList: Edge[] = g.mapEdges((key, a, s, t) => ({ key, s, t, kind: a.kind, w: a.w }))
@@ -57,6 +58,7 @@ async function init(el: HTMLElement) {
     const act = active()
     return lens === "all" && !!act && g.hasExtremity(e, act)
   }
+  let labeled = new Set<string>() // подписаны всегда (крупные; в режиме «смотреть через» — все видимые)
   let hovered: string | null = null
   let focused: string | null = null
   let colors: Record<string, string> = {}
@@ -113,7 +115,7 @@ async function init(el: HTMLElement) {
         ...a,
         color: near ? colors[a.kind] : colors.dim,
         label: near ? a.label : "",
-        forceLabel: !!active() && near,
+        forceLabel: active() ? near : labeled.has(n),
         highlighted: n === focused,
         zIndex: near ? 1 : 0,
       }
@@ -126,6 +128,54 @@ async function init(el: HTMLElement) {
         : { ...a, size: 0.5 + Math.min(a.w, 10) / 8, color: colors.edge }
     },
   })
+
+  // «Расставить заново»: исходная раскладка + раздвинуть подписанные точки, чтобы подписи не накладывались
+  const orig = new Map(data.nodes.map((n) => [n.id, { x: n.x, y: n.y }]))
+  const measure = document.createElement("canvas").getContext("2d")!
+  function arrange() {
+    orig.forEach((p, n) => g.mergeNodeAttributes(n, p))
+    recompute()
+    if (!renderer.getCustomBBox()) renderer.setCustomBBox(renderer.getBBox()) // раздвигание не должно менять масштаб
+    renderer.getCamera().setState({ x: 0.5, y: 0.5, ratio: 1, angle: 0 })
+    renderer.refresh()
+    const big = (n: string) => lens !== "all" || g.getNodeAttribute(n, "size") >= labelThreshold
+    labeled = new Set([...vis.nodes].filter(big))
+    const fs = renderer.getSetting("labelSize")
+    measure.font = `${fs}px ${renderer.getSetting("labelFont")}`
+    // прямоугольник «точка + подпись» в пикселях экрана
+    const items = [...labeled].map((n) => {
+      const p = renderer.graphToViewport(g.getNodeAttributes(n) as { x: number; y: number })
+      const r = g.getNodeAttribute(n, "size")
+      return { n, x: p.x, y: p.y, l: r + 2, w: r + 5 + measure.measureText(n).width, h: Math.max(r, fs / 2) + 3 }
+    })
+    for (let it = 0; it < 300; it++) {
+      let moved = false
+      for (let i = 0; i < items.length; i++)
+        for (let j = i + 1; j < items.length; j++) {
+          const a = items[i], b = items[j]
+          const ox = Math.min(a.x + a.w, b.x + b.w) - Math.max(a.x - a.l, b.x - b.l)
+          const oy = Math.min(a.y + a.h, b.y + b.h) - Math.max(a.y - a.h, b.y - b.h)
+          if (ox <= 0 || oy <= 0) continue
+          moved = true
+          // раздвигаем по оси, где перекрытие меньше: подписи широкие, поэтому чаще по вертикали
+          if (oy <= ox) { const d = (oy / 2 + 1) * (a.y <= b.y ? -1 : 1); a.y += d; b.y -= d }
+          else { const d = (ox / 2 + 1) * (a.x <= b.x ? -1 : 1); a.x += d; b.x -= d }
+        }
+      if (!moved) break
+    }
+    for (const it of items) g.mergeNodeAttributes(it.n, renderer.viewportToGraph({ x: it.x, y: it.y }))
+    renderer.refresh()
+  }
+  const resetBtn = Object.assign(document.createElement("button"), {
+    type: "button", className: "scene-map-reset", textContent: "Расставить заново",
+  })
+  resetBtn.addEventListener("click", () => {
+    focused = null
+    if (search) search.value = ""
+    arrange()
+  })
+  container.append(resetBtn)
+  arrange()
 
   ;(window as any).sceneMap = renderer // для отладки в консоли браузера
 
@@ -215,8 +265,7 @@ async function init(el: HTMLElement) {
   const onLens = () => {
     lens = (lenses.find((l) => l.checked)?.value ?? "all") as Lens
     focused = null
-    recompute()
-    renderer.getCamera().animatedReset({ duration: 300 })
+    arrange()
   }
   const onTheme = () => {
     readColors()
