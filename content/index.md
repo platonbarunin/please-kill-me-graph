@@ -6,9 +6,9 @@ title: "Прошу, убей меня: кто есть кто"
 
 ## [[karta|Открыть карту сцены]]
 
-<a class="map-preview" href="./karta"><img src="./karta-preview.svg" alt="Превью карты сцены: точки людей, групп и мест"></a>
+<div id="scene-map" class="scene-map scene-map-preview" data-mode="preview" data-root="." data-src="./static/scenemap.js" data-data="./static/scene-map.json"><div class="scene-map-canvas" role="img" aria-label="Карта сцены: клик по точке открывает её на большой карте"></div></div>
 
-На карте вся сцена: кто с кем играл, работал и о ком рассказывал. Люди стоят рядом со своими группами и клубами.
+На карте вся сцена: кто с кем играл, работал и о ком рассказывал. Карту можно двигать, клик по точке открывает её на большой карте с поиском и фильтрами.
 
 <ul class="legend"><li style="--dot: var(--node-people)">Люди — 247</li><li style="--dot: var(--node-bands)">Группы — 23</li><li style="--dot: var(--node-labels)">Лейблы — 5</li><li style="--dot: var(--node-magazines)">Журналы — 7</li><li style="--dot: var(--node-clubs)">Клубы и места — 7</li></ul>
 
