@@ -4,7 +4,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
-from map_data import build_graph, place, preview_svg
+from map_data import build_graph, place
 
 NODES = [
     {"name": "Игги Поп", "type": "people", "memberships": [{"org": "The Stooges"}]},
@@ -62,12 +62,3 @@ class TestPlace(unittest.TestCase):
     def test_empty_layout_all_finite(self):
         for n in place(self.g, {})["nodes"]:
             self.assertTrue(math.isfinite(n["x"]) and math.isfinite(n["y"]))
-
-
-class TestPreview(unittest.TestCase):
-    def test_preview_svg_has_no_text(self):
-        g = place(build_graph(NODES, []), {"Игги Поп": [0, 0], "Рон Эштон": [1, 0], "The Stooges": [0, 1], "Max's Kansas City": [1, 1]})
-        svg = preview_svg(g)
-        self.assertTrue(svg.startswith("<svg"))
-        self.assertNotIn("<text", svg)
-        self.assertIn("<circle", svg)

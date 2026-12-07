@@ -13,9 +13,11 @@ async function init(el: HTMLElement) {
   const root = el.dataset.root!
   const data: { nodes: MapNode[]; edges: MapEdge[] } = await (await fetch(el.dataset.data!)).json()
   const container = el.querySelector(".scene-map-canvas") as HTMLElement
-  const search = el.querySelector('input[type="search"]') as HTMLInputElement
-  const datalist = el.querySelector("datalist") as HTMLDataListElement
-  const range = el.querySelector('input[type="range"]') as HTMLInputElement
+  const search = el.querySelector('input[type="search"]') as HTMLInputElement | null
+  const datalist = el.querySelector("datalist") as HTMLDataListElement | null
+  const range = el.querySelector('input[type="range"]') as HTMLInputElement | null
+  // превью на главной: без панели, без масштаба колесом (не мешать прокрутке), клик ведёт на страницу карты
+  const preview = el.dataset.mode === "preview"
   const output = el.querySelector("output") as HTMLOutputElement
   const lenses = [...el.querySelectorAll<HTMLInputElement>('.scene-map-lens input[type="radio"]')]
 
@@ -36,7 +38,7 @@ async function init(el: HTMLElement) {
 
   const types = new Map(g.mapNodes((n, a) => [n, a.kind] as [string, string]))
   const edgeList: Edge[] = g.mapEdges((key, a, s, t) => ({ key, s, t, kind: a.kind, w: a.w }))
-  let minW = Number(range.value)
+  let minW = Number(range?.value ?? 3)
   let lens: Lens = "all"
   let vis = view(types, edgeList, lens, minW)
   const recompute = () => {
@@ -80,6 +82,7 @@ async function init(el: HTMLElement) {
     labelSize: 13,
     labelRenderedSizeThreshold: labelThreshold,
     zIndex: true,
+    enableCameraZooming: !preview,
     // подпись при наведении: тёмная плашка со светлым текстом, как заголовки сайта (у Sigma — белая, сливается с фоном)
     defaultDrawNodeHover: (ctx, d, st) => {
       if (!d.label) return
@@ -137,13 +140,15 @@ async function init(el: HTMLElement) {
     renderer.refresh({ skipIndexation: true })
   })
   renderer.on("clickNode", ({ node }) => {
-    window.location.href = `${root}/${g.getNodeAttribute(node, "url")}`
+    window.location.href = preview
+      ? `${root}/karta?n=${encodeURIComponent(node)}`
+      : `${root}/${g.getNodeAttribute(node, "url")}`
   })
 
   // поиск по имени и алиасам («Нола Векслер» → Джерри Векслер)
   const byName = new Map<string, string>()
   for (const n of data.nodes) for (const name of [n.id, ...n.aliases]) byName.set(name.toLowerCase(), n.id)
-  datalist.replaceChildren(
+  datalist?.replaceChildren(
     ...[...new Set(data.nodes.flatMap((n) => [n.id, ...n.aliases]))].sort().map((v) => Object.assign(document.createElement("option"), { value: v })),
   )
   const focus = (id: string | null) => {
@@ -155,7 +160,7 @@ async function init(el: HTMLElement) {
     cam.animate({ x: p.x, y: p.y, ratio: 0.35 }, { duration: 500 })
   }
   const onSearch = () => {
-    const id = byName.get(search.value.trim().toLowerCase())
+    const id = byName.get(search!.value.trim().toLowerCase())
     if (id) {
       if (!vis.nodes.has(id)) {
         lens = "all"
@@ -166,14 +171,14 @@ async function init(el: HTMLElement) {
     }
   }
   const onKey = (e: KeyboardEvent) => {
-    if (e.key === "Escape" && (focused || search.value)) {
-      search.value = ""
+    if (e.key === "Escape" && (focused || search?.value)) {
+      if (search) search.value = ""
       focus(null)
     }
   }
   const onRange = () => {
-    minW = Number(range.value)
-    output.value = range.value
+    minW = Number(range!.value)
+    output.value = range!.value
     recompute()
   }
   const onLens = () => {
@@ -187,11 +192,18 @@ async function init(el: HTMLElement) {
     renderer.setSetting("labelColor", { color: css("--dark") })
     renderer.refresh({ skipIndexation: true })
   }
-  search.addEventListener("change", onSearch)
+  search?.addEventListener("change", onSearch)
   document.addEventListener("keydown", onKey)
-  range.addEventListener("input", onRange)
+  range?.addEventListener("input", onRange)
   lenses.forEach((l) => l.addEventListener("change", onLens))
   document.addEventListener("themechange", onTheme)
+
+  // пришли с главной по клику на точку: /karta?n=Имя
+  const fromHome = new URLSearchParams(location.search).get("n")
+  if (fromHome && g.hasNode(fromHome)) {
+    if (search) search.value = fromHome
+    focus(fromHome)
+  }
 
   const w = window as any
   w.addCleanup?.(() => {
