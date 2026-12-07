@@ -33,6 +33,51 @@ h3 {
   letter-spacing: 0.01em;
 }
 
+// Шрифты как в зине из вырезок: вокруг карточек — разные панк-шрифты,
+// в самих карточках (bands/Ramones и т. п.) — строгие и читаемые: Oswald и PT Serif.
+.page-title {
+  font-family: "Rubik Dirt", var(--headerFont);
+  font-weight: 400;
+  font-size: 1.45rem; // шрифт широкий — название в две строки
+  line-height: 1.25;
+}
+.explorer h2 {
+  line-height: 1.3; // Dela Gothic выше Oswald — иначе наезжает на первую папку
+}
+.explorer h2,
+.graph > h3,
+.backlinks > h3,
+.toc-header h3 {
+  font-family: "Dela Gothic One", var(--headerFont);
+  font-weight: 400;
+  letter-spacing: 0.02em;
+}
+// главная, карта сцены, списки разделов — всё, что не карточка
+body:not([data-slug*="/"]),
+body[data-slug$="/index"] {
+  .article-title {
+    font-family: "Rubik Wet Paint", var(--headerFont);
+    font-weight: 400;
+  }
+  article h2,
+  article h3 {
+    font-family: "Rubik Dirt", var(--headerFont);
+    font-weight: 400;
+  }
+}
+
+// служебные строки — пишущей машинкой, как в самиздатовском зине
+figcaption,
+.breadcrumb-container,
+.legend,
+.scene-map-hint,
+.scene-map-controls,
+.scene-map-reset,
+article > p > em:only-child {
+  font-family: var(--codeFont);
+  font-size: 0.85em;
+}
+
 // Главный приём: заголовок карточки — вырезанная и вклеенная полоса, как в зинах
 .article-title {
   display: inline-block;

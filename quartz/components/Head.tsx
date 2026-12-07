@@ -45,6 +45,11 @@ export default (() => {
             <link rel="preconnect" href="https://fonts.googleapis.com" />
             <link rel="preconnect" href="https://fonts.gstatic.com" />
             <link rel="stylesheet" href={googleFontHref(cfg.theme)} />
+            {/* проект: панк-шрифты для «обвязки» сайта (все с кириллицей) — см. custom.scss */}
+            <link
+              rel="stylesheet"
+              href="https://fonts.googleapis.com/css2?family=Rubik+Dirt&family=Rubik+Wet+Paint&family=Dela+Gothic+One&display=swap"
+            />
             {cfg.theme.typography.title && (
               <link rel="stylesheet" href={googleFontSubsetHref(cfg.theme, cfg.pageTitle)} />
             )}
