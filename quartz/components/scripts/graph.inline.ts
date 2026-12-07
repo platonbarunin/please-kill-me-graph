@@ -382,6 +382,17 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
   const linkContainer = new Container<Graphics>({ zIndex: 1, isRenderGroup: true })
   stage.addChild(nodesContainer, labelsContainer, linkContainer)
 
+  // проект: подписи «хабов» (самых связанных узлов) видны всегда, остальные — при наведении/приближении
+  const degree = (id: string) =>
+    graphData.links.filter((l) => l.source.id === id || l.target.id === id).length
+  const hubIds = new Set(
+    [...graphData.nodes]
+      .sort((a, b) => degree(b.id) - degree(a.id))
+      .slice(0, depth < 0 ? 25 : 5)
+      .map((n) => n.id),
+  )
+  const hubLabels = new Set<Text>()
+
   for (const n of graphData.nodes) {
     const nodeId = n.id
 
@@ -389,7 +400,7 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
       interactive: false,
       eventMode: "none",
       text: n.text,
-      alpha: 0,
+      alpha: hubIds.has(nodeId) ? 1 : 0,
       anchor: { x: 0.5, y: 1.2 },
       style: {
         fontSize: fontSize * 15,
@@ -399,6 +410,7 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
       resolution: window.devicePixelRatio * 4,
     })
     label.scale.set(1 / scale)
+    if (hubIds.has(nodeId)) hubLabels.add(label)
 
     let oldLabelOpacity = 0
     const isTagNode = nodeId.startsWith("tags/")
@@ -527,7 +539,7 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
 
           for (const label of labelsContainer.children) {
             if (!activeNodes.includes(label)) {
-              label.alpha = scaleOpacity
+              label.alpha = hubLabels.has(label) ? 1 : scaleOpacity
             }
           }
         }),

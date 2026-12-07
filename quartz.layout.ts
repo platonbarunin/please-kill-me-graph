@@ -47,7 +47,11 @@ export const defaultContentPageLayout: PageLayout = {
   ],
   right: [
     Component.ConditionalRender({
-      component: Component.Graph({ localGraph: { depth: 1 } }),
+      component: Component.Graph({
+        // проект: теги (people, bands…) как узлы только засоряют граф — цвет и так показывает тип
+        localGraph: { depth: 1, focusOnHover: true, showTags: false, repelForce: 1.4, linkDistance: 55, fontSize: 0.5 },
+        globalGraph: { showTags: false },
+      }),
       condition: (page) => page.fileData.slug !== "index",
     }),
   ],
