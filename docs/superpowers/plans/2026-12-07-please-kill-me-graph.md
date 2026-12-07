@@ -4,9 +4,9 @@
 
 **Goal:** Открытый сайт (Quartz + GitHub Pages) и vault Obsidian с карточками людей, групп, лейблов, журналов и клубов из книги и графом «кто о ком рассказывает» и «кто где состоял».
 
-**Architecture:** Python-скрипты без внешних зависимостей: книга → счётчики упоминаний; Wikidata/Commons → факты и фото; Claude в сессии пишет тексты в `data/*.json`; генератор собирает `content/*.md`. Quartz v4 собирает сайт из `content/`.
+**Architecture:** Python-скрипты (одна зависимость — PyYAML): книга → счётчики упоминаний; Wikidata/Commons → факты и фото; Claude в сессии пишет тексты в `data/*.yaml`; генератор собирает `content/*.md`. Quartz v4 собирает сайт из `content/`.
 
-**Tech Stack:** Python 3.14 (только stdlib, тесты — `unittest`), Wikidata/Commons API, Quartz v4 (Node 26), GitHub Actions.
+**Tech Stack:** Python 3.14 + PyYAML в `.venv` (тесты — `unittest`), Wikidata/Commons API, Quartz v4 (Node 26), GitHub Actions.
 
 **Spec:** `docs/superpowers/specs/2026-12-07-please-kill-me-graph-design.md`
 
@@ -18,7 +18,7 @@
 - Тексты — русский, своими словами; биография ровно 2 предложения; вехи 2–5; карьера 3–5 пунктов.
 - Имена — как в русском издании; оригинал в поле `original`.
 - В `[[ссылки]]` и граф — связи упоминаний с count ≥ 2; одиночные — простым текстом. Объединения на сайте: ≥3 упоминаний или ≥1 участник-персонаж.
-- Отступление от спеки: данные хранятся в **JSON**, не yaml (в системе нет PyYAML; не добавляем зависимость). Путь: `data/<тип>/<Имя>.json`, тип ∈ `people, bands, labels, magazines, clubs`.
+- Данные — YAML (`allow_unicode=True, sort_keys=False`), единственная зависимость PyYAML в `requirements.txt`, окружение `.venv` (в `.gitignore`); все команды `python3 -I` заменяются на `.venv/bin/python -I`. Путь: `data/<тип>/<Имя>.yaml`, тип ∈ `people, bands, labels, magazines, clubs`.
 - Запросы к Wikidata/Commons — с `User-Agent: please-kill-me-graph/0.1 (open-source hobby project)`, без личных данных; пауза ≥0.5 с между запросами.
 - Python-скрипты, читающие внешние данные, запускать с `python3 -I`.
 - git push и создание репозитория на GitHub — только после явного «да» от пользователя.
@@ -36,7 +36,8 @@
 ### Task 1: Доработка извлечения из книги
 
 **Files:**
-- Modify: `scripts/extract.py`
+- Modify: `scripts/extract.py`, `.gitignore` (+`.venv/`)
+- Create: `requirements.txt` (`PyYAML>=6`); первым шагом `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt`
 - Create: `tests/test_extract.py`, `tests/fixtures/mini.fb2` (синтетический текст, написан с нуля — не из книги)
 
 **Interfaces:**
@@ -46,7 +47,7 @@
   - `is_person(speaker: str) -> bool` — False для газетных вырезок (начинается с `«` или содержит 4-значный год)
   - `org_candidates(quotes) -> collections.Counter` — латинские названия (последовательности слов с заглавной латинской буквы, допускаются цифры: `MC5`, `New York Dolls`) и клубы в кавычках «…» после слов «клуб», «в», «у»
   - `count_mentions(quotes, nodes: list[dict]) -> dict[tuple[str,str], int]`; `nodes` — `{"name","aliases"}` людей и объединений
-  - CLI: `python3 -I scripts/extract.py BOOK.fb2 [--orgs data/orgs.json]` → `build/people.json`, `build/quotes.json`, `build/org_candidates.csv`, `data/mentions.csv`
+  - CLI: `.venv/bin/python -I scripts/extract.py BOOK.fb2 [--orgs data/orgs.yaml]` → `build/people.json`, `build/quotes.json`, `build/org_candidates.csv`, `data/mentions.csv`
 
 - [ ] **Step 1: Перенести три существующих `assert` из `extract.py` в `tests/test_extract.py` и написать тесты**
 
@@ -65,9 +66,9 @@ def test_org_candidates_finds_latin_and_clubs():
     self.assertIn("MC5", c); self.assertIn("CBGB", c)
 ```
 
-- [ ] **Step 2:** `python3 -I -m unittest discover tests -v` → FAIL (нет функций)
+- [ ] **Step 2:** `.venv/bin/python -I -m unittest discover tests -v` → FAIL (нет функций)
 - [ ] **Step 3: Реализовать** `is_person`, `build_nodes(cast, quotes) -> list[dict]` (каст + говорящие вне каста, без газет), `org_candidates`, `count_mentions`; убрать `assert` из модуля; `mentions.csv` без глав.
-- [ ] **Step 4:** тесты → PASS; затем `python3 -I scripts/extract.py book/*.fb2` → печатает «говорят, но нет в касте» без газет; `data/mentions.csv` существует.
+- [ ] **Step 4:** тесты → PASS; затем `.venv/bin/python -I scripts/extract.py book/*.fb2` → печатает «говорят, но нет в касте» без газет; `data/mentions.csv` существует.
 - [ ] **Step 4b:** Claude сверяет топ-30 связей из `data/mentions.csv` с `build/quotes.json` (речь действительно о том человеке); ложные — исключить через список `data/mention_exclude.csv` (`source,target`), который `extract.py` учитывает.
 - [ ] **Step 5: Commit** `git add scripts tests data/mentions.csv && git commit -m "extract: speakers outside cast, org candidates, publishable mentions"`
 
@@ -108,32 +109,32 @@ def test_parse_entity_ron_asheton():
 ### Task 3: Сопоставление с Wikidata (работа Claude в сессии + скрипт-помощник)
 
 **Files:**
-- Create: `scripts/match.py`, `data/orgs.json`, `data/wikidata.csv`, `data/review.md`
+- Create: `scripts/match.py`, `data/orgs.yaml`, `data/wikidata.csv`, `data/review.md`
 
 **Interfaces:**
 - Consumes: `build_nodes`, `org_candidates` (Task 1), `search`, `fetch_entity`, `parse_entity` (Task 2)
-- Produces: `data/orgs.json` — `[{"name","type","aliases"}]`, type ∈ `bands,labels,magazines,clubs`; `data/wikidata.csv` — `name,type,qid,note` (qid пуст, если не найден/сомнителен)
+- Produces: `data/orgs.yaml` — `[{"name","type","aliases"}]`, type ∈ `bands,labels,magazines,clubs`; `data/wikidata.csv` — `name,type,qid,note` (qid пуст, если не найден/сомнителен)
 
-- [ ] **Step 1:** Claude чистит `build/org_candidates.csv` в `data/orgs.json`: сливает варианты (`Dolls` → `New York Dolls` с алиасом), выкидывает не-объединения, Фабрика Уорхола → `clubs`. Перезапуск `extract.py --orgs data/orgs.json`; оставить объединения с ≥3 упоминаний или участником-персонажем (участие проверяется после Task 4 — пока оставить все ≥1).
+- [ ] **Step 1:** Claude чистит `build/org_candidates.csv` в `data/orgs.yaml`: сливает варианты (`Dolls` → `New York Dolls` с алиасом), выкидывает не-объединения, Фабрика Уорхола → `clubs`. Перезапуск `extract.py --orgs data/orgs.yaml`; оставить объединения с ≥3 упоминаний или участником-персонажем (участие проверяется после Task 4 — пока оставить все ≥1).
 - [ ] **Step 2:** `scripts/match.py` для каждого узла пишет топ-3 кандидата Wikidata в `build/match_candidates.json` (поиск по ru, затем en-транслитерации из алиасов).
 - [ ] **Step 3:** Claude выбирает qid по правилам спеки: род занятий подходит (музыкант/актёр/писатель/фотограф/менеджер/…; для объединений — группа/лейбл/журнал/клуб), рождение 1920–1965 (для людей), согласуется с ролью в книге. Сомнительное → `data/review.md` (имя, кандидаты, почему сомнение), qid пуст.
-- [ ] **Step 4: Проверка:** `python3 -I -c "import csv;r=list(csv.DictReader(open('data/wikidata.csv')));print(len(r),sum(bool(x['qid']) for x in r))"` — число строк = числу узлов; выборочно 10 qid открыть и сверить вручную.
+- [ ] **Step 4: Проверка:** `.venv/bin/python -I -c "import csv;r=list(csv.DictReader(open('data/wikidata.csv')));print(len(r),sum(bool(x['qid']) for x in r))"` — число строк = числу узлов; выборочно 10 qid открыть и сверить вручную.
 - [ ] **Step 5: Commit** `data: wikidata matches and org list`. Сообщить пользователю про `data/review.md`.
 
 ### Task 4: Факты и фото
 
 **Files:**
-- Create: `scripts/fetch_facts.py`, `data/<тип>/<Имя>.json`, `content/photos/*.jpg`
+- Create: `scripts/fetch_facts.py`, `data/<тип>/<Имя>.yaml`, `content/photos/*.jpg`
 
 **Interfaces:**
 - Consumes: `data/wikidata.csv`, функции Task 2
-- Produces: JSON узла:
+- Produces: YAML узла (структура ниже):
   `{"name","type","original","aliases","qid","born","died","enwiki","ruwiki","photo":{"file","author","license","source"}|null,"memberships":[{"org","role","years"}],"text":{"bio":"","dates":[],"career":[]},"reviewed":false}`
-  `memberships` — только на объединения из `data/orgs.json` (по qid из P463/P264/P108 и обратному P527 «состав» у групп).
+  `memberships` — только на объединения из `data/orgs.yaml` (по qid из P463/P264/P108 и обратному P527 «состав» у групп).
 
 - [ ] **Step 1:** тест: `merge_facts(existing: dict, facts: dict) -> dict` не трогает `text` и `reviewed` в уже существующем файле (повторный запуск не затирает тексты).
 - [ ] **Step 2–4:** FAIL → реализовать (`born` через `public_date`, фото через `parse_commons` + `download_thumb`, имя файла фото = безопасное имя узла) → PASS.
-- [ ] **Step 5:** Прогнать для всех; проверка: `grep -L '"author"' ...` — у всех узлов с `photo` есть автор и лицензия. Обновить объединения в `data/orgs.json` по правилу «≥3 упоминаний или ≥1 участник». Commit `data: facts and free photos`.
+- [ ] **Step 5:** Прогнать для всех; проверка: `grep -L '"author"' ...` — у всех узлов с `photo` есть автор и лицензия. Обновить объединения в `data/orgs.yaml` по правилу «≥3 упоминаний или ≥1 участник». Commit `data: facts and free photos`.
 
 ### Task 5: Генератор заметок
 
@@ -141,7 +142,7 @@ def test_parse_entity_ron_asheton():
 - Create: `scripts/build_notes.py`, `tests/test_build_notes.py`
 
 **Interfaces:**
-- Consumes: `data/<тип>/*.json`, `data/mentions.csv`
+- Consumes: `data/<тип>/*.yaml`, `data/mentions.csv`
 - Produces: `content/<тип>/<безопасное имя>.md`, `content/photos/CREDITS.md`, `content/index.md`; функции `safe_filename(name) -> str`, `render_note(node, mentions_out, mentions_in, members) -> str`
 
 - [ ] **Step 1: Тесты**
@@ -167,10 +168,10 @@ def test_unreviewed_banner():
 
 ### Task 6: Тексты карточек (работа Claude в сессии)
 
-**Files:** Modify: `data/<тип>/*.json` (поле `text`)
+**Files:** Modify: `data/<тип>/*.yaml` (поле `text`)
 
 - [ ] **Step 1:** Пачками по ~20 узлов: читать en/ru Wikipedia по ссылкам из JSON, писать `bio` (ровно 2 предложения), `dates` (2–5), `career` (3–5; для музыкантов/писателей — главные альбомы/книги с годами). Без Wikipedia — одна строка роли своими словами по смыслу касты (не копируя формулировку книги), `dates`/`career` пустые.
-- [ ] **Step 2: Проверка пачки:** скрипт-проверка `python3 -I scripts/build_notes.py --lint` — bio ровно 2 предложения, длины списков в рамках, нет совпадений ≥8 слов подряд с `build/quotes.json` и описаниями касты (проверка на случайное копирование книги). Добавить `lint_text(text, book_ngrams) -> list[str]` в `build_notes.py` с тестом.
+- [ ] **Step 2: Проверка пачки:** скрипт-проверка `.venv/bin/python -I scripts/build_notes.py --lint` — bio ровно 2 предложения, длины списков в рамках, нет совпадений ≥8 слов подряд с `build/quotes.json` и описаниями касты (проверка на случайное копирование книги). Добавить `lint_text(text, book_ngrams) -> list[str]` в `build_notes.py` с тестом.
 - [ ] **Step 3:** Commit после каждой пачки `content: texts batch N`.
 
 ### Task 7: Сайт на Quartz
