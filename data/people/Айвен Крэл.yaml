@@ -1,0 +1,26 @@
+name: Айвен Крэл
+type: people
+original: Ivan Kral
+aliases: []
+qid: Q3046138
+born: '1948-05-12'
+died: '2020-02-02'
+enwiki: https://en.wikipedia.org/wiki/Ivan_Kr%C3%A1l
+ruwiki: https://ru.wikipedia.org/wiki/%D0%9A%D1%80%D0%B0%D0%BB,_%D0%98%D0%B2%D0%B0%D0%BD
+photo:
+  file: photos/Айвен Крэл.jpg
+  author: Klaus Hiltscher
+  license: CC BY-SA 2.0
+  source: https://commons.wikimedia.org/wiki/File:Ival_Kral_1978.jpg
+memberships:
+- org: Blondie
+  role: null
+  years: null
+- org: Patti Smith Group
+  role: null
+  years: null
+text:
+  bio: ''
+  dates: []
+  career: []
+reviewed: false

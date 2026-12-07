@@ -1,0 +1,27 @@
+name: Скотт Эштон
+type: people
+original: Scott Asheton
+aliases:
+- Рок Экшн
+qid: Q2342571
+born: '1949-08-16'
+died: '2014-03-15'
+enwiki: https://en.wikipedia.org/wiki/Scott_Asheton
+ruwiki: https://ru.wikipedia.org/wiki/%D0%AD%D1%88%D1%82%D0%BE%D0%BD,_%D0%A1%D0%BA%D0%BE%D1%82%D1%82
+photo:
+  file: photos/Скотт Эштон.jpg
+  author: aurélien.
+  license: CC BY-SA 2.0
+  source: https://commons.wikimedia.org/wiki/File:Scott_Asheton.jpg
+memberships:
+- org: The Stooges
+  role: null
+  years: null
+- org: Elektra Records
+  role: артист лейбла
+  years: null
+text:
+  bio: ''
+  dates: []
+  career: []
+reviewed: false

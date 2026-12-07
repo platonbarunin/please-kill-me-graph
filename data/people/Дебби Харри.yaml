@@ -1,0 +1,24 @@
+name: Дебби Харри
+type: people
+original: Debbie Harry
+aliases:
+- Дебби Блонди
+qid: Q215026
+born: '1945'
+died: null
+enwiki: https://en.wikipedia.org/wiki/Debbie_Harry
+ruwiki: https://ru.wikipedia.org/wiki/%D0%A5%D0%B0%D1%80%D1%80%D0%B8,_%D0%94%D0%B5%D0%B1%D0%B1%D0%B8
+photo:
+  file: photos/Дебби Харри.jpg
+  author: Vera de Kok
+  license: CC BY-SA 4.0
+  source: https://commons.wikimedia.org/wiki/File:Debbie_Harry_-_IFFR_2024_(headshot).jpg
+memberships:
+- org: Blondie
+  role: null
+  years: null
+text:
+  bio: ''
+  dates: []
+  career: []
+reviewed: false

@@ -1,0 +1,20 @@
+name: Ramones
+type: bands
+original: Ramones
+aliases: []
+qid: Q483407
+inception: '1974'
+dissolved: '1996'
+enwiki: https://en.wikipedia.org/wiki/Ramones
+ruwiki: https://ru.wikipedia.org/wiki/Ramones
+photo:
+  file: photos/Ramones.jpg
+  author: Helge Øverås
+  license: CC BY 2.5
+  source: https://commons.wikimedia.org/wiki/File:Ramones_30081980_10_800.jpg
+text:
+  bio: ''
+  dates: []
+  career: []
+reviewed: false
+memberships: []

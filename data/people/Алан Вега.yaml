@@ -1,0 +1,27 @@
+name: Алан Вега
+type: people
+original: Alan Vega
+aliases:
+- Алан Суицид
+qid: Q726280
+born: '1938-06-23'
+died: '2016-07-16'
+enwiki: https://en.wikipedia.org/wiki/Alan_Vega
+ruwiki: https://ru.wikipedia.org/wiki/%D0%92%D0%B5%D0%B3%D0%B0,_%D0%90%D0%BB%D0%B0%D0%BD
+photo:
+  file: photos/Алан Вега.jpg
+  author: Canada Jack Jeremy Gilbert
+  license: CC BY-SA 3.0
+  source: https://commons.wikimedia.org/wiki/File:Suicide(band)crop.jpg
+memberships:
+- org: Suicide
+  role: null
+  years: null
+- org: Elektra Records
+  role: артист лейбла
+  years: null
+text:
+  bio: ''
+  dates: []
+  career: []
+reviewed: false

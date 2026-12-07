@@ -1,0 +1,23 @@
+name: Стерлинг Моррисон
+type: people
+original: Sterling Morrison
+aliases: []
+qid: Q503886
+born: '1942-08-28'
+died: '1995-08-30'
+enwiki: https://en.wikipedia.org/wiki/Sterling_Morrison
+ruwiki: https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%80%D1%80%D0%B8%D1%81%D0%BE%D0%BD,_%D0%A1%D1%82%D0%B5%D1%80%D0%BB%D0%B8%D0%BD%D0%B3
+photo:
+  file: photos/Стерлинг Моррисон.jpg
+  author: Ralf Zeigermann
+  license: CC BY-SA 2.0
+  source: https://commons.wikimedia.org/wiki/File:The_Moe_Tucker_Band_and_Sterling_Morrison_(2).jpg
+memberships:
+- org: The Velvet Underground
+  role: null
+  years: null
+text:
+  bio: ''
+  dates: []
+  career: []
+reviewed: false

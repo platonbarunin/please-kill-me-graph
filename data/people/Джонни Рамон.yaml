@@ -1,0 +1,27 @@
+name: Джонни Рамон
+type: people
+original: Johnny Ramone
+aliases:
+- Джон Каммингс
+qid: Q317262
+born: '1948-10-08'
+died: '2004-09-15'
+enwiki: https://en.wikipedia.org/wiki/Johnny_Ramone
+ruwiki: https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD,_%D0%94%D0%B6%D0%BE%D0%BD%D0%BD%D0%B8
+photo:
+  file: photos/Джонни Рамон.jpg
+  author: Masao Nakagami
+  license: CC BY-SA 2.0
+  source: https://commons.wikimedia.org/wiki/File:Johnny_Ramone_in_Japan_(cropped).jpg
+memberships:
+- org: Ramones
+  role: null
+  years: null
+- org: Sire Records
+  role: артист лейбла
+  years: null
+text:
+  bio: ''
+  dates: []
+  career: []
+reviewed: false

@@ -1,0 +1,23 @@
+name: Вилли ДеВилль
+type: people
+original: Willy DeVille
+aliases: []
+qid: Q455762
+born: '1950-08-25'
+died: '2009-08-06'
+enwiki: https://en.wikipedia.org/wiki/Willy_DeVille
+ruwiki: https://ru.wikipedia.org/wiki/%D0%92%D0%B8%D0%BB%D0%BB%D0%B8_%D0%94%D0%B5%D0%B2%D0%B8%D0%BB%D1%8C
+photo:
+  file: photos/Вилли ДеВилль.jpg
+  author: Eckhard Henkel
+  license: CC BY-SA 3.0 de
+  source: https://commons.wikimedia.org/wiki/File:2008-02-26_Willy_DeVille_IMG_8267.jpg
+memberships:
+- org: Atlantic Records
+  role: артист лейбла
+  years: null
+text:
+  bio: ''
+  dates: []
+  career: []
+reviewed: false

@@ -1,0 +1,24 @@
+name: Уэйн Крамер
+type: people
+original: Wayne Kramer
+aliases:
+- Уэйн Кэмбез
+qid: Q1339675
+born: '1948-04-30'
+died: '2024-02-02'
+enwiki: https://en.wikipedia.org/wiki/Wayne_Kramer
+ruwiki: null
+photo:
+  file: photos/Уэйн Крамер.jpg
+  author: Frank Schwichtenberg
+  license: CC BY-SA 4.0
+  source: https://commons.wikimedia.org/wiki/File:Wayne_Kramer_-_Fabrik_Hamburg_2018_04.jpg
+memberships:
+- org: MC5
+  role: null
+  years: null
+text:
+  bio: ''
+  dates: []
+  career: []
+reviewed: false

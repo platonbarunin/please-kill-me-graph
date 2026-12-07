@@ -1,0 +1,27 @@
+name: Том Верлен
+type: people
+original: Tom Verlaine
+aliases:
+- Том Миллер
+qid: Q285312
+born: '1949-12-13'
+died: '2023-01-28'
+enwiki: https://en.wikipedia.org/wiki/Tom_Verlaine
+ruwiki: https://ru.wikipedia.org/wiki/%D0%92%D0%B5%D1%80%D0%BB%D0%B5%D0%BD,_%D0%A2%D0%BE%D0%BC
+photo:
+  file: photos/Том Верлен.jpg
+  author: Bene Riobó
+  license: CC BY-SA 3.0
+  source: https://commons.wikimedia.org/wiki/File:Tom_Verlaine_2014.jpg
+memberships:
+- org: Television
+  role: null
+  years: null
+- org: Elektra Records
+  role: артист лейбла
+  years: null
+text:
+  bio: ''
+  dates: []
+  career: []
+reviewed: false

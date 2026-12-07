@@ -1,0 +1,22 @@
+name: The Velvet Underground
+type: bands
+original: The Velvet Underground
+aliases:
+- Velvet Underground
+- Вельвет
+qid: Q103550
+inception: '1965'
+dissolved: null
+enwiki: https://en.wikipedia.org/wiki/The_Velvet_Underground
+ruwiki: https://ru.wikipedia.org/wiki/The_Velvet_Underground
+photo:
+  file: photos/The Velvet Underground.png
+  author: Name, Billy
+  license: Public domain
+  source: https://commons.wikimedia.org/wiki/File:Velvet_Underground_1968_by_Billy_Name.png
+text:
+  bio: ''
+  dates: []
+  career: []
+reviewed: false
+memberships: []

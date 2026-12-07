@@ -1,0 +1,23 @@
+name: Крис Франц
+type: people
+original: Chris Frantz
+aliases: []
+qid: Q2695530
+born: '1951'
+died: null
+enwiki: https://en.wikipedia.org/wiki/Chris_Frantz
+ruwiki: https://ru.wikipedia.org/wiki/%D0%A4%D1%80%D0%B0%D0%BD%D1%86,_%D0%9A%D1%80%D0%B8%D1%81
+photo:
+  file: photos/Крис Франц.jpg
+  author: Cory Doctorow from Beautiful Downtown Burbank, USA
+  license: CC BY-SA 2.0
+  source: https://commons.wikimedia.org/wiki/File:Chris_Franz,_Stop_Making_Sense_event,_TIFF,_Scotiabank_Theatre,_Toronto,_Ontario,_Canada_(53181590342).jpg
+memberships:
+- org: Talking Heads
+  role: null
+  years: null
+text:
+  bio: ''
+  dates: []
+  career: []
+reviewed: false

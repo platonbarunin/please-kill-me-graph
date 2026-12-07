@@ -1,0 +1,33 @@
+name: Ричард Хелл
+type: people
+original: Richard Hell
+aliases:
+- Ричард Майерс
+qid: Q446627
+born: '1949'
+died: null
+enwiki: https://en.wikipedia.org/wiki/Richard_Hell
+ruwiki: https://ru.wikipedia.org/wiki/%D0%A5%D1%8D%D0%BB%D0%BB,_%D0%A0%D0%B8%D1%87%D0%B0%D1%80%D0%B4
+photo:
+  file: photos/Ричард Хелл.jpg
+  author: David Shankbone
+  license: CC BY-SA 3.0
+  source: https://commons.wikimedia.org/wiki/File:Richard_Hell_3_by_David_Shankbone.jpg
+memberships:
+- org: Television
+  role: null
+  years: null
+- org: Richard Hell and the Voidoids
+  role: null
+  years: null
+- org: The Heartbreakers
+  role: null
+  years: null
+- org: Sire Records
+  role: артист лейбла
+  years: null
+text:
+  bio: ''
+  dates: []
+  career: []
+reviewed: false

@@ -1,0 +1,24 @@
+name: Дэвид Боуи
+type: people
+original: David Bowie
+aliases:
+- Дэвид Джонс
+qid: Q5383
+born: '1947-01-08'
+died: '2016-01-10'
+enwiki: https://en.wikipedia.org/wiki/David_Bowie
+ruwiki: https://ru.wikipedia.org/wiki/%D0%91%D0%BE%D1%83%D0%B8,_%D0%94%D1%8D%D0%B2%D0%B8%D0%B4
+photo:
+  file: photos/Дэвид Боуи.jpg
+  author: Adam Bielawski
+  license: CC BY-SA 3.0
+  source: https://commons.wikimedia.org/wiki/File:David-Bowie_Chicago_2002-08-08_photoby_Adam-Bielawski-cropped.jpg
+memberships:
+- org: RCA Records
+  role: артист лейбла
+  years: null
+text:
+  bio: ''
+  dates: []
+  career: []
+reviewed: false

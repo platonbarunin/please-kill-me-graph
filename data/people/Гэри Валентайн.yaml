@@ -1,0 +1,23 @@
+name: Гэри Валентайн
+type: people
+original: Gary Valentine
+aliases: []
+qid: Q742923
+born: '1955'
+died: null
+enwiki: https://en.wikipedia.org/wiki/Gary_Lachman
+ruwiki: null
+photo:
+  file: photos/Гэри Валентайн.jpg
+  author: Jean-Luc
+  license: CC BY-SA 2.0
+  source: https://commons.wikimedia.org/wiki/File:Blondie_(Gary_Valentine_Lachman).jpg
+memberships:
+- org: Blondie
+  role: null
+  years: null
+text:
+  bio: ''
+  dates: []
+  career: []
+reviewed: false

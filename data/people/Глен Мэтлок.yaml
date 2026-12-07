@@ -1,0 +1,23 @@
+name: Глен Мэтлок
+type: people
+original: Glen Matlock
+aliases: []
+qid: Q51319
+born: '1956'
+died: null
+enwiki: https://en.wikipedia.org/wiki/Glen_Matlock
+ruwiki: https://ru.wikipedia.org/wiki/%D0%9C%D1%8D%D1%82%D0%BB%D0%BE%D0%BA,_%D0%93%D0%BB%D0%B5%D0%BD
+photo:
+  file: photos/Глен Мэтлок.jpg
+  author: Birgit Fostervold
+  license: CC BY-SA 4.0
+  source: https://commons.wikimedia.org/wiki/File:Glen_Matlock_-_Sex_Pistols_2025-4_(cropped).jpg
+memberships:
+- org: Sex Pistols
+  role: null
+  years: null
+text:
+  bio: ''
+  dates: []
+  career: []
+reviewed: false

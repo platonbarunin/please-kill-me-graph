@@ -1,0 +1,23 @@
+name: Сеймур Стейн
+type: people
+original: Seymour Stein
+aliases: []
+qid: Q2275956
+born: '1942-04-18'
+died: '2023-04-02'
+enwiki: https://en.wikipedia.org/wiki/Seymour_Stein
+ruwiki: https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D0%B9%D0%BD,_%D0%A1%D0%B5%D0%B9%D0%BC%D1%83%D1%80
+photo:
+  file: photos/Сеймур Стейн.jpg
+  author: Joeyjojo86
+  license: CC BY-SA 3.0
+  source: https://commons.wikimedia.org/wiki/File:Seymour_Stein_(2013).jpg
+memberships:
+- org: Sire Records
+  role: артист лейбла
+  years: null
+text:
+  bio: ''
+  dates: []
+  career: []
+reviewed: false

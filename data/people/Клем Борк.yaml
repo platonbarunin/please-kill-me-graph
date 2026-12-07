@@ -1,0 +1,29 @@
+name: Клем Борк
+type: people
+original: Clem Burke
+aliases: []
+qid: Q704955
+born: '1954-11-24'
+died: '2025-04-06'
+enwiki: https://en.wikipedia.org/wiki/Clem_Burke
+ruwiki: https://ru.wikipedia.org/wiki/%D0%91%D1%91%D1%80%D0%BA,_%D0%9A%D0%BB%D0%B5%D0%BC
+photo:
+  file: photos/Клем Борк.jpg
+  author: shiver_shi
+  license: CC BY-SA 2.0
+  source: https://commons.wikimedia.org/wiki/File:Blondie_drummer_Clem_Burke_on_July_11,_2008.jpg
+memberships:
+- org: Blondie
+  role: null
+  years: null
+- org: Ramones
+  role: null
+  years: null
+- org: RCA Records
+  role: артист лейбла
+  years: null
+text:
+  bio: ''
+  dates: []
+  career: []
+reviewed: false

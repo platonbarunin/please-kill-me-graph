@@ -1,0 +1,23 @@
+name: Пол Симонон
+type: people
+original: Paul Simonon
+aliases: []
+qid: Q449804
+born: '1955'
+died: null
+enwiki: https://en.wikipedia.org/wiki/Paul_Simonon
+ruwiki: https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BC%D0%BE%D0%BD%D0%BE%D0%BD,_%D0%9F%D0%BE%D0%BB
+photo:
+  file: photos/Пол Симонон.jpg
+  author: Rama
+  license: CC BY-SA 2.0 fr
+  source: https://commons.wikimedia.org/wiki/File:Paul_Simonon_mg_6701c.jpg
+memberships:
+- org: The Clash
+  role: null
+  years: null
+text:
+  bio: ''
+  dates: []
+  career: []
+reviewed: false

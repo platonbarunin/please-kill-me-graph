@@ -1,0 +1,162 @@
+# Авторы фотографий
+
+Все фото — с Wikimedia Commons под свободными лицензиями.
+
+- Айвен Джулиан: Distributed by Sire Records, Public domain, https://commons.wikimedia.org/wiki/File:Richard_Hell_and_the_Voidoids_1977_press_photo.jpg
+- Айвен Крэл: Klaus Hiltscher, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Ival_Kral_1978.jpg
+- Алан Вега: Canada Jack Jeremy Gilbert, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Suicide(band)crop.jpg
+- Ален Ланье: otama from London, UK, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Blue_%C3%96yster_Cult_Lanier_cropped.jpg
+- Амос Поу: David Shankbone, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Amos_Poe_at_2009_Tribeca.jpg
+- Анджела Боуи: Phil King, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Angie_Bowie_at_Satan%27s_Hollow,_Manchester,_on_Saturday_the_17th_of_April_2010.jpg
+- Артур Кейн: Jim Summaria, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Arthur_Kane.jpg
+- Артуро Вега: spike x, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Arturo_Vega1.jpg
+- Барбара Рубин: Peter Hale, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Barbara_Rubin,_London,_May_1965.jpg
+- Биби Бьюэл: David Shankbone, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Bebe_Buell_at_the_2009_Tribeca_Film_Festival.jpg
+- Билл Грэм: Mark Sarfati - sarfati@osw.com https://osw.com, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Bill_Graham.jpg
+- Билли Нейм: David Shankbone, CC BY 2.5, https://commons.wikimedia.org/wiki/File:Billy_Name_(Greenman)_by_David_Shankbone.jpg
+- Билли Фикка: Photograph by Roberta Bayley. Distributed by Elektra Records., Public domain, https://commons.wikimedia.org/wiki/File:Billy_Ficca.jpg
+- Боб Груэн: Hanna Toresson, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Bob_Gruen.jpg
+- Боб Дилан: Raph_PH, CC BY 2.0, https://commons.wikimedia.org/wiki/File:DylanYoungKilkenny140719v2_(50_of_52)_(52246124397)_(cropped).jpg
+- Большой Дик Манитоба: David Shankbone, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Handsome_Dick_Manitoba_at_the_2009_Tribeca_Film_Festival.jpg
+- Брайан Джонс: Olavi Kaskisuo / Lehtikuva, Public domain, https://commons.wikimedia.org/wiki/File:Brian-Jones-1965_(cropped).jpg
+- Брайан Ино: How We Get To Next, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Brian_Eno_2015.png
+- Брайон Гайсин: Carl Van Vechten, Public domain, https://commons.wikimedia.org/wiki/File:Portrait_of_Brion_Gysin_LCCN2004662972.jpg
+- Бриджит Полк: Robert L. McElroy, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Brigid_Berlin_Newsweek.png
+- Валери Соланас: Associated Press, Public domain, https://commons.wikimedia.org/wiki/File:Valerie_Solanas_1968_2.jpg
+- Вива: Datacatt, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Susan_Hoffman.jpg
+- Вивьен Вествуд: Manfred Werner - Tsui, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Vivienne_Westwood_Life_Ball_2011_a_(cropped).jpg
+- Виктор Бокрис: Elsa Dorfman, CC BY 2.5, https://commons.wikimedia.org/wiki/File:Victor_bockris.jpg
+- Вилли ДеВилль: Eckhard Henkel, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:2008-02-26_Willy_DeVille_IMG_8267.jpg
+- Глен Мэтлок: Birgit Fostervold, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Glen_Matlock_-_Sex_Pistols_2025-4_(cropped).jpg
+- Гэри Валентайн: Jean-Luc, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Blondie_(Gary_Valentine_Lachman).jpg
+- Дебби Харри: Vera de Kok, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Debbie_Harry_-_IFFR_2024_(headshot).jpg
+- Джей Ди Даггерти: Hreinn Gudlaugsson, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Jay-Dee-Daugherty_patti-smith_DSC06396.jpg
+- Джейк Хольцман: Frstmedia, Public domain, https://commons.wikimedia.org/wiki/File:JacHolzman_copy_2.jpg
+- Джеймс Уильямсон: Eddy BERTHIER from Brussels, Belgium, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Iggy_%26_the_Stooges_@_Brussels_Summer_Festival_2012_(8371448222).jpg
+- Джеймс Ченс: Rich Jones, CC BY 2.0, https://commons.wikimedia.org/wiki/File:James_Chance_2010_(cropped).jpg
+- Джейн Каунти: David Shankbone, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Jayne_County_by_David_Shankbone.JPG
+- Джеки Кертис: Dramamonster (uploader - see talk & page history), CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Jackie_Curtis_Backstage_by_Gary_LeGault.jpg
+- Джерард Маланга: Asako Kitaori, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Gerard_Malanga_%26_Archie_(2005).jpg
+- Джерри Нолан: AVRO, CC BY-SA 3.0 nl, https://commons.wikimedia.org/wiki/File:Jerry_Nolan_(cropped).png
+- Джим Моррисон: Elektra Records, Public domain, https://commons.wikimedia.org/wiki/File:Jim_Morrison_1969.JPG
+- Джимми Дестри: Unknown photographer; Distributed by Chrysalis Records, Public domain, https://commons.wikimedia.org/wiki/File:Jimmy_Destri_1978.jpg
+- Джиния Рейвен: Janus Records, Public domain, https://commons.wikimedia.org/wiki/File:Genya_Ravan_(1974).jpg
+- Джон Белуши: Unknown authorUnknown author or not provided, Public domain, https://commons.wikimedia.org/wiki/File:John_Belushi_at_the_32nd_Annual_Radio_and_Television_Correspondents_Association_Dinner_-_NARA_-_30805929.jpg
+- Джон Джиорно: Kirjavirta, Public domain, https://commons.wikimedia.org/wiki/File:John-Giorno.jpg
+- Джон Кейл: Hreinn Gudlaugsson, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:John-cale.jpg
+- Джон Синклер: Wayne Dabney, CC BY 3.0, https://commons.wikimedia.org/wiki/File:John_Sinclair08100.jpg
+- Джон Хольмстром: Dan Century, CC BY 2.0, https://commons.wikimedia.org/wiki/File:John_Holmstrom.jpg
+- Джонни Рамон: Masao Nakagami, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Johnny_Ramone_in_Japan_(cropped).jpg
+- Джонни Роттен: Σπάρτακος, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:John_lydon_live_27_10_2013_photo_13.JPG
+- Джонни Фандерс: Einar Einarsson Kvaran, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Johnny_Thunders_ca_1980.jpg
+- Джонс Микас: Furiodetti, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Jonas_Mekas.jpg
+- Джоуи Рамон: Yves Lorson, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Joey_Ramone.jpg
+- Ди Ди Рамон: Michael Markos, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Dee_Dee_Ramone.jpg
+- Дэвид Бирн: Raph_PH, CC BY 2.0, https://commons.wikimedia.org/wiki/File:David_Byrne_San_Diego.jpg
+- Дэвид Боуи: Adam Bielawski, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:David-Bowie_Chicago_2002-08-08_photoby_Adam-Bielawski-cropped.jpg
+- Дэвид Йохансен: Montecruz Foto from Berlin, Alemania, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:David_Johansen_at_SO36.jpg
+- Дэйв Александер: Distributed by Elektra Records, Public domain, https://commons.wikimedia.org/wiki/File:Dave_Alexander,_1969.jpg
+- Дэнни Филдс: ELYella, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Danny_Fields_2017_(cropped).jpg
+- Дэннис Томпсон: Retrokimmer, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Dennis_Machinegun_Thompson.jpg
+- Игги Поп: Greg Neate from Sussex, UK, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Iggy_%26_the_Stooges_(2005).jpg
+- Ким Фоули: Jean-Daniel Pauget, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Kim_Fowley.jpg
+- Клайв Дэвис: U.S. Department of State, Public domain, https://commons.wikimedia.org/wiki/File:Clive_Davis_speaks_during_the_Kennedy_Center_Honors_Dinner_at_the_State_Department_in_Washington,_D.C._on_December_2,_2023_-_(cropped).jpg
+- Клем Борк: shiver_shi, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Blondie_drummer_Clem_Burke_on_July_11,_2008.jpg
+- Крис Стейн: Anna Hanks, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Chris_Stein_2014.jpg
+- Крис Франц: Cory Doctorow from Beautiful Downtown Burbank, USA, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Chris_Franz,_Stop_Making_Sense_event,_TIFF,_Scotiabank_Theatre,_Toronto,_Ontario,_Canada_(53181590342).jpg
+- Кэнди Дарлинг: Theodore Gershuny (director), Public domain, https://commons.wikimedia.org/wiki/File:Candy_Darling_in_Silent_Night,_Bloody_Night.png
+- Ла Монти Янг: Unknown authorUnknown author, Public domain, https://commons.wikimedia.org/wiki/File:La_Monte_Young_(Stampa_Sera,_1970).png
+- Легс Макнил: Robman94, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Legs_McNeil.JPG
+- Ленни Кай: CGAphoto from Miami, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Patti_Smith_performing_at_Lollapalooza_Festival,_Grant_Park,_Chicago_(2).jpg
+- Лу Рид: Man Alive!, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Lou_Reed_at_the_Hop_Farm_Music_Festival.jpg
+- Майкл Дэвис: Sylvain lasco, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Michael_Davis._2008.jpg
+- Майлз Дэвис: Tom Palumbo from New York City, USA, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Miles_Davis_by_Palumbo_cropped.jpg
+- Малькольм Макларен: Steve Wheeler from Plymouth, England, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:MalcomMcLarenspeaking.jpg
+- Марки Рамон: David Shankbone, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Marky_Ramone_at_the_2009_Tribeca_Film_Festival.jpg
+- Марти Рев: Fluxo on Flickr, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Martin_Rev_Madrid_20050910_face.jpg
+- Мик Джонс: Pmsphoto, Public domain, https://commons.wikimedia.org/wiki/File:Mick_Jones_at_Carbon_Casino_VI.jpg
+- Мик Фаррен: Rick Hall, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Mick_Farren_%26_Patrick_Boissel,_2007.jpg
+- Микки Ли: The All-Nite Images, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Mickey_Leigh.jpg
+- Морин Такер: Ralf Zeigermann, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:The_Moe_Tucker_Band.jpg
+- Мэри Воронов: David Shankbone, CC BY 2.5, https://commons.wikimedia.org/wiki/File:Mary_Woronov_by_David_Shankbone.jpg
+- Мэри Хэрон: Montclair Film, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Mary_Harron,_2019_(40838092713)_(cropped).jpg
+- Нико: Photographer unknown. Published by Verve Records, at that time a subsidiary of MGM Records., Public domain, https://commons.wikimedia.org/wiki/File:Velvet_Underground_%26_Nico_publicity_photo_(retouched)_(cropped).jpg
+- Памела Дес Баррес: Punkcast, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Pamela_Des_Barres,_July_2007.jpg
+- Патриция Моррисроу: Lee Stern, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Patricia_Morrisroe.jpg
+- Патти Смит: Harald Krichel, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Patti_Smith_at_the_81st_Venice_International_Film_Festival_in_2024.jpg
+- Пол Кук: Birgit Fostervold, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Paul_Cook_-_Sex_Pistols_2025-2.jpg
+- Пол Морисси: XmchaikenX, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Paul_Morrissey_photobooth_self_portrait_1967.jpg
+- Пол Симонон: Rama, CC BY-SA 2.0 fr, https://commons.wikimedia.org/wiki/File:Paul_Simonon_mg_6701c.jpg
+- Пэм Корсон: https://www.flickr.com/photos/resendrix/, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Jim_Morrison%27s_girlfriend_Pam.jpg
+- Ричард Ллойд: Photograph by Roberta Bayley. Distributed by Elektra Records., Public domain, https://commons.wikimedia.org/wiki/File:Richard_Lloyd_(guitarist).jpg
+- Ричард Хелл: David Shankbone, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Richard_Hell_3_by_David_Shankbone.jpg
+- Ричи Рамон: Mabg1989, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Richie_Ramone_-_Chile_2018.jpg
+- Роб Тайнер: Unknown authorUnknown author, Public domain, https://commons.wikimedia.org/wiki/File:MC5_1960s_(Rob_Tyner).jpg
+- Роберт Куин: Distributed by Sire Records, Public domain, https://commons.wikimedia.org/wiki/File:Richard_Hell_and_the_Voidoids_1977_press_photo.jpg
+- Роберт Мэплторп: Unknown authorUnknown author, Public domain, https://commons.wikimedia.org/wiki/File:Robert_Mapplethorpe_1963_yearbook_photo.jpg
+- Родни Бингенхаймер: Masao Nakagami, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:DJ_Rodney_Bingenheimer_2016_(cropped).jpg
+- Рон Эштон: Derzsi Elekes Andor, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Iggy_and_the_Stooges_-_Sziget_Fesztiv%C3%A1l,_2006.08.15_(4).jpg
+- Рэй Манзарек: Elektra Records, Public domain, https://commons.wikimedia.org/wiki/File:The_Doors_(1971)_(cropped).png
+- Сеймур Стейн: Joeyjojo86, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Seymour_Stein_(2013).jpg
+- Си Джей Рамон: David Shankbone, CC BY 3.0, https://commons.wikimedia.org/wiki/File:C_J_Ramone_at_the_2009_Tribeca_Film_Festival_2.jpg
+- Сид Вишес: Chicago Art Department c/o: L. Schorr, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Sid_Vicious_1978_(cropped).jpg
+- Силвейн Силвейн: Erika Harding, Public domain, https://commons.wikimedia.org/wiki/File:Sylvain_Sylvain_(cropped).jpg
+- Скотт Кемпнер: Steve Terrell (robotclaw), CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Scott_Kempner,_2006_(two_thirds_crop).jpg
+- Скотт Эштон: aurélien., CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Scott_Asheton.jpg
+- Стерлинг Моррисон: Ralf Zeigermann, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:The_Moe_Tucker_Band_and_Sterling_Morrison_(2).jpg
+- Стив Джонс: GenerationSex, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Steve_Jones_Lucca_2023.jpg
+- Стив Маккей: Steve Terrell, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Steve_Mackay_(15210162611_905649c60e_n)_(cropped).jpg
+- Стивен Тайлер: Gage Skidmore, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Steven_Tyler_by_Gage_Skidmore_3.jpg
+- Сэм Лэй: Jmwydra, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Sam_Lay_2012.jpg
+- Сэм Шепард: Soerfm, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Sam_Shepard_Stealth_crop.jpg
+- Тина Уэймаут: Michael Markos - michaelmarkos11@gmail.com, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Tina_Weymouth,_1977.jpg
+- Тод Рандгрен: No machine-readable author provided. CommonsHelper2 Bot assumed (based on copyright claims)., Public domain, https://commons.wikimedia.org/wiki/File:ToddRundgren.png
+- Том Верлен: Bene Riobó, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Tom_Verlaine_2014.jpg
+- Томми Рамон: http://en.wikipedia.org/wiki/User:Deadblob93, Public domain, https://commons.wikimedia.org/wiki/File:Tommy_Ramone.JPG
+- Тони Ди Фриз: Marlene Defries, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Tony_Defries.jpg
+- Уильям Берроуз: Revista Panorama Número 297 de Enero, 1973., Public domain, https://commons.wikimedia.org/wiki/File:William_Burroughs_en_1973.png
+- Ультра Вайолет: David Shankbone, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Ultra_Violet_Shankbone_2008_New_York_City.jpg
+- Уэйн Крамер: Frank Schwichtenberg, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wayne_Kramer_-_Fabrik_Hamburg_2018_04.jpg
+- Фред Смит: Bene Riobó, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Fred_Smith_bassist_2014.jpg
+- Фред «Соник» Смит: Unknown authorUnknown author, Public domain, https://commons.wikimedia.org/wiki/File:MC5_1960s_(Fred_%22Sonic%22_Smith).jpg
+- Хилли Кристал: Charliesamuels, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:HillyKristal@CBGB%27s.jpg
+- Холли Вудлон: Angela George at https://www.flickr.com/photos/sharongraphics/, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:HollyWoodlawnMay07.jpg
+- Чарльз Мэнсон: California Department of Corrections and Rehabilitation, Public domain, https://commons.wikimedia.org/wiki/File:MansonB33920_8-14-17_(cropped).jpg
+- Чита Краум: Distributed by Sire Records, Public domain, https://commons.wikimedia.org/wiki/File:Cheetah_Chrome_in_1977.jpg
+- Эбби Хоффман: Gotfryd, Bernard, photographer, Public domain, https://commons.wikimedia.org/wiki/File:Abbie_Hoffman,_cropped.jpg
+- Эд Сандерс: Felttipmarker, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ed_Sanders_at_House_Divided.png
+- Эди Седжвик: Terry Stevenson, Public domain, https://commons.wikimedia.org/wiki/File:Edie_Sedgwick_smoking_a_cigarette.jpg
+- Элвис Костелло: Robman94, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Elvis_Costello_2012.JPG
+- Элис Купер: Ross Halfin, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Alice_Cooper_2011.jpg
+- Энди Уорхол: Bernard Gotfryd, Public domain, https://commons.wikimedia.org/wiki/File:Andy_Warhol_at_the_Jewish_Museum_(by_Bernard_Gotfryd)_%E2%80%93_LOC.jpg
+- Энди Шернофф: DFFD123, Public domain, https://commons.wikimedia.org/wiki/File:SHERNOFF_1308.JPG
+- Эндрю Луг Олдхэм: Craigbsnyder Craig B Snyder, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Alo_bio_2010_Small.jpg
+- Эния Филипс: Unknown photographer, Public domain, https://commons.wikimedia.org/wiki/File:Anya_Phillips,_circa_late_1970s_(cropped).jpg
+- Энн Уолдмен: Onehandclapping, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Gloria_Graham_Anne_Waldman.jpg
+- Aerosmith: Photographer's Mate 2nd Class Rob Rubio, Public domain, https://commons.wikimedia.org/wiki/File:Aerosmith_B.jpg
+- Blondie: Private Stock Records, Public domain, https://commons.wikimedia.org/wiki/File:Blondie1977.jpg
+- Dead Boys: Distributed by Sire Records, Public domain, https://commons.wikimedia.org/wiki/File:Dead_Boys_1977_press_photo.jpg
+- MC5: Frank Schwichtenberg, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:MC50_-_Fabrik_Hamburg_2018_02.jpg
+- New York Dolls: Jay Rusnock, CC BY 2.0, https://commons.wikimedia.org/wiki/File:New_York_Dolls_(2006).jpg
+- Patti Smith Group: Klaus Hiltscher, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Patti_Smith_in_Rosengrten_1978.jpg
+- Ramones: Helge Øverås, CC BY 2.5, https://commons.wikimedia.org/wiki/File:Ramones_30081980_10_800.jpg
+- Richard Hell and the Voidoids: Distributed by Sire Records, Public domain, https://commons.wikimedia.org/wiki/File:Richard_Hell_and_the_Voidoids_1977_press_photo.jpg
+- Roxy Music: Jean-Luc, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Roxy_Music_band.jpg
+- Sex Pistols: Photograph: Koen Suyk. In: Nationaal Archief, Den Haag, Rijksfotoarchief: Fotocollectie Algemeen Nederlands Fotopersbureau (ANEFO), 1945-1989 - negatiefstroken zwart/wit, nummer toegang 2.24.01.05, bestanddeelnummer 928-9665, CC0, https://commons.wikimedia.org/wiki/File:Sex_Pistols_in_Paradiso.jpg
+- Suicide: Canada Jack Jeremy Gilbert, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Suicide(band)crop.jpg
+- Talking Heads: Distributed by Sire Records. Photographer uncredited., Public domain, https://commons.wikimedia.org/wiki/File:Talking_Heads_Remain_In_Light_(1980_Sire_publicity_photo)_(5-4_cropped).jpg
+- Television: Bene Riobó, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Television.jpg
+- The Clash: UCLA Library Special Collections, CC BY 2.0, https://commons.wikimedia.org/wiki/File:The_Clash_in_San_Diego,_1982_(cropped).jpg
+- The Damned: Amber, CC BY 2.0, https://commons.wikimedia.org/wiki/File:The_Damned.jpg
+- The Doors: Joel Brodsky; Distributed by Elektra Records, Public domain, https://commons.wikimedia.org/wiki/File:Doors_electra_publicity_photo.JPG
+- The Rolling Stones: Jim Pietryga, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:The_Rolling_Stones_Summerfest_in_Milwaukee_-_2015.jpg
+- The Stooges: Distributed by Elektra Records, Public domain, https://commons.wikimedia.org/wiki/File:The_Stooges_(1969_Publicity_Photo).jpg
+- The Velvet Underground: Name, Billy, Public domain, https://commons.wikimedia.org/wiki/File:Velvet_Underground_1968_by_Billy_Name.png
+- Creem: Gered Mankowitz, Public domain, https://commons.wikimedia.org/wiki/File:Creem_Magazine_July_1974_cover.jpg
+- New Musical Express: Adrian Boot, Public domain, https://commons.wikimedia.org/wiki/File:New_Musical_Express_May_16,_1981.jpg
+- Rolling Stone: Rolling Stone, Public domain, https://commons.wikimedia.org/wiki/File:RS_500_Front_Cover.jpg
+- The Village Voice: Ajay Suresh from New York, NY, USA, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Village_Voice_(48072654421).jpg
+- CBGB: Adicarlo at English Wikipedia, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:CBGB_club_facade.jpg
+- Max's Kansas City: Original author is Eden, Janine and Jim from New York City
+Modified by Sirabder87, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Max%27s_Kansas_City.jpg
+- Whisky a Go Go: Photograph by Mike Dillon, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Whisky_a_Go-Go.jpg

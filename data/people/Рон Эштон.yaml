@@ -1,0 +1,26 @@
+name: Рон Эштон
+type: people
+original: Ron Asheton
+aliases: []
+qid: Q335807
+born: '1948-07-17'
+died: '2009-01-06'
+enwiki: https://en.wikipedia.org/wiki/Ron_Asheton
+ruwiki: https://ru.wikipedia.org/wiki/%D0%AD%D1%88%D1%82%D0%BE%D0%BD,_%D0%A0%D0%BE%D0%BD
+photo:
+  file: photos/Рон Эштон.jpg
+  author: Derzsi Elekes Andor
+  license: CC BY-SA 4.0
+  source: https://commons.wikimedia.org/wiki/File:Iggy_and_the_Stooges_-_Sziget_Fesztiv%C3%A1l,_2006.08.15_(4).jpg
+memberships:
+- org: The Stooges
+  role: null
+  years: null
+- org: The New Order
+  role: null
+  years: null
+text:
+  bio: ''
+  dates: []
+  career: []
+reviewed: false

@@ -1,0 +1,23 @@
+name: Фред Смит
+type: people
+original: Fred Smith
+aliases: []
+qid: Q1618038
+born: '1948-04-10'
+died: '2026-02-05'
+enwiki: https://en.wikipedia.org/wiki/Fred_Smith_(bassist)
+ruwiki: https://ru.wikipedia.org/wiki/%D0%A1%D0%BC%D0%B8%D1%82,_%D0%A4%D1%80%D0%B5%D0%B4_(%D0%B1%D0%B0%D1%81-%D0%B3%D0%B8%D1%82%D0%B0%D1%80%D0%B8%D1%81%D1%82)
+photo:
+  file: photos/Фред Смит.jpg
+  author: Bene Riobó
+  license: CC BY-SA 3.0
+  source: https://commons.wikimedia.org/wiki/File:Fred_Smith_bassist_2014.jpg
+memberships:
+- org: Television
+  role: null
+  years: null
+text:
+  bio: ''
+  dates: []
+  career: []
+reviewed: false

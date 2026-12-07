@@ -43,3 +43,18 @@ class TestWikidata(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestBatch(unittest.TestCase):
+    def test_parse_fact_rows(self):
+        from wikidata import parse_fact_rows
+        rows = [{"item": "http://www.wikidata.org/entity/Q1", "en": "Ron Asheton", "born": "1948-07-17T00:00:00Z",
+                 "died": "2009-01-06T00:00:00Z", "image": "http://commons.wikimedia.org/wiki/Special:FilePath/A%20b.jpg",
+                 "member_of": "http://www.wikidata.org/entity/Q2|http://www.wikidata.org/entity/Q3",
+                 "enwiki": "https://en.wikipedia.org/wiki/Ron_Asheton"}]
+        f = parse_fact_rows(rows)["Q1"]
+        self.assertEqual(f["born"], "1948-07-17")
+        self.assertEqual(f["image"], "A b.jpg")
+        self.assertEqual(f["member_of"], ["Q2", "Q3"])
+        self.assertEqual(f["labels"], [])
+        self.assertIsNone(f["ruwiki"])

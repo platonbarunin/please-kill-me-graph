@@ -1,0 +1,21 @@
+name: The Doors
+type: bands
+original: The Doors
+aliases:
+- Doors
+qid: Q45354
+inception: '1965'
+dissolved: null
+enwiki: https://en.wikipedia.org/wiki/The_Doors
+ruwiki: https://ru.wikipedia.org/wiki/The_Doors
+photo:
+  file: photos/The Doors.jpg
+  author: Joel Brodsky; Distributed by Elektra Records
+  license: Public domain
+  source: https://commons.wikimedia.org/wiki/File:Doors_electra_publicity_photo.JPG
+text:
+  bio: ''
+  dates: []
+  career: []
+reviewed: false
+memberships: []

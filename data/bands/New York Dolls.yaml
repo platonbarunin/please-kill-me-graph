@@ -1,0 +1,21 @@
+name: New York Dolls
+type: bands
+original: New York Dolls
+aliases:
+- Dolls
+qid: Q830586
+inception: '1971'
+dissolved: null
+enwiki: https://en.wikipedia.org/wiki/New_York_Dolls
+ruwiki: https://ru.wikipedia.org/wiki/New_York_Dolls
+photo:
+  file: photos/New York Dolls.jpg
+  author: Jay Rusnock
+  license: CC BY 2.0
+  source: https://commons.wikimedia.org/wiki/File:New_York_Dolls_(2006).jpg
+text:
+  bio: ''
+  dates: []
+  career: []
+reviewed: false
+memberships: []

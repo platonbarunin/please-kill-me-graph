@@ -1,0 +1,23 @@
+name: Билли Фикка
+type: people
+original: Billy Ficca
+aliases: []
+qid: Q4912545
+born: '1950'
+died: null
+enwiki: https://en.wikipedia.org/wiki/Billy_Ficca
+ruwiki: https://ru.wikipedia.org/wiki/%D0%A4%D0%B8%D0%BA%D0%BA%D0%B0,_%D0%91%D0%B8%D0%BB%D0%BB%D0%B8
+photo:
+  file: photos/Билли Фикка.jpg
+  author: Photograph by Roberta Bayley. Distributed by Elektra Records.
+  license: Public domain
+  source: https://commons.wikimedia.org/wiki/File:Billy_Ficca.jpg
+memberships:
+- org: Television
+  role: null
+  years: null
+text:
+  bio: ''
+  dates: []
+  career: []
+reviewed: false

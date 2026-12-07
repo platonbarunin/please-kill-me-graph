@@ -1,0 +1,23 @@
+name: Ленни Кай
+type: people
+original: Lenny Kaye
+aliases: []
+qid: Q1266083
+born: '1946'
+died: null
+enwiki: https://en.wikipedia.org/wiki/Lenny_Kaye
+ruwiki: https://ru.wikipedia.org/wiki/%D0%9A%D0%B5%D0%B9,_%D0%9B%D0%B5%D0%BD%D0%BD%D0%B8
+photo:
+  file: photos/Ленни Кай.jpg
+  author: CGAphoto from Miami
+  license: CC BY 2.0
+  source: https://commons.wikimedia.org/wiki/File:Patti_Smith_performing_at_Lollapalooza_Festival,_Grant_Park,_Chicago_(2).jpg
+memberships:
+- org: Patti Smith Group
+  role: null
+  years: null
+text:
+  bio: ''
+  dates: []
+  career: []
+reviewed: false

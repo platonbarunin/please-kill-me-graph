@@ -1,0 +1,23 @@
+name: Брайан Ино
+type: people
+original: Brian Eno
+aliases: []
+qid: Q569003
+born: '1948'
+died: null
+enwiki: https://en.wikipedia.org/wiki/Brian_Eno
+ruwiki: https://ru.wikipedia.org/wiki/%D0%98%D0%BD%D0%BE,_%D0%91%D1%80%D0%B0%D0%B9%D0%B0%D0%BD
+photo:
+  file: photos/Брайан Ино.png
+  author: How We Get To Next
+  license: CC BY 3.0
+  source: https://commons.wikimedia.org/wiki/File:Brian_Eno_2015.png
+memberships:
+- org: Roxy Music
+  role: null
+  years: null
+text:
+  bio: ''
+  dates: []
+  career: []
+reviewed: false

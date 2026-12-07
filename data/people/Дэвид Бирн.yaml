@@ -1,0 +1,26 @@
+name: Дэвид Бирн
+type: people
+original: David Byrne
+aliases: []
+qid: Q336640
+born: '1952'
+died: null
+enwiki: https://en.wikipedia.org/wiki/David_Byrne
+ruwiki: https://ru.wikipedia.org/wiki/%D0%91%D0%B8%D1%80%D0%BD,_%D0%94%D1%8D%D0%B2%D0%B8%D0%B4
+photo:
+  file: photos/Дэвид Бирн.jpg
+  author: Raph_PH
+  license: CC BY 2.0
+  source: https://commons.wikimedia.org/wiki/File:David_Byrne_San_Diego.jpg
+memberships:
+- org: Talking Heads
+  role: null
+  years: null
+- org: Sire Records
+  role: артист лейбла
+  years: null
+text:
+  bio: ''
+  dates: []
+  career: []
+reviewed: false

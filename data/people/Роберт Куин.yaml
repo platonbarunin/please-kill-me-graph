@@ -1,0 +1,23 @@
+name: Роберт Куин
+type: people
+original: Robert Quine
+aliases: []
+qid: Q1931415
+born: '1942-12-30'
+died: '2004-05-31'
+enwiki: https://en.wikipedia.org/wiki/Robert_Quine
+ruwiki: null
+photo:
+  file: photos/Роберт Куин.jpg
+  author: Distributed by Sire Records
+  license: Public domain
+  source: https://commons.wikimedia.org/wiki/File:Richard_Hell_and_the_Voidoids_1977_press_photo.jpg
+memberships:
+- org: Sire Records
+  role: артист лейбла
+  years: null
+text:
+  bio: ''
+  dates: []
+  career: []
+reviewed: false

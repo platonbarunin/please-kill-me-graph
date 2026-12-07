@@ -1,0 +1,24 @@
+name: Элис Купер
+type: people
+original: Alice Cooper
+aliases:
+- Винсент Фурнье
+qid: Q332032
+born: '1948'
+died: null
+enwiki: https://en.wikipedia.org/wiki/Alice_Cooper
+ruwiki: https://ru.wikipedia.org/wiki/%D0%AD%D0%BB%D0%B8%D1%81_%D0%9A%D1%83%D0%BF%D0%B5%D1%80
+photo:
+  file: photos/Элис Купер.jpg
+  author: Ross Halfin
+  license: CC BY 3.0
+  source: https://commons.wikimedia.org/wiki/File:Alice_Cooper_2011.jpg
+memberships:
+- org: Atlantic Records
+  role: артист лейбла
+  years: null
+text:
+  bio: ''
+  dates: []
+  career: []
+reviewed: false

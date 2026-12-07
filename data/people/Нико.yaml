@@ -1,0 +1,27 @@
+name: Нико
+type: people
+original: Nico
+aliases:
+- Криста Пеффген
+qid: Q44634
+born: '1938-10-16'
+died: '1988-07-18'
+enwiki: https://en.wikipedia.org/wiki/Nico
+ruwiki: https://ru.wikipedia.org/wiki/%D0%9D%D0%B8%D0%BA%D0%BE
+photo:
+  file: photos/Нико.jpg
+  author: Photographer unknown. Published by Verve Records, at that time a subsidiary of MGM Records.
+  license: Public domain
+  source: https://commons.wikimedia.org/wiki/File:Velvet_Underground_%26_Nico_publicity_photo_(retouched)_(cropped).jpg
+memberships:
+- org: The Velvet Underground
+  role: null
+  years: null
+- org: Elektra Records
+  role: артист лейбла
+  years: null
+text:
+  bio: ''
+  dates: []
+  career: []
+reviewed: false

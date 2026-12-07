@@ -1,0 +1,26 @@
+name: Джерри Нолан
+type: people
+original: Jerry Nolan
+aliases: []
+qid: Q2734850
+born: '1946-05-07'
+died: '1992-01-14'
+enwiki: https://en.wikipedia.org/wiki/Jerry_Nolan
+ruwiki: null
+photo:
+  file: photos/Джерри Нолан.png
+  author: AVRO
+  license: CC BY-SA 3.0 nl
+  source: https://commons.wikimedia.org/wiki/File:Jerry_Nolan_(cropped).png
+memberships:
+- org: New York Dolls
+  role: null
+  years: null
+- org: The Heartbreakers
+  role: null
+  years: null
+text:
+  bio: ''
+  dates: []
+  career: []
+reviewed: false

@@ -1,0 +1,23 @@
+name: Джон Кейл
+type: people
+original: John Cale
+aliases: []
+qid: Q45909
+born: '1942'
+died: null
+enwiki: https://en.wikipedia.org/wiki/John_Cale
+ruwiki: https://ru.wikipedia.org/wiki/%D0%9A%D0%B5%D0%B9%D0%BB,_%D0%94%D0%B6%D0%BE%D0%BD
+photo:
+  file: photos/Джон Кейл.jpg
+  author: Hreinn Gudlaugsson
+  license: CC BY-SA 4.0
+  source: https://commons.wikimedia.org/wiki/File:John-cale.jpg
+memberships:
+- org: The Velvet Underground
+  role: null
+  years: null
+text:
+  bio: ''
+  dates: []
+  career: []
+reviewed: false

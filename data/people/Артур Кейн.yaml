@@ -1,0 +1,24 @@
+name: Артур Кейн
+type: people
+original: Arthur Kane
+aliases:
+- Киллер Кейн
+qid: Q710121
+born: '1949-02-03'
+died: '2004-07-13'
+enwiki: https://en.wikipedia.org/wiki/Arthur_Kane
+ruwiki: null
+photo:
+  file: photos/Артур Кейн.jpg
+  author: Jim Summaria
+  license: CC BY-SA 3.0
+  source: https://commons.wikimedia.org/wiki/File:Arthur_Kane.jpg
+memberships:
+- org: New York Dolls
+  role: null
+  years: null
+text:
+  bio: ''
+  dates: []
+  career: []
+reviewed: false

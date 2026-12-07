@@ -1,0 +1,23 @@
+name: Пол Кук
+type: people
+original: Paul Cook
+aliases: []
+qid: Q363260
+born: '1956'
+died: null
+enwiki: https://en.wikipedia.org/wiki/Paul_Cook
+ruwiki: https://ru.wikipedia.org/wiki/%D0%9A%D1%83%D0%BA,_%D0%9F%D0%BE%D0%BB
+photo:
+  file: photos/Пол Кук.jpg
+  author: Birgit Fostervold
+  license: CC BY-SA 4.0
+  source: https://commons.wikimedia.org/wiki/File:Paul_Cook_-_Sex_Pistols_2025-2.jpg
+memberships:
+- org: Sex Pistols
+  role: null
+  years: null
+text:
+  bio: ''
+  dates: []
+  career: []
+reviewed: false

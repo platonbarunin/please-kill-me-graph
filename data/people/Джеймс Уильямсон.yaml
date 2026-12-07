@@ -1,0 +1,23 @@
+name: Джеймс Уильямсон
+type: people
+original: James Williamson
+aliases: []
+qid: Q600903
+born: '1949'
+died: null
+enwiki: https://en.wikipedia.org/wiki/James_Williamson_(musician)
+ruwiki: https://ru.wikipedia.org/wiki/%D0%A3%D0%B8%D0%BB%D1%8C%D1%8F%D0%BC%D1%81%D0%BE%D0%BD,_%D0%94%D0%B6%D0%B5%D0%B9%D0%BC%D1%81_%D0%A0%D0%BE%D0%B1%D0%B5%D1%80%D1%82
+photo:
+  file: photos/Джеймс Уильямсон.jpg
+  author: Eddy BERTHIER from Brussels, Belgium
+  license: CC BY 2.0
+  source: https://commons.wikimedia.org/wiki/File:Iggy_%26_the_Stooges_@_Brussels_Summer_Festival_2012_(8371448222).jpg
+memberships:
+- org: The Stooges
+  role: null
+  years: null
+text:
+  bio: ''
+  dates: []
+  career: []
+reviewed: false

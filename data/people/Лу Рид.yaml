@@ -1,0 +1,29 @@
+name: Лу Рид
+type: people
+original: Lou Reed
+aliases: []
+qid: Q189080
+born: '1942-03-02'
+died: '2013-10-27'
+enwiki: https://en.wikipedia.org/wiki/Lou_Reed
+ruwiki: https://ru.wikipedia.org/wiki/%D0%A0%D0%B8%D0%B4,_%D0%9B%D1%83
+photo:
+  file: photos/Лу Рид.jpg
+  author: Man Alive!
+  license: CC BY 2.0
+  source: https://commons.wikimedia.org/wiki/File:Lou_Reed_at_the_Hop_Farm_Music_Festival.jpg
+memberships:
+- org: The Velvet Underground
+  role: null
+  years: null
+- org: Sire Records
+  role: артист лейбла
+  years: null
+- org: RCA Records
+  role: артист лейбла
+  years: null
+text:
+  bio: ''
+  dates: []
+  career: []
+reviewed: false

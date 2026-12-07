@@ -1,0 +1,24 @@
+name: Морин Такер
+type: people
+original: Moe Tucker
+aliases:
+- Мо Такер
+qid: Q240808
+born: '1944'
+died: null
+enwiki: https://en.wikipedia.org/wiki/Moe_Tucker
+ruwiki: https://ru.wikipedia.org/wiki/%D0%A2%D0%B0%D0%BA%D0%B5%D1%80,_%D0%9C%D0%BE%D1%80%D0%B8%D0%BD
+photo:
+  file: photos/Морин Такер.jpg
+  author: Ralf Zeigermann
+  license: CC BY-SA 2.0
+  source: https://commons.wikimedia.org/wiki/File:The_Moe_Tucker_Band.jpg
+memberships:
+- org: The Velvet Underground
+  role: null
+  years: null
+text:
+  bio: ''
+  dates: []
+  career: []
+reviewed: false

@@ -1,0 +1,23 @@
+name: Патти Смит
+type: people
+original: Patti Smith
+aliases: []
+qid: Q557
+born: '1946'
+died: null
+enwiki: https://en.wikipedia.org/wiki/Patti_Smith
+ruwiki: https://ru.wikipedia.org/wiki/%D0%A1%D0%BC%D0%B8%D1%82,_%D0%9F%D0%B0%D1%82%D1%82%D0%B8
+photo:
+  file: photos/Патти Смит.jpg
+  author: Harald Krichel
+  license: CC BY-SA 4.0
+  source: https://commons.wikimedia.org/wiki/File:Patti_Smith_at_the_81st_Venice_International_Film_Festival_in_2024.jpg
+memberships:
+- org: Patti Smith Group
+  role: null
+  years: null
+text:
+  bio: ''
+  dates: []
+  career: []
+reviewed: false

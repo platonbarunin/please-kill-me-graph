@@ -1,0 +1,21 @@
+name: The Rolling Stones
+type: bands
+original: null
+aliases:
+- Rolling Stones
+qid: Q11036
+inception: '1962'
+dissolved: null
+enwiki: https://en.wikipedia.org/wiki/The_Rolling_Stones
+ruwiki: https://ru.wikipedia.org/wiki/The_Rolling_Stones
+photo:
+  file: photos/The Rolling Stones.jpg
+  author: Jim Pietryga
+  license: CC BY-SA 3.0
+  source: https://commons.wikimedia.org/wiki/File:The_Rolling_Stones_Summerfest_in_Milwaukee_-_2015.jpg
+text:
+  bio: ''
+  dates: []
+  career: []
+reviewed: false
+memberships: []

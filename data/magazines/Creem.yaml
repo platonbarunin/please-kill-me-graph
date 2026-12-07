@@ -1,0 +1,20 @@
+name: Creem
+type: magazines
+original: Creem
+aliases: []
+qid: Q869645
+inception: '1969'
+dissolved: '1989'
+enwiki: https://en.wikipedia.org/wiki/Creem
+ruwiki: https://ru.wikipedia.org/wiki/Creem
+photo:
+  file: photos/Creem.jpg
+  author: Gered Mankowitz
+  license: Public domain
+  source: https://commons.wikimedia.org/wiki/File:Creem_Magazine_July_1974_cover.jpg
+text:
+  bio: ''
+  dates: []
+  career: []
+reviewed: false
+memberships: []

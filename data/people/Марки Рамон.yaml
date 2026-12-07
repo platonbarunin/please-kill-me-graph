@@ -1,0 +1,30 @@
+name: Марки Рамон
+type: people
+original: Marky Ramone
+aliases:
+- Марк Белл
+qid: Q454573
+born: '1952'
+died: null
+enwiki: https://en.wikipedia.org/wiki/Marky_Ramone
+ruwiki: https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD,_%D0%9C%D0%B0%D1%80%D0%BA%D0%B8
+photo:
+  file: photos/Марки Рамон.jpg
+  author: David Shankbone
+  license: CC BY 3.0
+  source: https://commons.wikimedia.org/wiki/File:Marky_Ramone_at_the_2009_Tribeca_Film_Festival.jpg
+memberships:
+- org: Ramones
+  role: null
+  years: null
+- org: Richard Hell and the Voidoids
+  role: null
+  years: null
+- org: Sire Records
+  role: артист лейбла
+  years: null
+text:
+  bio: ''
+  dates: []
+  career: []
+reviewed: false

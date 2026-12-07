@@ -1,0 +1,24 @@
+name: Сид Вишес
+type: people
+original: Sid Vicious
+aliases:
+- Джон Саймон Ричи
+qid: Q47878
+born: '1957-05-10'
+died: '1979-02-02'
+enwiki: https://en.wikipedia.org/wiki/Sid_Vicious
+ruwiki: https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%B4_%D0%92%D0%B8%D1%88%D0%B5%D1%81
+photo:
+  file: photos/Сид Вишес.jpg
+  author: 'Chicago Art Department c/o: L. Schorr'
+  license: CC BY 2.0
+  source: https://commons.wikimedia.org/wiki/File:Sid_Vicious_1978_(cropped).jpg
+memberships:
+- org: Sex Pistols
+  role: null
+  years: null
+text:
+  bio: ''
+  dates: []
+  career: []
+reviewed: false

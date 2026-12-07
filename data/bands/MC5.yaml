@@ -1,0 +1,21 @@
+name: MC5
+type: bands
+original: MC5
+aliases:
+- МС5
+qid: Q830316
+inception: '1964'
+dissolved: '1972'
+enwiki: https://en.wikipedia.org/wiki/MC5
+ruwiki: https://ru.wikipedia.org/wiki/MC5
+photo:
+  file: photos/MC5.jpg
+  author: Frank Schwichtenberg
+  license: CC BY-SA 4.0
+  source: https://commons.wikimedia.org/wiki/File:MC50_-_Fabrik_Hamburg_2018_02.jpg
+text:
+  bio: ''
+  dates: []
+  career: []
+reviewed: false
+memberships: []

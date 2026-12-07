@@ -1,0 +1,20 @@
+name: Rolling Stone
+type: magazines
+original: Rolling Stone
+aliases: []
+qid: Q33511
+inception: '1967'
+dissolved: null
+enwiki: https://en.wikipedia.org/wiki/Rolling_Stone
+ruwiki: https://ru.wikipedia.org/wiki/Rolling_Stone
+photo:
+  file: photos/Rolling Stone.jpg
+  author: Rolling Stone
+  license: Public domain
+  source: https://commons.wikimedia.org/wiki/File:RS_500_Front_Cover.jpg
+text:
+  bio: ''
+  dates: []
+  career: []
+reviewed: false
+memberships: []

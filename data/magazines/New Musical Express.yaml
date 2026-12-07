@@ -1,0 +1,21 @@
+name: New Musical Express
+type: magazines
+original: NME
+aliases:
+- NME
+qid: Q192632
+inception: '1952'
+dissolved: null
+enwiki: https://en.wikipedia.org/wiki/NME
+ruwiki: https://ru.wikipedia.org/wiki/New_Musical_Express
+photo:
+  file: photos/New Musical Express.jpg
+  author: Adrian Boot
+  license: Public domain
+  source: https://commons.wikimedia.org/wiki/File:New_Musical_Express_May_16,_1981.jpg
+text:
+  bio: ''
+  dates: []
+  career: []
+reviewed: false
+memberships: []

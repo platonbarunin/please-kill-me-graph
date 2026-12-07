@@ -1,0 +1,26 @@
+name: Джим Моррисон
+type: people
+original: Jim Morrison
+aliases: []
+qid: Q44301
+born: '1943-12-08'
+died: '1971-07-03'
+enwiki: https://en.wikipedia.org/wiki/Jim_Morrison
+ruwiki: https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%80%D1%80%D0%B8%D1%81%D0%BE%D0%BD,_%D0%94%D0%B6%D0%B8%D0%BC
+photo:
+  file: photos/Джим Моррисон.jpg
+  author: Elektra Records
+  license: Public domain
+  source: https://commons.wikimedia.org/wiki/File:Jim_Morrison_1969.JPG
+memberships:
+- org: The Doors
+  role: null
+  years: null
+- org: Elektra Records
+  role: артист лейбла
+  years: null
+text:
+  bio: ''
+  dates: []
+  career: []
+reviewed: false

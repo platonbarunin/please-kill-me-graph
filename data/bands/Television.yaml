@@ -1,0 +1,20 @@
+name: Television
+type: bands
+original: Television
+aliases: []
+qid: Q1160206
+inception: '1973'
+dissolved: null
+enwiki: https://en.wikipedia.org/wiki/Television_(band)
+ruwiki: https://ru.wikipedia.org/wiki/Television
+photo:
+  file: photos/Television.jpg
+  author: Bene Riobó
+  license: CC BY-SA 3.0
+  source: https://commons.wikimedia.org/wiki/File:Television.jpg
+text:
+  bio: ''
+  dates: []
+  career: []
+reviewed: false
+memberships: []
